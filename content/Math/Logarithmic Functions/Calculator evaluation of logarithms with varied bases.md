@@ -2,42 +2,41 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3604
-show_solution: false
-source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
-  Question 4
+show_solution: true
+source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice, Question 4
 source_kind: workbook-adaptation
 source_question: 4
-source_topic: 'Topic 1: Evaluating Logarithmic Expressions'
+source_topic: "Topic 1: Evaluating Logarithmic Expressions"
 source_format: written-response
 source_equivalence: skill-equivalent
-source_percent_correct: null
-source_mean_score: null
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF4
-- Mathematics 30-1 RF7
-- Mathematics 30-1 RF8
+  - Mathematics 30-2 RF4
+  - Mathematics 30-1 RF7
+  - Mathematics 30-1 RF8
 curriculum_review_required: false
 calculator: required
 estimated_minutes: 6
 question_format: written-response
 cognitive_level:
-- Procedural
+  - Procedural
 performance_standard:
-- Acceptable
+  - Acceptable
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-11-29'
+review_date: 2026-11-29
 tags:
-- qod
-- workbook-practice
-- diploma-preparation
+  - qod
+  - workbook-practice
+  - diploma-preparation
 qod_id: QOD-ECE4E0E988E9982997222BD0
 title: Calculator evaluation of logarithms with varied bases
 aliases: []
@@ -64,6 +63,22 @@ f) $\log_5(1/\sqrt{125})$
 >
 > Use $\log_b A=\frac{\log A}{\log b}$, with parentheses around fractional bases and arguments.
 
+## Solution
+
+> [!example]- Show solution
+>
+> a) $\frac{\log(625)}{\log5}=4.00$
+>
+> b) $\frac{\log(1/81)}{\log3}=-4.00$
+>
+> c) $\frac{\log16}{\log(1/4)}=-2.00$
+>
+> d) $\frac{\log(1/27)}{\log(1/3)}=3.00$
+>
+> e) $\frac{\log7}{\log(7^4)}=0.25$
+>
+> f) $\frac{\log(1/\sqrt{125})}{\log5}=-1.50$
+
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
@@ -82,19 +97,3 @@ f) $\log_5(1/\sqrt{125})$
 > - [[Math/Logarithmic Functions/Estimating an input from logarithmic growth data|Estimating an input from logarithmic growth data]]
 > - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
 > - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
-
-## Solution
-
-> [!example]- Show solution
->
-> a) $\frac{\log(625)}{\log5}=4.00$
->
-> b) $\frac{\log(1/81)}{\log3}=-4.00$
->
-> c) $\frac{\log16}{\log(1/4)}=-2.00$
->
-> d) $\frac{\log(1/27)}{\log(1/3)}=3.00$
->
-> e) $\frac{\log7}{\log(7^4)}=0.25$
->
-> f) $\frac{\log(1/\sqrt{125})}{\log5}=-1.50$
