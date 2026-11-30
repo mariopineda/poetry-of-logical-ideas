@@ -64,14 +64,14 @@ Identify the original excluded values, then **derive the equivalent quadratic eq
 > By the quadratic formula, $x=\dfrac{2\pm\sqrt{4+8}}2=\boxed{1\pm\sqrt3}$. Neither root equals $1$ or $-2$; both satisfy the original equation.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> _No linked questions yet._

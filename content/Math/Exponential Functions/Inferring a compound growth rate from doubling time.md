@@ -51,15 +51,14 @@ A community fund grows from $\$7\,200$ to $\$14\,400$ over 9 years with a consta
 > The compound growth model gives $14400=7200(1+r)^9$. Hence $(1+r)^9=2$ and $r=2^{1/9}-1\approx0.0800597$. As a percent, the annual rate is $\boxed{8.01\%}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Beginning a logarithmic solution|Beginning a logarithmic solution]]
-> - [[Math/Exponential Functions/Building a compound depreciation model|Building a compound depreciation model]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> _No linked questions yet._

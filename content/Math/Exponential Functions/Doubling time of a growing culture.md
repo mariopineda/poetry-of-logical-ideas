@@ -76,7 +76,7 @@ Determine **(a)** the doubling time and **(b)** the predicted cell count after $
 > $$
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

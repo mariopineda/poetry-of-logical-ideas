@@ -53,7 +53,7 @@ A storage box is a rectangular prism. Its width is $x$ cm, its length is twice i
 > $V=x(2x)(5x)=10x^3$. Hence $10x^3=1280$, so $x^3=128$ and $x=\sqrt[3]{128}\approx\boxed{5.0\text{ cm}}$.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Polynomial Review 1|Polynomial Review 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -63,4 +63,4 @@ A storage box is a rectangular prism. Its width is $x$ cm, its length is twice i
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Predicting an unmeasured value with quadratic regression|Predicting an unmeasured value with quadratic regression]]
+> _No linked questions yet._

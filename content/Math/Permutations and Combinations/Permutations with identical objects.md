@@ -48,6 +48,9 @@ A gallery arranges six small printed display cards in a row: **three identical l
 
 How many visually different linear arrangements can the gallery create? Explain why $6!$ alone gives an overcount.
 
+> [!info]- Hint 1
+> Imagine temporarily labelling all the matching cards. How many labelled arrangements correspond to one visible arrangement?
+
 ## Solution
 
 > [!example]- Show solution
@@ -58,14 +61,14 @@ How many visually different linear arrangements can the gallery create? Explain 
 > Equivalently, choose $3$ of $6$ positions for landscape cards and then $2$ of the $3$ remaining positions for bird cards: $\binom63\binom32=20\cdot3=60$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting ordered and unordered selections|Counting ordered and unordered selections]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 7 - Counting Polygon Diagonals|Combinations - Practice 7 - Counting Polygon Diagonals]]
+> - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutations 2|Permutations 2]]
+> _No linked questions yet._

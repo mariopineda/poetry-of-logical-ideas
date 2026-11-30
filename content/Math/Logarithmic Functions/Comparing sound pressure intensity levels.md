@@ -70,12 +70,11 @@ where $I_0$ is a fixed reference intensity. One signal registers $L=7.3$. Anothe
 > Rounded to the nearest tenth, the new reading is $\boxed{L_2=5.4}$. This correctly decreases when intensity decreases.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
 > - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
 > - [[Math/Logarithmic Functions/Interpreting a logarithmic carbon dioxide forcing curve|Interpreting a logarithmic carbon dioxide forcing curve]]
@@ -83,4 +82,4 @@ where $I_0$ is a fixed reference intensity. One signal registers $L=7.3$. Anothe
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> _No linked questions yet._

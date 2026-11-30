@@ -61,14 +61,14 @@ Solve $125^{x-1}=25^{2x+1}$ exactly by converting both bases to powers of the sa
 > Substitution gives $125^{-6}=5^{-18}$ and $25^{-9}=5^{-18}$, so the solution checks.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
+> _No linked questions yet._

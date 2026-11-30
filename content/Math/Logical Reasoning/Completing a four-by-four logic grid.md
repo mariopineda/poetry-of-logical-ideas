@@ -66,14 +66,14 @@ Fill the entire grid, determine the values of **X** and **Y**, and show how the 
 > Thus $\boxed{X=3}$ (row 1, column 3) and $\boxed{Y=1}$ (row 3, column 2). Every row, column and outlined four-cell region contains exactly the four required digits. An exhaustive check of all row permutations satisfying the given clues and the region constraints yields exactly one completion.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Deductive Reasoning 1|Deductive Reasoning 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Deductive Reasoning 2|Deductive Reasoning 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
+> _No linked questions yet._

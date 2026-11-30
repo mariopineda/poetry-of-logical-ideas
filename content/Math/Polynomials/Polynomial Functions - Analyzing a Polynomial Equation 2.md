@@ -128,6 +128,7 @@ i. the range.
 > [!info] Explore Also
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 3|Polynomial Functions - Analyzing a Polynomial Equation 3]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 1|Polynomial Functions - Analyzing a Polynomial Equation 1]]
+> - [[Math/Polynomial Functions/Minimum degree and end behaviour from a triple root|Minimum degree and end behaviour from a triple root]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

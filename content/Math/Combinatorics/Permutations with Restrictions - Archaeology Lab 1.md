@@ -93,7 +93,6 @@ That is, the first two samples must be pottery, but the third must be bone.
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
-> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 > - [[Math/Combinatorics/Assigning lockers with two fixed ends|Assigning lockers with two fixed ends]]
 > - [[Math/Combinatorics/Reserved seat on a shuttle|Reserved seat on a shuttle]]
 

@@ -70,14 +70,14 @@ For $h(x)=f(x)-g(x)$, determine the domain and range of $h$. Explain how the slo
 > $$
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

@@ -76,18 +76,23 @@ During an archaeological survey, researchers recover an old wooden tool from a d
 > **Conclusion:** According to the model, the wooden tool is approximately **$3188$ years old**. This agrees with the algebraic method.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
-> - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 1|Doubling Time - Bacteria 1]]
+> - [[Math/Relations and Functions/Determining the initial quantity in decay|Determining the initial quantity in decay]]
+> - [[Math/Exponential Functions/Half-Life - Caffeine and Sleep 1|Half-Life - Caffeine and Sleep 1]]
+> - [[Math/Exponential Functions/Half-Life - Cannabis Metabolite 1|Half-Life - Cannabis Metabolite 1]]
+> - [[Math/Exponential Functions/Half-Life - Emergency Contraception 1|Half-Life - Emergency Contraception 1]]
+> - [[Math/Exponential Functions/Half-Life - Melatonin and Sleep 1|Half-Life - Melatonin and Sleep 1]]
+> - [[Math/Exponential Functions/Half-Life - Nicotine and Vaping 1|Half-Life - Nicotine and Vaping 1]]
+> - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
 > - [[Math/Exponential Functions/Exponential Regression - Substance Decay 1|Exponential Regression - Substance Decay 1]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Logarithmic Functions/Estimating the half-life of environmental radioactivity|Estimating the half-life of environmental radioactivity]]

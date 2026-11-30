@@ -83,7 +83,7 @@ A gardener can choose **five different plants** from 3 herbs, 4 flowering plants
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 15 - Eight-Ingredient Lunch Bowl|Combinations - Practice 15 - Eight-Ingredient Lunch Bowl]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

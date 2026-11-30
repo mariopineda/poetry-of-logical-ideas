@@ -71,14 +71,14 @@ Explain how the relevant symmetries can be seen from the graphs. You may verify 
 > Graph 2 is deliberately shifted, so it does not satisfy any of the listed symmetries.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Properties of Functions 1|Properties of Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Properties of Functions 4|Properties of Functions 4]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 5|Function Transformations 5]]
+> _No linked questions yet._

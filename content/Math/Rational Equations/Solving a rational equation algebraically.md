@@ -54,14 +54,14 @@ Solve $\dfrac{x+2}{3x}=\dfrac54$ exactly. State the excluded value and verify th
 > The denominator requires $x\ne0$. Cross multiply: $4(x+2)=15x$, so $4x+8=15x$, $11x=8$ and $\boxed{x=\frac8{11}}$. Substitution gives $\frac{8/11+2}{24/11}=\frac{30}{24}=\frac54$, confirming the answer.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 5|Simplifying Rational Expressions 5]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
+> _No linked questions yet._

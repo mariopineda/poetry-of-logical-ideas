@@ -81,7 +81,6 @@ $$A=\{-6,-4,-2,0,2,4,6\},\quad B=\{2,3,4,5,7\}.$$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Venn - Practice 4 - Overlapping Number Lists|Set Theory - Venn - Practice 4 - Overlapping Number Lists]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 6 - Multiples of Four and Six|Set Theory - Venn - Practice 6 - Multiples of Four and Six]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 12 - What the Union Equations Reveal|Set Theory - Venn - Practice 12 - What the Union Equations Reveal]]
 > - [[Math/Combinatorics/Either a triangle or a blue token|Either a triangle or a blue token]]

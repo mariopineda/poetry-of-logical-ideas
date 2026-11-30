@@ -60,12 +60,12 @@ Determine the total number of valid codes. Give one valid order of choosing digi
 > Counting the most restricted positions before the second and third ensures every choice count is constant and each code is counted exactly once.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Permutations - At Least and At Most 1|Permutations - At Least and At Most 1]]
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

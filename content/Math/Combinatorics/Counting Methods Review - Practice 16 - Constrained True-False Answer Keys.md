@@ -55,12 +55,12 @@ How many different answer patterns are possible?
 > $$\frac{12!}{7!5!}=\binom{12}5=\boxed{792}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 7 - True False Sequence Restrictions|Identical-Object Permutations - Practice 7 - True False Sequence Restrictions]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 7 - True False Sequence Restrictions|Identical-Object Permutations - Practice 7 - True False Sequence Restrictions]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -52,7 +52,7 @@ An equipment library has $8$ distinct tripods and $5$ distinct camera bags. A ph
 > The tripod choices number $\binom83=56$ and bag choices number $\binom52=10$. By the fundamental counting principle, $56\cdot10=\boxed{560}$ bundles.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -62,4 +62,4 @@ An equipment library has $8$ distinct tripods and $5$ distinct camera bags. A ph
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
+> _No linked questions yet._

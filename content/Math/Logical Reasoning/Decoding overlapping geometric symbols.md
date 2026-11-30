@@ -60,14 +60,14 @@ Determine **which letter** means that the shapes **overlap**. Give a comparison 
 > Therefore the uniquely identified overlap symbol is $\boxed{Z}$. The remaining symbols encode shape type ($P,R$) and number ($X,Y$).
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 7 - Icons with Straight and Curved Features|Set Theory - Subsets - Practice 7 - Icons with Straight and Curved Features]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges|Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges]]
+> _No linked questions yet._

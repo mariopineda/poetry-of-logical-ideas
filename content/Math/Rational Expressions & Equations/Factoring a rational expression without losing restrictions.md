@@ -66,14 +66,17 @@ The coefficients $A,B,C,D$ are single-digit whole numbers. **Determine all four 
 > Hence $\boxed{A=8,\ B=2,\ C=2,\ D=8}$. The original restriction is $x\ne-4$; the expanded expression also has $x\ne0$. Both are excluded, as stated: $\boxed{x\ne-4,0}$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
+> - [[Math/Rational Expressions & Equations/Restrictions on a composite rational function|Restrictions on a composite rational function]]
+> - [[Math/Rational Expressions and Equations/Simplifying products of algebraic powers|Simplifying products of algebraic powers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
+> - [[Math/Rational Expressions & Equations/Distinguishing a removable hole from a vertical asymptote|Distinguishing a removable hole from a vertical asymptote]]

@@ -73,12 +73,12 @@ How many different bowls are possible if:
 > $$\binom61\binom41\binom41\binom85=\boxed{5\,376}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations - Practice 8 - Trail Mix Ingredients|Combinations - Practice 8 - Trail Mix Ingredients]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 8 - Trail Mix Ingredients|Combinations - Practice 8 - Trail Mix Ingredients]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

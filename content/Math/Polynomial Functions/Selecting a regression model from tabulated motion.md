@@ -70,7 +70,7 @@ Of **linear, quadratic, sinusoidal, and exponential regression**, which family i
 > Substituting $t=0,1,2,3,4$ reproduces all five heights. Thus **quadratic regression** is the most appropriate of the four listed families.
 
 > [!abstract] Review First
-> - [[Math/Quadratics/Quadratic Functions 1|Quadratic Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -80,4 +80,4 @@ Of **linear, quadratic, sinusoidal, and exponential regression**, which family i
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Quadratics/Quadratic Equations 2|Quadratic Equations 2]]
+> _No linked questions yet._

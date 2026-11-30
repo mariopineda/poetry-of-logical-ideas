@@ -70,14 +70,14 @@ A community festival surveys $50$ visitors about three activities: painting ($P$
 > **Check:** The eight disjoint regions add to $50$, and each pair total and the painting total agree with the prompt.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 2 - Correcting a Survey Diagram|Set Theory - Venn - Practice 2 - Correcting a Survey Diagram]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 7 - Workshop Preferences|Set Theory - Venn - Practice 7 - Workshop Preferences]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Venn - Practice 10 - A Flawed Science Course Survey|Set Theory - Venn - Practice 10 - A Flawed Science Course Survey]]
+> _No linked questions yet._

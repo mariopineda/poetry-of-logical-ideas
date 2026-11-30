@@ -127,6 +127,7 @@ i. the range.
 > [!info] Explore Also
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 2|Polynomial Functions - Analyzing a Polynomial Equation 2]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 3|Polynomial Functions - Analyzing a Polynomial Equation 3]]
+> - [[Math/Polynomials/Interpreting end behaviour and repeated zeros|Interpreting end behaviour and repeated zeros]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

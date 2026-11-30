@@ -53,14 +53,14 @@ The function is $f(x)=2\cdot3^x$, and $P(2,18)$ lies on its graph. The graph is 
 > A translation four units right changes $x$ to $x+4$, and a translation seven units down changes $y$ to $y-7$. Hence $P'=(2+4,18-7)=\boxed{(6,11)}$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
+> _No linked questions yet._

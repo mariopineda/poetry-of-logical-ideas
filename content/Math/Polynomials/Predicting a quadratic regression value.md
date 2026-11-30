@@ -73,10 +73,9 @@ Use a **quadratic least-squares regression** to model height as $h=at^2+bt+c$. G
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]
 > - [[Math/Polynomial Functions/Selecting a regression model from tabulated motion|Selecting a regression model from tabulated motion]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 2|Polynomial Functions - Analyzing a Cubic Function 2]]
+> _No linked questions yet._

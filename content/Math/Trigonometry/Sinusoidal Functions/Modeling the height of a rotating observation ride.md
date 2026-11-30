@@ -58,7 +58,7 @@ A rotating observation ride has radius $24$ m and takes $18$ minutes to complete
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Ferris Wheel 1|Sinusoidal Functions - Ferris Wheel 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

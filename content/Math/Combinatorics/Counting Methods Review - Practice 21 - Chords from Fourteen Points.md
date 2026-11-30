@@ -57,12 +57,12 @@ How many different chords can be formed?
 > $$\binom{14}2=\frac{14\cdot13}2=\boxed{91}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

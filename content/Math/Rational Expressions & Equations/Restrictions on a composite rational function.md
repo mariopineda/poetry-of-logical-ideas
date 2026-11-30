@@ -50,7 +50,7 @@ Let $g(u)=\dfrac{-12}{u-5}+2$ and $f(x)=x^2-2x-3$. Determine all non-permissible
 > The outer function is undefined when its input is $5$. Thus $f(x)\ne5$, so $x^2-2x-3\ne5$, equivalently $(x-4)(x+2)\ne0$. Hence $\boxed{x\ne4,\ -2}$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Notation 3|Function Notation 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -61,4 +61,4 @@ Let $g(u)=\dfrac{-12}{u-5}+2$ and $f(x)=x^2-2x-3$. Determine all non-permissible
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Domain & Range Algebraically 3|Domain & Range Algebraically 3]]
+> _No linked questions yet._

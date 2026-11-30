@@ -77,13 +77,13 @@ Explain why treating 0 as the last digit requires a separate case.
 > When repetition is permitted, there is no need to remove the final digit from earlier choices.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 9 - Five or Six Digit Numbers|Permutations with Restrictions - Practice 9 - Five or Six Digit Numbers]]
 > - [[Math/Combinatorics/Counting Odd Natural Numbers 1|Counting Odd Natural Numbers 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Counting Odd Natural Numbers 2|Counting Odd Natural Numbers 2]]
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 9 - Five or Six Digit Numbers|Permutations with Restrictions - Practice 9 - Five or Six Digit Numbers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

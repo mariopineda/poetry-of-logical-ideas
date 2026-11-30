@@ -68,14 +68,14 @@ Determine the **amplitude**, the **period**, the **minimum and maximum heights**
 > The midline is $p=\boxed{28\text{ cm}}$, the centre height. Therefore the minimum is $28-12=\boxed{16\text{ cm}}$ and the maximum is $28+12=\boxed{40\text{ cm}}$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> - [[Math/Trigonometry/Trigonometric Functions/Rotating a terminal-arm point on the unit circle|Rotating a terminal-arm point on the unit circle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Trigonometry/Trigonometric Functions/Comparing sinusoidal models for observation wheels|Comparing sinusoidal models for observation wheels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> _No linked questions yet._

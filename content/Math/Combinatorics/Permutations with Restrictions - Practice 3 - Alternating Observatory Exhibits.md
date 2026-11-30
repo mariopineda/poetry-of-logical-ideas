@@ -60,13 +60,17 @@ How many different alternating arrangements are possible?
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
+> - [[Math/Combinatorics/Counting restricted access codes|Counting restricted access codes]]
+> - [[Math/Combinatorics/Grouping specified letters in an arrangement|Grouping specified letters in an arrangement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 4 - Alternating Teams at a Banquet|Permutations with Restrictions - Practice 4 - Alternating Teams at a Banquet]]
+> - [[Math/Combinatorics/Alternating arrangement of two workshop teams|Alternating arrangement of two workshop teams]]
+> - [[Math/Permutations and Combinations/Arrangements with opposite end and centre constraints|Arrangements with opposite end and centre constraints]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 4 - Alternating Teams at a Banquet|Permutations with Restrictions - Practice 4 - Alternating Teams at a Banquet]]
+> _No linked questions yet._

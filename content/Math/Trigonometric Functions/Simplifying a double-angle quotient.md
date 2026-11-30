@@ -63,12 +63,12 @@ Simplify $\dfrac{1-\cos(2\theta)}{\sin(2\theta)}$ using double-angle identities.
 > In particular multiples of $\pi$ remain excluded even though the simplified $\tan\theta$ is defined there.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 3|Unit Circle and Trigonometric Ratios 3]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 12|Unit Circle and Trigonometric Ratios 12]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 12|Unit Circle and Trigonometric Ratios 12]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

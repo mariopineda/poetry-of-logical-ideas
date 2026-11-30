@@ -53,14 +53,14 @@ Two nonempty sets $S$ and $T$ represent students registered for different worksh
 > Disjointness means there is no element in both sets, so $\boxed{S\cap T=\varnothing}$. If $S\subseteq T$ while $S$ is nonempty, any element of $S$ would also belong to $T$, contradicting disjointness. The same argument applies with $S$ and $T$ interchanged.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Deductive Reasoning 1|Deductive Reasoning 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Deductive Reasoning 2|Deductive Reasoning 2]]
+> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
+> _No linked questions yet._

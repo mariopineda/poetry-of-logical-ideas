@@ -71,14 +71,15 @@ Determine the original mass of the sample. Explain how many half-lives have elap
 > Check: $144\to72\to36\to18$ grams after three successive half-lives.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
+> - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
+> _No linked questions yet._

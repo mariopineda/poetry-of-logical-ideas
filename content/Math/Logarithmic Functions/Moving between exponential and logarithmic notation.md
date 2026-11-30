@@ -61,17 +61,15 @@ Express the equation in **logarithmic notation**, isolating $t$. Explain how the
 > Checking $t=3$: $5^3=125$ is equivalent to $\boxed{\log_5 125=3}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
 > - [[Math/Logarithmic Functions/Rewriting powers as logarithmic statements|Rewriting powers as logarithmic statements]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._

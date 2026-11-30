@@ -63,4 +63,4 @@ A lab culture is modelled by $P(t)=200(8)^{t/30}$, where $t$ is measured in hour
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> _No linked questions yet._

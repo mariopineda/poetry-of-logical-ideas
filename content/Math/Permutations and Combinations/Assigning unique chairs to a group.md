@@ -63,15 +63,17 @@ Determine the total number of possible locker assignments. Explain why a permuta
 > $$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 3 - Words and Repeated Letters|Identical-Object Permutations - Practice 3 - Words and Repeated Letters]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 > - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
+> - [[Math/Permutations and Combinations/Counting polygon designs from seven anchor points|Counting polygon designs from seven anchor points]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Arrangements with opposite end and centre constraints|Arrangements with opposite end and centre constraints]]
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 3 - Words and Repeated Letters|Identical-Object Permutations - Practice 3 - Words and Repeated Letters]]

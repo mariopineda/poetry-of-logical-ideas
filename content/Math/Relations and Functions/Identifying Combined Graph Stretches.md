@@ -59,14 +59,14 @@ Determine an equation for $g(x)$ in terms of $f(x)$ and justify it using corresp
 > $$g(x)=\frac12 f\!\left(\frac{2x}{3}\right).$$
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._

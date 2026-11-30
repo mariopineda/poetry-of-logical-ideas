@@ -62,14 +62,15 @@ Using **only the graph**, determine whether $a$ is positive or negative and whet
 > At $x=0$, the graph crosses the vertical axis **below** the horizontal axis. Since $f(0)=d$, we have $\boxed{d<0}$. The conclusion depends on reading the graph, not on the particular numerical coefficients used to draw it.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 1|Polynomial Functions - Analyzing a Cubic Function 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]
+> - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 1|Polynomial Functions - Analyzing a Cubic Function 1]]
+> - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 2|Polynomial Functions - Analyzing a Cubic Function 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 2|Polynomial Functions - Analyzing a Cubic Function 2]]
+> _No linked questions yet._

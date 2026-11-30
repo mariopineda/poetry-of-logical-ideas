@@ -152,6 +152,12 @@ $$
 > - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 2|Multiplying and Dividing Rational Expressions 2]]
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
+> - [[Math/Relations and Functions/Expanding a product of rational expressions|Expanding a product of rational expressions]]
+> - [[Math/Rational Expressions & Equations/Factoring a rational expression without losing restrictions|Factoring a rational expression without losing restrictions]]
+> - [[Math/Relations and Functions/Rational restrictions and travel comparison|Rational restrictions and travel comparison]]
+> - [[Math/Relations and Functions/Reducing a factored rational quotient|Reducing a factored rational quotient]]
+> - [[Math/Rational Expressions & Equations/Simplifying a product using exponent laws|Simplifying a product using exponent laws]]
+> - [[Math/Rational Expressions & Equations/Travel distance from rational models and combined-speed planning|Travel distance from rational models and combined-speed planning]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -159,5 +165,4 @@ $$
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 1|Adding and Subtracting Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 3|Dividing Rational Expressions 3]]
-> - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 2|Dividing Rational Expressions 2]]

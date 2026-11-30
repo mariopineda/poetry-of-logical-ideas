@@ -77,9 +77,11 @@ Show permutation notation in each part.
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Factorial Notation - Applications 2|Factorial Notation - Applications 2]]
+> - [[Math/Combinatorics/Permutation Formula - Practice 4 - Four Distinct Prize Draws|Permutation Formula - Practice 4 - Four Distinct Prize Draws]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Combinatorics/Permutation Formula - Practice 3 - Festival Volunteer Roles|Permutation Formula - Practice 3 - Festival Volunteer Roles]]
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 5 - Colour Chip Trials|Permutations with Restrictions - Practice 5 - Colour Chip Trials]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 7 - Shuttle Passenger Seating|Counting Methods Review - Practice 7 - Shuttle Passenger Seating]]

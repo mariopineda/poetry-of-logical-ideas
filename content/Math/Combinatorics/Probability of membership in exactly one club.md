@@ -52,14 +52,14 @@ A college survey reports that $74$ students joined the photography club, $58$ jo
 > The number in hiking only is $58-22=36$. The survey total is $74+58-22=110$. Therefore $P(\text{hiking only})=\frac{36}{110}\approx\boxed{0.33}$ (nearest hundredth).
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
+> _No linked questions yet._

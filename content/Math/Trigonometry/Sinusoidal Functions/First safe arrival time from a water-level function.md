@@ -73,14 +73,14 @@ Determine the **earliest time after midnight** when the boat may enter. Give you
 > This is about $05{:}19$ local time (the decimal-hour result is primary).
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> _No linked questions yet._

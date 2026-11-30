@@ -79,6 +79,11 @@ Evaluate **by hand**, showing the combination formula and any useful simplificat
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Combinations 2|Combinations 2]]
+> - [[Math/Permutations and Combinations/Choosing raised positions in a dot pattern|Choosing raised positions in a dot pattern]]
+> - [[Math/Permutations and Combinations/Counting combinations of clothing choices|Counting combinations of clothing choices]]
+> - [[Math/Permutations and Combinations/Counting ordered codes of several possible lengths|Counting ordered codes of several possible lengths]]
+> - [[Math/Permutations and Combinations/Selecting a multi-role science outreach team|Selecting a multi-role science outreach team]]
+> - [[Math/Permutations and Combinations/Selecting music with a restricted genre count|Selecting music with a restricted genre count]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -87,3 +92,5 @@ Evaluate **by hand**, showing the combination formula and any useful simplificat
 > - [[Math/Combinatorics/Combinations - Practice 6 - Chords and Triangles on a Circle|Combinations - Practice 6 - Chords and Triangles on a Circle]]
 > - [[Math/Binomial Theorem/A particular coefficient in a binomial expansion|A particular coefficient in a binomial expansion]]
 > - [[Math/Binomial Theorem/A specified coefficient in a binomial expansion|A specified coefficient in a binomial expansion]]
+> - [[Math/Combinatorics/Committees with at most one staff member|Committees with at most one staff member]]
+> - [[Math/Combinatorics/Scheduling matches within four separate divisions|Scheduling matches within four separate divisions]]

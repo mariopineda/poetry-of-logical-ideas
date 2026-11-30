@@ -56,14 +56,15 @@ Determine $\theta$ to the nearest degree, showing how the logarithm and quadrant
 > From the logarithm $k=\sqrt3$, so $\sin\theta=1/\sqrt3$. The reference angle is $\alpha=\sin^{-1}(1/\sqrt3)\approx35.264^\circ$. Quadrant II requires $\theta=180^\circ-\alpha\approx\boxed{145^\circ}$.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 4|Unit Circle and Trigonometric Ratios 4]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]

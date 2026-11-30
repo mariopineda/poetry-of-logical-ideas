@@ -62,15 +62,18 @@ How many different teams can be chosen?
 > $$\binom{17}8=\frac{17!}{8!9!}=\boxed{24\,310}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations - Practice 2 - Six Film Selections|Combinations - Practice 2 - Six Film Selections]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Combinations - Practice 4 - Intergrade Environment Committee|Combinations - Practice 4 - Intergrade Environment Committee]]
+> - [[Math/Combinatorics/Combinations - Practice 2 - Six Film Selections|Combinations - Practice 2 - Six Film Selections]]
+> - [[Math/Combinatorics/Committees with at most one staff member|Committees with at most one staff member]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations - Practice 4 - Intergrade Environment Committee|Combinations - Practice 4 - Intergrade Environment Committee]]
 > - [[Math/Combinatorics/Combinations - Practice 8 - Trail Mix Ingredients|Combinations - Practice 8 - Trail Mix Ingredients]]
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
+> - [[Math/Combinatorics/Scheduling matches within four separate divisions|Scheduling matches within four separate divisions]]

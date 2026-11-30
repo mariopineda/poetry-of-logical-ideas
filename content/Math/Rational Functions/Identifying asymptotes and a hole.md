@@ -70,7 +70,7 @@ Determine its **vertical asymptote**, **horizontal asymptote**, and **removable 
 > $$
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Rational Functions - Equivalent Rules and Domains 1|Rational Functions - Equivalent Rules and Domains 1]]
+> - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 3|Adding and Subtracting Rational Expressions 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -80,4 +80,4 @@ Determine its **vertical asymptote**, **horizontal asymptote**, and **removable 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 3|Adding and Subtracting Rational Expressions 3]]
+> _No linked questions yet._

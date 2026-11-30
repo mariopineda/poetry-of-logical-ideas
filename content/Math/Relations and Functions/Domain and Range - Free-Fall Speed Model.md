@@ -98,6 +98,7 @@ State the contextual domain and range in both **set notation** and **interval no
 > - [[Math/Relations and Functions/Domain and Range - Fuel Tank Model|Domain and Range - Fuel Tank Model]]
 > - [[Math/Relations and Functions/Domain and Range - Cube Surface Area Model|Domain and Range - Cube Surface Area Model]]
 > - [[Math/Relations and Functions/Domain and Range - Ferris Wheel Model|Domain and Range - Ferris Wheel Model]]
+> - [[Math/Polynomials/Time taken by a falling instrument|Time taken by a falling instrument]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

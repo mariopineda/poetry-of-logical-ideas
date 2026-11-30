@@ -173,7 +173,6 @@ A farmer is planning to put a fence around a rectangular field. The area of the 
 > $$
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 5|Simplifying Rational Expressions 5]]
 > - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
 > - [[Math/Polynomials/Factoring Polynomials 3|Factoring Polynomials 3]]
 > - [[Math/Polynomials/Factoring Polynomials 1|Factoring Polynomials 1]]

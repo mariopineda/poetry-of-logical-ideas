@@ -57,6 +57,7 @@ How many distinguishable arrangements of all the letters in **ASSESSMENT** begin
 > [!info] Explore Also
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 11 - Why Duplicate Letters Matter|Identical-Object Permutations - Practice 11 - Why Duplicate Letters Matter]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 9 - Words Under Different Restrictions|Counting Methods Review - Practice 9 - Words Under Different Restrictions]]
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 6 - Alternating Letters in ALARMED|Identical-Object Permutations - Practice 6 - Alternating Letters in ALARMED]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

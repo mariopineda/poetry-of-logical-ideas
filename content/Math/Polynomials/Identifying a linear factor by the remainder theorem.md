@@ -52,14 +52,14 @@ Consider the polynomial $p(x)=2x^3+7x^2-7x-12$. Determine **one nontrivial linea
 > Test $x=-1$: $p(-1)=-2+7+7-12=0$, so $(x+1)$ is a factor. Dividing gives $p(x)=(x+1)(2x^2+5x-12)$. The quadratic factors as $(2x-3)(x+4)$. Therefore $\boxed{p(x)=(x+1)(2x-3)(x+4)}$.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 1|Factoring Polynomials 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Equations 1|Polynomial Equations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Factoring Polynomials 2|Factoring Polynomials 2]]
+> - [[Math/Polynomials/Polynomial Equations 1|Polynomial Equations 1]]

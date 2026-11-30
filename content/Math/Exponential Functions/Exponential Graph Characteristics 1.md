@@ -38,16 +38,14 @@ used_in: []
 Use only the exponential graphs from [[Recognizing Function Types 1]]. For each, identify the number of $x$-intercepts, $y$-intercept, end behaviour, domain, and range.
 
 > [!abstract] Review First
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
-> - [[Math/Exponential Functions/Recognizing Function Types 1|Recognizing Function Types 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Recognizing Function Types 1|Recognizing Function Types 1]]
 > - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
+> - [[Math/Exponential Functions/Intercept of an inverse exponential model|Intercept of an inverse exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -55,6 +53,7 @@ Use only the exponential graphs from [[Recognizing Function Types 1]]. For each,
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Logarithmic Functions/Distinguishing logarithmic curves from other functions|Distinguishing logarithmic curves from other functions]]
+> - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]
 
 ## Solution
 

@@ -150,6 +150,7 @@ In each case, write a rational expression with the given variable and non-permis
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 6|Multiplying and Dividing Rational Expressions 6]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 1|Simplifying Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
+> - [[Math/Relations and Functions/Reducing a factored rational quotient|Reducing a factored rational quotient]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -162,7 +163,6 @@ In each case, write a rational expression with the given variable and non-permis
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 4|Simplifying Rational Expressions 4]]
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Sums and Differences with Binomial Denominators 3|Sums and Differences with Binomial Denominators 3]]
-> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 1|Simplifying Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Holes and Vertical Asymptotes 1|Rational Functions - Holes and Vertical Asymptotes 1]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Parameter and Removable Discontinuity 1|Rational Functions - Parameter and Removable Discontinuity 1]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 3|Simplifying Rational Expressions 3]]
@@ -175,3 +175,6 @@ In each case, write a rational expression with the given variable and non-permis
 > - [[Math/Rational Expressions & Equations/Rational Functions - Reciprocal Form and Asymptotes 1|Rational Functions - Reciprocal Form and Asymptotes 1]]
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 2|Dividing Rational Expressions 2]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Multiple Holes and Restrictions 1|Rational Functions - Multiple Holes and Restrictions 1]]
+> - [[Math/Relations and Functions/Expanding a product of rational expressions|Expanding a product of rational expressions]]
+> - [[Math/Rational Expressions & Equations/Locating a removable discontinuity|Locating a removable discontinuity]]
+> - [[Math/Relations and Functions/Rational restrictions and travel comparison|Rational restrictions and travel comparison]]

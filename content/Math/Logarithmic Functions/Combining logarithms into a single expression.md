@@ -62,14 +62,15 @@ as one logarithm $\log_b k$. Determine $k$ **to the nearest hundredth**. Show th
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Multiple equivalent representations of a logarithm|Multiple equivalent representations of a logarithm]]
+> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> _No linked questions yet._

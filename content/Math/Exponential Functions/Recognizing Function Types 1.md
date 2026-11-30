@@ -40,9 +40,7 @@ The six graphs in the figure represent linear, quadratic, cubic, or exponential 
 ![[EF_T1_Q01.png]]
 
 > [!abstract] Review First
-> - [[Math/Functions/Properties of Functions 14|Properties of Functions 14]]
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -52,7 +50,6 @@ The six graphs in the figure represent linear, quadratic, cubic, or exponential 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
 > - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 1|Polynomial Functions - Matching Equations and Graphs 1]]
 
 ## Solution

@@ -95,6 +95,8 @@ Determine the following characteristics for $y=b^x$ and $y=\log_{b}{x}, x>0$
 > - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
 > - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
 > - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
+> - [[Math/Logarithmic Functions/Converting an equation to logarithmic form|Converting an equation to logarithmic form]]
+> - [[Math/Logarithmic Functions/Finding an unknown x-coordinate on a logarithm graph|Finding an unknown x-coordinate on a logarithm graph]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -107,6 +109,7 @@ Determine the following characteristics for $y=b^x$ and $y=\log_{b}{x}, x>0$
 > - [[Math/Logarithmic Functions/Predicting logarithmic characteristics from equations|Predicting logarithmic characteristics from equations]]
 > - [[Math/Logarithmic Functions/Reading the features of a logarithmic curve|Reading the features of a logarithmic curve]]
 > - [[Math/Logarithmic Functions/Sketching increasing and decreasing logarithmic curves|Sketching increasing and decreasing logarithmic curves]]
+> - [[Math/Exponential Functions/Exponential Regression - Substance Decay 1|Exponential Regression - Substance Decay 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

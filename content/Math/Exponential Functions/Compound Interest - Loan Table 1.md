@@ -53,9 +53,7 @@ C. Write the debt model.
 D. If the balance is paid in full at the end of year 5, calculate total interest paid.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
-> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

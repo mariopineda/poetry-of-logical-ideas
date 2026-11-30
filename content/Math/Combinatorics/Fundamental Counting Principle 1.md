@@ -90,11 +90,14 @@ d) How many ways are there of arranging the Harry Potter books side by side on a
 > - [[Math/Combinatorics/Fundamental Counting Principle - Sample Space 2|Fundamental Counting Principle - Sample Space 2]]
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 2|Fundamental Counting Principle with Restrictions 2]]
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 3|Fundamental Counting Principle with Restrictions 3]]
+> - [[Math/Combinatorics/Forgotten digits of a locker code|Forgotten digits of a locker code]]
+> - [[Math/Combinatorics/Naming three-part exhibition labels|Naming three-part exhibition labels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Fundamental Counting Principle 2|Fundamental Counting Principle 2]]
+> - [[Math/Permutations and Combinations/Pair counts and one-to-one symbol encodings|Pair counts and one-to-one symbol encodings]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

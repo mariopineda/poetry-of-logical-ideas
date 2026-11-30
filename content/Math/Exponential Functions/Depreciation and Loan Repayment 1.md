@@ -196,9 +196,6 @@ D. Using the unrounded value of $n$, estimate the vehicle's resale value when th
 > **Reasonableness check:** The loan takes about six years and eight months to repay. The total interest is positive, and the vehicle's estimated resale value is less than its original value. The loan and depreciation are separate financial processes.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
-> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
 > - [[Math/Exponential Functions/Depreciation - Laptop Value 1|Depreciation - Laptop Value 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
@@ -207,6 +204,7 @@ D. Using the unrounded value of $n$, estimate the vehicle's resale value when th
 > - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 1|Doubling Time - Bacteria 1]]
 > - [[Math/Logarithmic Functions/How quickly unpaid revolving debt doubles|How quickly unpaid revolving debt doubles]]
+> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

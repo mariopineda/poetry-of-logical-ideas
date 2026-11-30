@@ -74,16 +74,14 @@ Determine the second sound source's level to the nearest decibel. Explain why th
 > The ratio becomes a difference because $\log A-\log B=\log(A/B)$.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> _No linked questions yet._

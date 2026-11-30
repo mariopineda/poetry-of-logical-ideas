@@ -70,14 +70,14 @@ Determine $A$, $B$, $C$, and $D$ and explain each pattern. Present the final val
 > The arithmetic-or-geometric assumption is necessary: without restricting the permitted pattern types, any finite sequence could have multiple possible continuations.
 
 > [!abstract] Review First
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Sequences and Series/Infinite Geometric Sequences 1|Infinite Geometric Sequences 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
+> _No linked questions yet._

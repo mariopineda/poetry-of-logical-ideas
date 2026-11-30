@@ -46,14 +46,11 @@ A. Write the future-value function.
 B. How much interest accumulates after two years?
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
-> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
-> - [[Math/Exponential Functions/Compound Interest - Savings Table 1|Compound Interest - Savings Table 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Compound Interest - Savings Table 1|Compound Interest - Savings Table 1]]
 > - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
 > - [[Math/Logarithmic Functions/Time to reach a home energy retrofit savings goal|Time to reach a home energy retrofit savings goal]]
 

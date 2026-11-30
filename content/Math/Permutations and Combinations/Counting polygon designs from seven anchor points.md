@@ -55,15 +55,16 @@ How many different triangles or quadrilaterals can be made by joining selected a
 > Any three chosen anchors form a triangle and any four chosen anchors form a quadrilateral because the points lie on a circle. Count $\binom73+\binom74=35+35=\boxed{70}$ polygons.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations 1|Combinations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Permutations and Combinations/Arrangements of a repeated-letter label|Arrangements of a repeated-letter label]]
 > - [[Math/Permutations and Combinations/Assigning unique chairs to a group|Assigning unique chairs to a group]]
+> - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
+> - [[Math/Combinatorics/Combinations 1|Combinations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
+> _No linked questions yet._

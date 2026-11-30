@@ -76,10 +76,9 @@ How many different triangles have their vertices among those points?
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations - Practice 7 - Counting Polygon Diagonals|Combinations - Practice 7 - Counting Polygon Diagonals]]
-> - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
+> _No linked questions yet._

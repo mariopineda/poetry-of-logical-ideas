@@ -77,14 +77,15 @@ Determine when it reaches the ground, to the nearest hundredth of a second, and 
 > $$
 
 > [!abstract] Review First
-> - [[Math/Quadratics/Quadratic Functions 1|Quadratic Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Relations and Functions/Domain and Range - Free-Fall Speed Model|Domain and Range - Free-Fall Speed Model]]
+> - [[Math/Polynomials/Polynomial Functions 19 — Soccer Ball|Polynomial Functions 19 — Soccer Ball]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions 19 — Soccer Ball|Polynomial Functions 19 — Soccer Ball]]
+> _No linked questions yet._

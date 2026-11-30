@@ -45,6 +45,9 @@ used_in: []
 
 For a concert poster, 11 soloists stand in a single row. The shortest soloist must stand at one of the ends, and the tallest must occupy the exact middle position. How many arrangements are possible? Explain the counting principle.
 
+> [!info]- Hint 1
+> Place the people whose positions are restricted before arranging everyone else.
+
 ## Solution
 
 > [!example]- Show solution
@@ -52,14 +55,14 @@ For a concert poster, 11 soloists stand in a single row. The shortest soloist mu
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Permutations and Combinations/Arrangements of a repeated-letter label|Arrangements of a repeated-letter label]]
 > - [[Math/Permutations and Combinations/Assigning unique chairs to a group|Assigning unique chairs to a group]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
-> [!success] Build Toward
+> [!info] Explore Also
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits|Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

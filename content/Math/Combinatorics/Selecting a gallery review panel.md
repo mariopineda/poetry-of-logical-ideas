@@ -67,7 +67,7 @@ How many distinct panels can be formed? Show why combinations, not permutations,
 > A panel is an unordered group: assigning the same people to different listed positions does not create a new panel.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

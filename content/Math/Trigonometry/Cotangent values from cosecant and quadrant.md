@@ -71,7 +71,7 @@ Determine every possible quadrant of $\theta$ and the **exact value of $\cot\the
 > $$
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 1|Sinusoidal Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -81,4 +81,4 @@ Determine every possible quadrant of $\theta$ and the **exact value of $\cot\the
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 3|Sinusoidal Function Transformations 3]]
+> _No linked questions yet._

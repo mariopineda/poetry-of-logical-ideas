@@ -62,14 +62,14 @@ Determine the values of **A** and **B**, then show the complete grid. Explain ho
 > Each row, column and irregular four-cell region contains $1,2,3,4$ exactly once. The given entries permit no other completion.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
+> _No linked questions yet._

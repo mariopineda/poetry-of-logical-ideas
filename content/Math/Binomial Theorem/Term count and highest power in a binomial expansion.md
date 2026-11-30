@@ -50,14 +50,14 @@ In the expansion $\left(x^3+\frac2x\right)^7$, how many terms appear before coll
 > $T_{k+1}=\binom7k(x^3)^{7-k}(2/x)^k=\binom7k2^k x^{21-4k}$. For $k=0,\ldots,7$ there are $\boxed{8}$ terms, with largest exponent $\boxed{21}$ and smallest $\boxed{-7}$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Exponent and Polynomial Skills 2|Exponent and Polynomial Skills 2]]
+> _No linked questions yet._

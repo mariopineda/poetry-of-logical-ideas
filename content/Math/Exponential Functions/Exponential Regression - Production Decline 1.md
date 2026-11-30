@@ -106,9 +106,7 @@ E. Estimate when weekly output first falls below six units and discuss the relia
 > Because $b<1$, output is below six **after** that crossing. For whole operating weeks, $Q(51)\approx6.17$ and $Q(52)\approx5.43$, so the first complete week with predicted output below six is **week 52**. The observed data cover only weeks 0–5, so extending the trend to approximately 51 weeks is a substantial extrapolation; production may stop or stabilize before then.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

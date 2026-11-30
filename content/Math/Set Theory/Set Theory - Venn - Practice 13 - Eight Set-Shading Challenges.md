@@ -102,6 +102,8 @@ Use a two-circle diagram for parts Aâ€“D and a three-circle diagram for parts Eâ
 
 > [!info] Explore Also
 > - [[Math/Set Theory/Set Theory 3|Set Theory 3]]
+> - [[Math/Set Theory/Reading a two-language survey Venn diagram|Reading a two-language survey Venn diagram]]
+> - [[Math/Set Theory/Union and intersection of nested sets|Union and intersection of nested sets]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

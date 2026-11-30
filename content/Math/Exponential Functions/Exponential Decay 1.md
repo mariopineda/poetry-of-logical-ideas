@@ -68,16 +68,6 @@ A laptop worth \$1,200 loses $20\%$ of its value in one year. What is it worth a
 > - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
 > - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
 > - [[Math/Exponential Functions/Exponential Growth 2|Exponential Growth 2]]
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 2|Exponential Graph Characteristics 2]]
-> - [[Math/Exponential Functions/Exponential Growth and Decay 1|Exponential Growth and Decay 1]]
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
-> - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
-> - [[Math/Exponential Functions/Half-Life - Caffeine and Sleep 1|Half-Life - Caffeine and Sleep 1]]
-> - [[Math/Exponential Functions/Half-Life - Nicotine and Vaping 1|Half-Life - Nicotine and Vaping 1]]
-> - [[Math/Exponential Functions/Half-Life - Melatonin and Sleep 1|Half-Life - Melatonin and Sleep 1]]
-> - [[Math/Exponential Functions/Half-Life - Emergency Contraception 1|Half-Life - Emergency Contraception 1]]
-> - [[Math/Exponential Functions/Half-Life - Cannabis Metabolite 1|Half-Life - Cannabis Metabolite 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

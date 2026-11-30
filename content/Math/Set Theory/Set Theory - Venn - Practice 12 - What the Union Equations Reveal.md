@@ -74,7 +74,7 @@ $$n(A)+n(C)>n(A\cup C).$$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 4 - Colour Families of Trading Cards|Set Theory - Subsets - Practice 4 - Colour Families of Trading Cards]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -59,14 +59,14 @@ Identify the **first incorrect step**, explain the algebraic error, and give the
 > Steps 1 and 2 are correct. In step 3 the leading minus sign was distributed incorrectly. The correct numerator is $x-2-x^2-5x-4=-x^2-4x-6$. Thus first error is **step 3**, and the correct result is $\boxed{\frac{-x^2-4x-6}{x(x+4)}}$, $x\ne0,-4$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
+> _No linked questions yet._

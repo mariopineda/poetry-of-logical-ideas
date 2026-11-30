@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 9
 topic: "Foundational Algebra"
 show_solution: true
 qod_id: "QOD-7714B2A3B1306CB9FB2247B2"
@@ -75,6 +76,9 @@ $$
 $$
 \frac{\displaystyle n}{\displaystyle 4} = 0
 $$
+
+> [!info]- Hint 1
+> Undo operations in reverse order. In question 5, check which value makes the original denominator zero before cross-multiplying.
 
 ## Solution
 

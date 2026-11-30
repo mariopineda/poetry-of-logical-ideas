@@ -60,14 +60,14 @@ The function $f(x)=2x-3$ has an inverse. Determine the point on its graph that i
 > The original and inverse graphs indeed share the claimed fixed point.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Notation 1|Function Notation 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Properties of Functions 1|Properties of Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Properties of Functions 2|Properties of Functions 2]]
+> _No linked questions yet._

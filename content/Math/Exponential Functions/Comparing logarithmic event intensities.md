@@ -54,14 +54,14 @@ On a logarithmic intensity scale, the event intensity is modelled by $I=I_0 10^M
 > The ratio is $\frac{I_0 10^{6.1}}{I_0 10^{5.2}}=10^{0.9}\approx\boxed{7.9}$.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
+> _No linked questions yet._

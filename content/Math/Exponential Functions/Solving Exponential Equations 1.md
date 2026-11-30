@@ -99,17 +99,15 @@ P. $(1/8)^{2x}=2^{x-3}$.
 > **Common pitfall:** $(a^m)^n=a^{mn}$, not $a^{m+n}$. Also, $b^{-k}=1/b^k$. These two rules are essential in parts d, h, and p.
 
 > [!abstract] Review First
-> - [[Math/Exponent Laws/Exponent Laws 5|Exponent Laws 5]]
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
-> - [[Math/Exponential Functions/Exponent Laws 1|Exponent Laws 1]]
-> - [[Math/Exponential Functions/Exponent Laws 2|Exponent Laws 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
 > - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
+> - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
+> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

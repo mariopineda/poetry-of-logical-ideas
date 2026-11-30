@@ -52,11 +52,10 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > At an intersection, both expressions have the same output. Which coordinate represents the solution? In part C, consider whether your graphing window is wide enough before concluding that you have found every solution.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
 > - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
-> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
 > - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
 > - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
+> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -65,12 +64,13 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
 > - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
 > - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
+> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> _No linked questions yet._
 
 ## Solution
 

@@ -55,14 +55,15 @@ Two directions are represented by points $A=(\sqrt2/2,\sqrt2/2)$ and $B=(-\sqrt3
 > Since $105^\circ<180^\circ$, this is already the smaller of the two central angles. Therefore $\boxed{\angle AOB=105^\circ}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]

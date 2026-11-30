@@ -68,14 +68,14 @@ where $T$ is in degrees Celsius and $t$ is measured in months after January 1. F
 
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Equations 1|Sinusoidal Equations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Equations 1|Sinusoidal Equations 1]]
+> _No linked questions yet._

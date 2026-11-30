@@ -61,7 +61,7 @@ An angle $\theta$ lies in Quadrant II and satisfies $\tan\theta=-3$. Determine t
 > The denominator is nonzero, so the tangent value is defined. A Quadrant II tangent is negative, consistent with the given condition.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 1|Sinusoidal Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -71,4 +71,4 @@ An angle $\theta$ lies in Quadrant II and satisfies $\tan\theta=-3$. Determine t
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 3|Sinusoidal Function Transformations 3]]
+> _No linked questions yet._

@@ -63,12 +63,12 @@ Factor $f(x)=x^3-5x^2+2x+8$ completely. Demonstrate a factor using substitution.
 > Expanding verifies the original coefficients: $x^3-5x^2+2x+8$.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 2|Factoring Polynomials 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 1|Polynomial Functions - Matching Equations and Graphs 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

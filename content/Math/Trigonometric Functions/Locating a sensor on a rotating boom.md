@@ -65,12 +65,12 @@ A rotating equipment boom is $80\text{ cm}$ long and sweeps through $120^\circ$.
 > To the nearest tenth, the required length is $\boxed{32.3\text{ cm}}$. This is positive and below the full boom length, so the geometry is feasible.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

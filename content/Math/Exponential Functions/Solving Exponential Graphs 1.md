@@ -43,9 +43,7 @@ For each graph, estimate the $x$-value at $y=5$ and $y=12$. Show horizontal read
 ![[EF_T3_Q01.png]]
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

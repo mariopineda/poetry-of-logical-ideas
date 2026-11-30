@@ -62,15 +62,14 @@ Determine the **central angle** swept out (a) exactly in radians and (b) to the 
 > so the answer to the nearest degree is $\boxed{45^\circ}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and cycle length of a rotating marker|Amplitude and cycle length of a rotating marker]]
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and midline from maximum wheel height|Amplitude and midline from maximum wheel height]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 3|Unit Circle and Trigonometric Ratios 3]]
+> _No linked questions yet._

@@ -67,7 +67,7 @@ Using both the factor information and the graph, factor $P(x)$ completely and de
 > The negative root $-2$ has multiplicity one, so the graph **crosses** there. The positive root $\boxed{x=4}$ has multiplicity two, so the graph **touches but does not cross** the $x$-axis there, as shown.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 2|Factoring Polynomials 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -77,4 +77,4 @@ Using both the factor information and the graph, factor $P(x)$ completely and de
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 2|Polynomial Functions - Analyzing a Cubic Function 2]]
+> _No linked questions yet._

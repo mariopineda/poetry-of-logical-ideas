@@ -145,6 +145,7 @@ Fully sketch $y=-2x^2+12x+32$. Include vertex and intercepts.
 > [!info] Explore Also
 > - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
 > - [[Math/Polynomials/Polynomial Functions 27 - Building a Graph|Polynomial Functions 27 - Building a Graph]]
+> - [[Math/Relations and Functions/Vertex after two translations|Vertex after two translations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

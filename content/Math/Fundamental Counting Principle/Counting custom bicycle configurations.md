@@ -57,14 +57,14 @@ A bicycle builder offers $5$ frame designs, $3$ handlebar styles, $2$ brake syst
 > There are $120$ distinct combinations; the order in which the customer makes the selections is irrelevant because the categories themselves differ.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle - Sample Space 1|Fundamental Counting Principle - Sample Space 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Fundamental Counting Principle - Sample Space 2|Fundamental Counting Principle - Sample Space 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._

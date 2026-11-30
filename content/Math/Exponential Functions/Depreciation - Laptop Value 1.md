@@ -45,8 +45,7 @@ A. Write $V(t)$ for its value after $t$ years.
 B. Find when it reaches half its purchase value, to the nearest tenth of a year.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
-> - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

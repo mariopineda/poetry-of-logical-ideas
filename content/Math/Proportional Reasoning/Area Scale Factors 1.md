@@ -87,7 +87,6 @@ Complete the table for the following rectangles.
 > The two dimensions do not have the same linear scale factor, so these rectangles are **not similar**. Therefore there is no single LSF or ASF for this row.
 
 > [!abstract] Review First
-> - [[Math/Measurement/Surface Area and Volume 1|Surface Area and Volume 1]]
 > - [[Math/Proportional Reasoning/Scale Drawings 8 - Resizing a Banner|Scale Drawings 8 - Resizing a Banner]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
@@ -95,7 +94,6 @@ Complete the table for the following rectangles.
 > [!info] Explore Also
 > - [[Math/Proportional Reasoning/Area Scale Factors 2|Area Scale Factors 2]]
 > - [[Math/Measurement/Surface Area and Volume 5|Surface Area and Volume 5]]
-> - [[Math/Measurement/Surface Area and Volume 1|Surface Area and Volume 1]]
 > - [[Math/Measurement/Unit Conversions 3|Unit Conversions 3]]
 > - [[Math/Measurement/Surface Area and Volume 4|Surface Area and Volume 4]]
 > - [[Math/Measurement/Unit Conversions 1|Unit Conversions 1]]

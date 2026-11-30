@@ -73,14 +73,14 @@ A community workshop experimented with different hourly rental prices and record
 > ![[batch13-quadratic-regression-solution.svg]]
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Polynomial Review 1|Polynomial Review 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Finding the dimensions of a shipping crate|Finding the dimensions of a shipping crate]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Predicting an unmeasured value with quadratic regression|Predicting an unmeasured value with quadratic regression]]
+> _No linked questions yet._

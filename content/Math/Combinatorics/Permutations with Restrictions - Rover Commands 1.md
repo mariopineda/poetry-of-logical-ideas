@@ -88,8 +88,7 @@ How many sequences contain **exactly one RESET command**, if all other commands 
 > $$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
-> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

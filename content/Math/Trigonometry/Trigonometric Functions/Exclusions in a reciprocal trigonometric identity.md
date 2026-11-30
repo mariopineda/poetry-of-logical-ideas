@@ -52,14 +52,15 @@ Consider the identity $\csc\theta\tan\theta=\sec\theta$. Show why the identity h
 > Using identities, $\csc\theta\tan\theta=\frac1{\sin\theta}\frac{\sin\theta}{\cos\theta}=\frac1{\cos\theta}=\sec\theta$. We must require both $\sin\theta\ne0$ and $\cos\theta\ne0$, so exclude $\boxed{\theta=\frac{n\pi}{2},\ n\in\mathbb Z}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 3|Unit Circle and Trigonometric Ratios 3]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
+> _No linked questions yet._

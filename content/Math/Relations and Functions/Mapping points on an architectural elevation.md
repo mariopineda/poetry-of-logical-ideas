@@ -58,14 +58,14 @@ A scale drawing undergoes a horizontal compression by a factor of $\frac15$ abou
 > $$\boxed{(-10,9)\mapsto(-2,12)}.$$
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
+> _No linked questions yet._

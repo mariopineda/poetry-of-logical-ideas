@@ -53,14 +53,14 @@ A soccer match must end in exactly one of three outcomes: win, draw, or loss. A 
 > The three mutually exclusive outcomes are exhaustive, so $P(L)=1-P(W)-P(D)=1-0.27-0.19=\boxed{0.54}$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Independent spinner outcomes without a picture|Independent spinner outcomes without a picture]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
+> _No linked questions yet._

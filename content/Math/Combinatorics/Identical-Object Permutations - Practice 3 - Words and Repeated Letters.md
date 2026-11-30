@@ -81,18 +81,20 @@ For each word, determine the number of **different arrangements of all its lette
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 2 - Soccer Season Records|Identical-Object Permutations - Practice 2 - Soccer Season Records]]
+> - [[Math/Permutations and Combinations/Assigning unique chairs to a group|Assigning unique chairs to a group]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations with Identical Objects 2|Permutations with Identical Objects 2]]
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 4 - Gallery Prints in Triplicate|Identical-Object Permutations - Practice 4 - Gallery Prints in Triplicate]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 4 - Gallery Prints in Triplicate|Identical-Object Permutations - Practice 4 - Gallery Prints in Triplicate]]
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 6 - Alternating Letters in ALARMED|Identical-Object Permutations - Practice 6 - Alternating Letters in ALARMED]]
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 10 - ASSESSMENT With Fixed Ends|Identical-Object Permutations - Practice 10 - ASSESSMENT With Fixed Ends]]
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 11 - Why Duplicate Letters Matter|Identical-Object Permutations - Practice 11 - Why Duplicate Letters Matter]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 6 - Paired Paper Lanterns|Counting Methods Review - Practice 6 - Paired Paper Lanterns]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 9 - Words Under Different Restrictions|Counting Methods Review - Practice 9 - Words Under Different Restrictions]]
+> - [[Math/Permutations and Combinations/Arrangements of a repeated-letter label|Arrangements of a repeated-letter label]]

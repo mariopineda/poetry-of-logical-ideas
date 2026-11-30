@@ -65,14 +65,14 @@ Using the graph, **estimate** the $x$-coordinate where the signal reaches the th
 > The exponential is strictly increasing, so it meets the horizontal line exactly once. The graph and the algebra agree.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
+> _No linked questions yet._

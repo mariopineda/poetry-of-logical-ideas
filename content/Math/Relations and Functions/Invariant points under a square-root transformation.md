@@ -70,14 +70,14 @@ For each function, determine the **number of points invariant** under $y\mapsto\
 > Each count agrees with intersections of the original curves with the horizontal levels $y=0$ and $y=1$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Absolute Value Equations 1|Absolute Value Equations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Absolute Value Equations 2|Absolute Value Equations 2]]
+> - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
+> _No linked questions yet._

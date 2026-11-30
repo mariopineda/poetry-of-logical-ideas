@@ -65,15 +65,14 @@ For the transformation $g(x)=\sqrt{f(x)}$, use the graph and algebra to **determ
 > $$\boxed{(-4,0),\quad (2,0),\quad (-1-\sqrt{10},1),\quad (-1+\sqrt{10},1).}$$
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 1|Factoring Polynomials 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Annual compound growth over nine years|Annual compound growth over nine years]]
-> - [[Math/Relations and Functions/Changing exponential form to logarithmic form|Changing exponential form to logarithmic form]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Domain and Range - Reciprocal and Quadratic Functions|Domain and Range - Reciprocal and Quadratic Functions]]
+> _No linked questions yet._

@@ -61,4 +61,4 @@ A science club can form exactly $231$ unordered pairs of members. Determine its 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
+> _No linked questions yet._

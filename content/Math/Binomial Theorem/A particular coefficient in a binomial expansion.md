@@ -44,6 +44,9 @@ used_in: []
 
 Expand $(2x-1)^9$ conceptually using the binomial theorem. Determine the coefficient of the seventh term when the expansion is written in descending powers of $x$. Show how the term number determines the binomial index.
 
+> [!info]- Hint 1
+> The first term uses index zero. What index corresponds to the seventh term in descending powers?
+
 ## Solution
 
 > [!example]- Show solution

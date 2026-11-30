@@ -52,7 +52,7 @@ A workshop has $12$ authorized supervisors. Any group of $5$ different superviso
 > Use combinations because order does not matter: $\binom{12}{5}=\frac{12!}{5!7!}=\boxed{792}$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -62,4 +62,4 @@ A workshop has $12$ authorized supervisors. Any group of $5$ different superviso
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
+> _No linked questions yet._

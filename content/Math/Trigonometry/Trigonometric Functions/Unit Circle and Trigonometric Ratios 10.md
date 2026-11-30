@@ -70,6 +70,9 @@ Find $\theta$ exactly for $0\leq\theta<2\pi$.
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 9|Unit Circle and Trigonometric Ratios 9]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
+> - [[Math/Trigonometry/Trigonometric Functions/Combining logarithms with cosecant in quadrant two|Combining logarithms with cosecant in quadrant two]]
+> - [[Math/Trigonometry/Trigonometric Functions/Rotating a terminal-arm point on the unit circle|Rotating a terminal-arm point on the unit circle]]
+> - [[Math/Trigonometry/Trigonometric Functions/Solving a secant quadratic and general angle solutions|Solving a secant quadratic and general angle solutions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

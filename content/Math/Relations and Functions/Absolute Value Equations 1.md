@@ -74,6 +74,7 @@ Express the following without absolute values: $|x+7|$
 
 > [!info] Explore Also
 > - [[Math/Relations and Functions/Absolute Value Equations 2|Absolute Value Equations 2]]
+> - [[Math/Relations and Functions/Range of a product of absolute-value models|Range of a product of absolute-value models]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

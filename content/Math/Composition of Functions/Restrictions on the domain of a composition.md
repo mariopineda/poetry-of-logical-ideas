@@ -52,14 +52,14 @@ A monitoring system uses $f(x)=x^2-x-6$ and $g(u)=\frac{5}{u-4}-2$. Define $h=g\
 > The outer function requires $u\ne4$, so $f(x)\ne4$. Solve $x^2-x-6=4$, giving $x^2-x-10=0$. Thus $x=\frac{1\pm\sqrt{41}}2$. Therefore $\boxed{D_h=\{x\in\mathbb R:x\ne(1-\sqrt{41})/2,\ x\ne(1+\sqrt{41})/2\}}$.
 
 > [!abstract] Review First
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Domain and Range - Reciprocal and Quadratic Functions|Domain and Range - Reciprocal and Quadratic Functions]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._

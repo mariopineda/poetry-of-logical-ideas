@@ -60,9 +60,9 @@ For $y=(x-2)^2(x+4)$, state the degree, real $x$-intercepts, domain, and range. 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Predicting a quadratic regression value|Predicting a quadratic regression value]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Quadratics/Quadratic Equations 2|Quadratic Equations 2]]
+> _No linked questions yet._

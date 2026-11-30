@@ -65,14 +65,17 @@ Explain why division creates an additional restriction, and simplify the express
 > The simplified result does not eliminate the four exclusions.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> - [[Math/Rational Expressions/Simplifying a rational expression with a restriction|Simplifying a rational expression with a restriction]]
+> - [[Math/Rational Expressions/Three non-permissible inputs of a rational function|Three non-permissible inputs of a rational function]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> - [[Math/Rational Expressions & Equations/Restrictions on a composite rational function|Restrictions on a composite rational function]]
+> - [[Math/Rational Expressions/Subtracting rational expressions with different denominators|Subtracting rational expressions with different denominators]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> - [[Math/Rational Expressions & Equations/Distinguishing a removable hole from a vertical asymptote|Distinguishing a removable hole from a vertical asymptote]]

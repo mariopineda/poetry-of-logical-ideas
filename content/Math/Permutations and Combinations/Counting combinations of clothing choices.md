@@ -59,12 +59,13 @@ What is the **minimum number of different tops** needed to offer all 30 outfits?
 > Check: $5\times3\times2=30$ different outfits. Since the number of tops is a whole number, no rounding is needed.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -55,12 +55,12 @@ How many different teams can be formed if the two technician slots and two usher
 > $$\binom31\binom52\binom62=3\cdot10\cdot15=\boxed{450}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations - Practice 12 - Chamber Ensemble Casting|Combinations - Practice 12 - Chamber Ensemble Casting]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 12 - Chamber Ensemble Casting|Combinations - Practice 12 - Chamber Ensemble Casting]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

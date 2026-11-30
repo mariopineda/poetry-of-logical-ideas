@@ -106,6 +106,7 @@ Solve $|x^2-5x+2|=2$
 
 > [!info] Explore Also
 > - [[Math/Relations and Functions/Absolute Value Equations 1|Absolute Value Equations 1]]
+> - [[Math/Relations and Functions/Domain and range after horizontal stretching|Domain and range after horizontal stretching]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

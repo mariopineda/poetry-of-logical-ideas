@@ -81,7 +81,7 @@ A chemical tracer in a sealed laboratory sample is measured hourly. Its measured
 > so $\boxed{\lvert M\cap S\rvert=28}$ employees work with both methods.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -91,4 +91,4 @@ A chemical tracer in a sealed laboratory sample is measured hourly. Its measured
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
+> _No linked questions yet._

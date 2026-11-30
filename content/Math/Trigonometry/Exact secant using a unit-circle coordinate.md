@@ -66,7 +66,7 @@ Determine $k$ and the exact value of $\sec\theta$. Explain how the quadrant dete
 > $$
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 1|Sinusoidal Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -76,4 +76,4 @@ Determine $k$ and the exact value of $\sec\theta$. Explain how the quadrant dete
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 3|Sinusoidal Function Transformations 3]]
+> _No linked questions yet._

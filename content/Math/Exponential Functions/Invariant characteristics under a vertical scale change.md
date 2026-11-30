@@ -57,14 +57,14 @@ A function $f(x)=2^{x-1}-5$ is changed to $g(x)=4f(x)$. Identify **two** of the 
 > The other three features change: the range is multiplied from $(-5,\infty)$ to $(-20,\infty)$, the horizontal asymptote changes from $y=-5$ to $y=-20$, and the $y$-intercept changes from $-9/2$ to $-18$. Thus the two invariant characteristics are **domain** and **$x$-intercept**.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
+> _No linked questions yet._

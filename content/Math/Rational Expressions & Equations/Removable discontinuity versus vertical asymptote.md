@@ -56,14 +56,15 @@ Identify every non-permissible value and determine which produces a **hole** and
 > The original denominator is zero at $x=2$ and $x=4$. Cancelling $x-2$ leaves $f(x)=\frac{x+5}{x-4}$ for $x\ne2,4$. The cancelled factor creates a hole at $x=2$ with height $\frac{2+5}{2-4}=-\frac72$; the remaining denominator creates the vertical asymptote $\boxed{x=4}$. Thus the hole is $\boxed{(2,-7/2)}$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Rational Expressions & Equations/Rational Expressions - Error Analysis 1|Rational Expressions - Error Analysis 1]]
+> - [[Math/Rational Expressions & Equations/Rational Expressions - Field Model 1|Rational Expressions - Field Model 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Rational Expressions - Field Model 1|Rational Expressions - Field Model 1]]
+> _No linked questions yet._

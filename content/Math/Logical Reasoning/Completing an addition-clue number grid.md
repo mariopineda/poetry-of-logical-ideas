@@ -64,14 +64,14 @@ Determine $A$, $B$, $C$, and $D$ and verify each row, column, and the indicated 
 > Thus $\boxed{(A,B,C,D)=(4,8,6,3)}$. Verify rows: $4+5+8=17$, $7+6+2=15$, $3+4+6=13$; columns: $4+7+3=14$, $5+6+4=15$, $8+2+6=16$; diagonal: $4+6+6=16$. No row or column repeats a digit.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 5 - Known and Unknown Complements|Set Theory - Subsets - Practice 5 - Known and Unknown Complements]]
+> _No linked questions yet._

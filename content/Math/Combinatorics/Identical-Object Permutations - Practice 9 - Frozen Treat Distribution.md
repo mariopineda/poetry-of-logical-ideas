@@ -57,7 +57,7 @@ How many distinct flavour assignments are possible?
 > The specific treats within a flavour are not distinguishable, but the campers are.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 8 - Coloured Bead Row|Identical-Object Permutations - Practice 8 - Coloured Bead Row]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

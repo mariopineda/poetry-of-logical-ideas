@@ -80,10 +80,9 @@ A community garden is rectangular, measuring **240 m by 90 m**. Draw a scale pla
 
 > [!info] Explore Also
 > - [[Math/Proportional Reasoning/Area Scale Factors 2|Area Scale Factors 2]]
-> - [[Math/Proportional Reasoning/Scale Drawings 4 - Outdoor Exhibit|Scale Drawings 4 - Outdoor Exhibit]]
 > - [[Math/Proportional Reasoning/Scale Drawings 6 - Park Map Distance|Scale Drawings 6 - Park Map Distance]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Proportional Reasoning/Scale Drawings 4 - Outdoor Exhibit|Scale Drawings 4 - Outdoor Exhibit]]
+> _No linked questions yet._

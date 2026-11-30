@@ -64,14 +64,14 @@ Determine the maximum possible output of $f$. Decide, with justification, whethe
 > Indeed $f(3)=49-4=45\ne55$, independently confirming the decision. The original quadratic has domain $\mathbb R$ and range $(-\infty,49]$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

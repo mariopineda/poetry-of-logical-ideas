@@ -63,14 +63,15 @@ Find the vertex of $g$, identifying the horizontal and vertical shifts. Explain 
 > Equivalently, $g(x)=((x-5)+3)^2-2+4=(x-2)^2+2$, which confirms the vertex.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

@@ -66,14 +66,14 @@ Let $f(x)=x^2-3x$ and $g(x)=\dfrac{2}{x+1}$. Define $h(x)=g(x)+(f\circ g)(x)$. C
 > The input $x=3$ is permissible because $x+1\ne0$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Absolute Value Equations 1|Absolute Value Equations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Absolute Value Equations 2|Absolute Value Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
+> _No linked questions yet._

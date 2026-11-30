@@ -58,9 +58,6 @@ y=7\left(\frac12\right)^x
 $$
 
 > [!abstract] Review First
-> - [[Math/Exponent Laws/Exponent Laws 5|Exponent Laws 5]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
-> - [[Math/Exponential Functions/Exponent Laws 1|Exponent Laws 1]]
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
@@ -68,6 +65,7 @@ $$
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
 > - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

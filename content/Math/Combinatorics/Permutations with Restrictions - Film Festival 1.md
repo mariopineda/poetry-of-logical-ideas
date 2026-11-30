@@ -101,7 +101,6 @@ How many of the alternating screening orders begin with a documentary?
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
-> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -78,11 +78,9 @@ Using a balance scale and no standard weights, explain how to guarantee finding 
 
 > [!info] Explore Also
 > - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
-> - [[Math/Set Theory/Set Theory 1|Set Theory 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Set Theory/Set Theory 2|Set Theory 2]]
 > - [[Math/Set Theory/Set Theory 3|Set Theory 3]]
-> - [[Math/Set Theory/Set Theory 1|Set Theory 1]]

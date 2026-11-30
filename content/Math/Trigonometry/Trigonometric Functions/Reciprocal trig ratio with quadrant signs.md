@@ -52,14 +52,15 @@ An angle $\theta$ lies in quadrant IV and $\sec\theta=\frac{17}{15}$. Find the e
 > Since $\cos\theta=15/17$, a $8$-$15$-$17$ triangle gives $|\sin\theta|=8/17$. In quadrant IV, sine is negative, so $\sin\theta=-8/17$ and $\boxed{\csc\theta=-17/8}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
+> _No linked questions yet._

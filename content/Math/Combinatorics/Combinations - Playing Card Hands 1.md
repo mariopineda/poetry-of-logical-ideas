@@ -76,6 +76,7 @@ A standard deck of playing cards contains 52 cards, including 13 cards of each s
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Combinations 1|Combinations 1]]
+> - [[Math/Combinatorics/Either a triangle or a blue token|Either a triangle or a blue token]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

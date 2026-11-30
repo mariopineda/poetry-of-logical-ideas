@@ -64,14 +64,14 @@ The sensor measurement is modelled by $s(t)=a\cos[b(t-c)]+d$. Determine the posi
 > The amplitude is $120$ m, agreeing with the track radius. A valid model when the robot starts at its lowest point is $s(t)=135-120\cos(\pi t/3)$. This has minimum $15$ m and maximum $255$ m.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Angular Measure 1|Angular Measure 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
 > - [[Math/Trigonometry/Trigonometric Functions/Angular Measure 2|Angular Measure 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
+> [!info] Explore Also
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
+> _No linked questions yet._

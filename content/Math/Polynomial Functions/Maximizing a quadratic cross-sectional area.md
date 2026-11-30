@@ -69,14 +69,14 @@ The channel's cross-sectional area is $A(x)=x(36-2x)$. Determine the side height
 > The maximum area is $A(9)=9(36-18)=\boxed{162\text{ cm}^2}$. Both dimensions are positive and the vertex lies inside the physical domain.
 
 > [!abstract] Review First
-> - [[Math/Quadratics/Quadratic Functions 1|Quadratic Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Quadratics/Quadratic Equations 1|Quadratic Equations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Domain and Range - Reciprocal and Quadratic Functions|Domain and Range - Reciprocal and Quadratic Functions]]
+> _No linked questions yet._

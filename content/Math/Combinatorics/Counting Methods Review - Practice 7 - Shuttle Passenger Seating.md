@@ -74,11 +74,11 @@ A community shuttle has **nine distinct passenger seats**. The driver is fixed a
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Permutation Formula - Practice 3 - Festival Volunteer Roles|Permutation Formula - Practice 3 - Festival Volunteer Roles]]
+> - [[Math/Combinatorics/Permutation Formula - Practice 2 - Seven Rare Minerals|Permutation Formula - Practice 2 - Seven Rare Minerals]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Permutation Formula - Practice 2 - Seven Rare Minerals|Permutation Formula - Practice 2 - Seven Rare Minerals]]
 > - [[Math/Combinatorics/Reserved seat on a shuttle|Reserved seat on a shuttle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

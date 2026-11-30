@@ -70,11 +70,6 @@ A community has 2,000 residents. Its population rises by $10\%$ in the first yea
 > - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
 > - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
 > - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
-> - [[Math/Exponential Functions/Exponential Growth and Decay 1|Exponential Growth and Decay 1]]
-> - [[Math/Exponential Functions/Exponential Growth and Decay 2|Exponential Growth and Decay 2]]
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
-> - [[Math/Exponential Functions/Exponential Growth - Information Spread 1|Exponential Growth - Information Spread 1]]
-> - [[Math/Exponential Functions/Compound Interest - Annual Savings 1|Compound Interest - Annual Savings 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

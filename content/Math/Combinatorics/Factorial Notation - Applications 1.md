@@ -95,6 +95,7 @@ How many different arrangements are possible for first, second, and third place?
 > [!abstract] Review First
 > - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
+> - [[Math/Counting Methods/When order matters and when it does not|When order matters and when it does not]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -103,6 +104,9 @@ How many different arrangements are possible for first, second, and third place?
 > - [[Math/Combinatorics/Factorial Notation - Applications 3|Factorial Notation - Applications 3]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 4 - Science Fair Flags|Factorial Notation - Applications 4 - Science Fair Flags]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 8 - Observatory Demonstrations|Factorial Notation - Applications 8 - Observatory Demonstrations]]
+> - [[Math/Counting Methods/Arranging passengers with a fixed driver|Arranging passengers with a fixed driver]]
+> - [[Math/Combinatorics/Assigning lockers with two fixed ends|Assigning lockers with two fixed ends]]
+> - [[Math/Counting Methods/Two coordinators at opposite ends|Two coordinators at opposite ends]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -54,7 +54,7 @@ Classify each of these situations as a permutation or a combination, and justify
 > Combinations are used when order does not matter: $\boxed{(a),(c),(e)}$. Permutations are needed when distinct ordering or ranking matters: $\boxed{(b),(d)}$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -65,3 +65,4 @@ Classify each of these situations as a permutation or a combination, and justify
 
 > [!success] Build Toward
 > - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
+> - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]

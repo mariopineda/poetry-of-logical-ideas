@@ -60,14 +60,14 @@ The function $P(x)=(x+4)(x-1)(2x-3)$ is transformed into $N(x)=P\!\left(\frac{x}
 > Each result can be substituted into $P(x/3)$ to give a zero factor.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 2|Factoring Polynomials 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 1|Polynomial Functions - Matching Equations and Graphs 1]]
+> _No linked questions yet._

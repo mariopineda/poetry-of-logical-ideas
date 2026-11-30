@@ -59,15 +59,15 @@ A calibration curve is defined for all real inputs by $f(x)=9(0.6)^x-16$. Determ
 > Because $0<0.6<1$, the exponential function is one-to-one, and the inverse exists over the full function range. Therefore the inverse's $y$-intercept is $\boxed{(0,-1.13)}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Beginning a logarithmic solution|Beginning a logarithmic solution]]
 > - [[Math/Exponential Functions/Building a compound depreciation model|Building a compound depreciation model]]
+> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
+> _No linked questions yet._

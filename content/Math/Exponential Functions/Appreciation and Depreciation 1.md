@@ -51,6 +51,9 @@ D. $y=2600(0.97)^t$
 
 E. $y=750(0.2)^t$.
 
+> [!info]- Hint 1
+> For each model, look at the base of the exponential expression. How does a factor above or below one relate to percent change?
+
 ## Solution
 
 > [!example]- Show solution
@@ -70,15 +73,16 @@ E. $y=750(0.2)^t$.
 > **Common mistake:** A factor of $0.2$ does **not** mean a $20\%$ decrease. It means $20\%$ remains, so $80\%$ has been lost.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
-> - [[Math/Exponential Functions/Exponential Growth 2|Exponential Growth 2]]
+> - [[Math/Exponential Functions/Building a compound depreciation model|Building a compound depreciation model]]
+> - [[Math/Foundations/Percentages 1|Percentages 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Compound Interest - Annual Savings 1|Compound Interest - Annual Savings 1]]
 > - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
+> - [[Math/Exponential Functions/Finding the first incorrect step in an exponential solution|Finding the first incorrect step in an exponential solution]]
+> - [[Math/Exponential Functions/Interpreting an exponential elimination model|Interpreting an exponential elimination model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

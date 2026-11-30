@@ -60,14 +60,14 @@ Solve $5^{x-2}=25^{2x-1}$ algebraically, without using a graph. Verify your answ
 > Check in the original equation: $5^{-2}=\tfrac1{25}$ and $25^{-1}=\tfrac1{25}$, so the answer is valid.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
+> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
+> _No linked questions yet._

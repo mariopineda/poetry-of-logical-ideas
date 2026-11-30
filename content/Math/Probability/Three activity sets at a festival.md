@@ -61,14 +61,14 @@ At a nature festival, 54 visitors reported participating in archery ($A$), climb
 > The total in $B$ is $7+6+4+4=\boxed{21}$. The universe check is $8+7+18+6+5+4+4+2=54$, as required.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 7 - Workshop Preferences|Set Theory - Venn - Practice 7 - Workshop Preferences]]
+> - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations - Practice 3 - Field Study Volunteers|Combinations - Practice 3 - Field Study Volunteers]]
+> _No linked questions yet._

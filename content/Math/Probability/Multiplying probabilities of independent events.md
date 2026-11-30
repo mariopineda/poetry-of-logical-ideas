@@ -66,13 +66,12 @@ Assuming that the time-of-day and month classifications are **independent**, wha
 > Rounded to the nearest hundredth, this is $\boxed{0.04}$. The unrounded product is 0.0352; this is a **joint probability**, not the sum $0.38$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle - Sample Space 1|Fundamental Counting Principle - Sample Space 1]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Fundamental Counting Principle - Sample Space 2|Fundamental Counting Principle - Sample Space 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

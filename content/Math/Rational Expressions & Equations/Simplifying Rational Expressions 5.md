@@ -172,6 +172,9 @@ $$
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 3|Simplifying Rational Expressions 3]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 4|Simplifying Rational Expressions 4]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 6|Simplifying Rational Expressions 6]]
+> - [[Math/Rational Expressions/Simplifying a rational expression with a restriction|Simplifying a rational expression with a restriction]]
+> - [[Math/Rational Expressions/Subtracting rational expressions with different denominators|Subtracting rational expressions with different denominators]]
+> - [[Math/Rational Expressions/Three non-permissible inputs of a rational function|Three non-permissible inputs of a rational function]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -181,4 +184,4 @@ $$
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 1|Adding and Subtracting Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
-> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 6|Simplifying Rational Expressions 6]]
+> - [[Math/Rational Expressions and Equations/Simplifying products of algebraic powers|Simplifying products of algebraic powers]]

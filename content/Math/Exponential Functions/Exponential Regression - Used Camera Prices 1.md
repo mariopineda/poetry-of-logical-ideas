@@ -88,9 +88,6 @@ C. Determine percentage loss per year, to nearest whole percent.
 > **Interpretation:** The observations cover ages 2–6 years. Estimating the price at age 0 is **backward extrapolation**, not a recorded retail price. Condition, model changes, and market fluctuations could affect actual prices.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
 > - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
 > - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
 > - [[Math/Exponential Functions/Depreciation and Loan Repayment 1|Depreciation and Loan Repayment 1]]

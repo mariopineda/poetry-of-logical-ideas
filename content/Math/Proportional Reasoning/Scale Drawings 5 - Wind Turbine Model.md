@@ -68,14 +68,13 @@ A small wind-turbine model has a **total height of 24 cm**, measured **from the 
 
 > [!abstract] Review First
 > - [[Math/Proportional Reasoning/Scale Drawings 1 - Classifying Enlargements and Reductions|Scale Drawings 1 - Classifying Enlargements and Reductions]]
-> - [[Math/Proportional Reasoning/Scale Drawings 2 - Lighthouse Model|Scale Drawings 2 - Lighthouse Model]]
 > - [[Math/Proportional Reasoning/Scale Factors 1|Scale Factors 1]]
 > - [[Math/Measurement/Unit Conversions 1|Unit Conversions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Proportional Reasoning/Scale Drawings 2 - Lighthouse Model|Scale Drawings 2 - Lighthouse Model]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

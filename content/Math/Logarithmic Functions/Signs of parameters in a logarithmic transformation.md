@@ -64,13 +64,14 @@ Determine the **signs** of $a$ and $h$. Use both the direction of the curve and 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Predicting logarithmic characteristics from equations|Predicting logarithmic characteristics from equations]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
+> [!info] Explore Also
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> _No linked questions yet._

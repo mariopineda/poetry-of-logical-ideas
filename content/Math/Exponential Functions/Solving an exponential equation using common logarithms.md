@@ -54,7 +54,7 @@ Solve $7=10^{x-5}$ and give $x$ to the nearest hundredth. Show the logarithmic s
 > Taking the common logarithm gives $\log 7=x-5$. Therefore $x=5+\log 7\approx\boxed{5.85}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -64,4 +64,4 @@ Solve $7=10^{x-5}$ and give $x$ to the nearest hundredth. Show the logarithmic s
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> _No linked questions yet._

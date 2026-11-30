@@ -79,14 +79,15 @@ Assuming every code consistent with these clues is equally likely, determine the
 > A leading zero is allowed because the code is a string of five digit characters, not necessarily a five-digit integer.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Counting Methods Review - Practice 12 - Binary Smart-Lock Tiles|Counting Methods Review - Practice 12 - Binary Smart-Lock Tiles]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes|Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes]]
+> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]

@@ -115,6 +115,7 @@ Show how you determined the values of $a$, $b$, and $d$.
 > [!info] Explore Also
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 2|Sinusoidal Functions - Equation from Characteristics 2]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 3|Sinusoidal Functions - Equation from Characteristics 3]]
+> - [[Math/Sinusoidal Functions/Amplitude and frequency from wildlife counts|Amplitude and frequency from wildlife counts]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

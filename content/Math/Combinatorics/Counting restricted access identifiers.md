@@ -62,14 +62,14 @@ Calculate the total number of identifiers and show why the two cases must be **a
 > Therefore, the total is $\boxed{42+24=66}$ identifiers. Multiplying the case counts would incorrectly require both middle letters in the same code.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 10 - Science Exhibition Judging Panel|Combinations - Practice 10 - Science Exhibition Judging Panel]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 14 - Research Team Lineup|Counting Methods Review - Practice 14 - Research Team Lineup]]
+> _No linked questions yet._

@@ -44,7 +44,7 @@ Use deductive reasoning to prove that the sum of three consecutive integers is a
 >
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Inductive Reasoning 1|Inductive Reasoning 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -52,7 +52,6 @@ Use deductive reasoning to prove that the sum of three consecutive integers is a
 > - [[Math/Reasoning/Deductive Reasoning 2|Deductive Reasoning 2]]
 > - [[Math/Reasoning/Inductive Reasoning 2|Inductive Reasoning 2]]
 > - [[Math/Reasoning/Inductive Reasoning 3|Inductive Reasoning 3]]
-> - [[Math/Reasoning/Inductive Reasoning 1|Inductive Reasoning 1]]
 > - [[Math/Reasoning/Inductive Reasoning 4|Inductive Reasoning 4]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

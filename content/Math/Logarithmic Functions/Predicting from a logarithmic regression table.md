@@ -71,12 +71,11 @@ Use logarithmic regression of the form $h=a+b\ln t$ to estimate the average heig
 > The predicted height is $\boxed{16\text{ cm}}$ to the nearest centimetre. This is an extrapolation beyond the six observed weeks, so the model's reliability is not guaranteed.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption|Modelling the timing of electric vehicle adoption]]
 > - [[Math/Logarithmic Functions/Radiocarbon regression for archaeological wood samples|Radiocarbon regression for archaeological wood samples]]
 

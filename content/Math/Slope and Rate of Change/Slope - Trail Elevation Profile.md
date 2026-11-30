@@ -74,7 +74,6 @@ A trail follows the points $S$, $A$, $B$, $C$, and $D$ on the elevation profile 
 
 > [!abstract] Review First
 > - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
-> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
 > - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
 > - [[Math/Slope and Rate of Change/Slope - Ramp Run and Road Grade|Slope - Ramp Run and Road Grade]]
 > - [[Math/Slope and Rate of Change/Slope - Roof Pitch and Comparing Hills|Slope - Roof Pitch and Comparing Hills]]
@@ -83,6 +82,7 @@ A trail follows the points $S$, $A$, $B$, $C$, and $D$ on the elevation profile 
 
 > [!info] Explore Also
 > - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
+> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

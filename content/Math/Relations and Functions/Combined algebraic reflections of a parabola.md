@@ -72,14 +72,14 @@ A new graph is defined by $g(x)=-f(-x)$. Expand and simplify $g(x)$ and explain 
 > The inner minus sign reflects the original graph in the **$y$-axis**, and the outer minus sign reflects that image in the **$x$-axis**. These reflections are also equivalent to a half-turn about the origin.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

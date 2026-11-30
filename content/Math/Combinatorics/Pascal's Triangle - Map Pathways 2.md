@@ -89,4 +89,4 @@ Using **Pascal's Triangle**, determine the number of distinct shortest pathways 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
+> _No linked questions yet._

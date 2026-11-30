@@ -52,14 +52,14 @@ An instrument assigns a level $L$ to a signal intensity $I$ using $I=I_0 10^L$, 
 > Since $I_2/I_1=1/250$, we have $10^{L_2-L_1}=1/250$. Taking base-ten logs gives $L_2-6.4=-\log_{10}250$, hence $L_2=6.4-2.39794\ldots=\boxed{4.0}$ to the nearest tenth. $I_0$ cancels from the ratio.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
+> _No linked questions yet._

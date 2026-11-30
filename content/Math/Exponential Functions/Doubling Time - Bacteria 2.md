@@ -41,9 +41,7 @@ used_in: []
 A research technician is monitoring a slowly growing bacterial culture. At the start of an experiment there are 240 organisms, and the measured population is modelled as doubling every $10$ hours. The technician wants to know when the population could reach 245,760 organisms if the same conditions persist. Solve algebraically for the elapsed time and confirm the result on a graph.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
 > - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
-> - [[Math/Exponential Functions/Exponential Growth 2|Exponential Growth 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -51,6 +49,7 @@ A research technician is monitoring a slowly growing bacterial culture. At the s
 > - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
 > - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
 > - [[Math/Logarithmic Functions/Doubling time of a conservation reserve|Doubling time of a conservation reserve]]
+> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

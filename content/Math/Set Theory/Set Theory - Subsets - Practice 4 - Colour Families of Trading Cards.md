@@ -78,12 +78,12 @@ A collector has **40 distinct cards**: 10 red dragon, 10 red comet, 10 blue moon
 > $$n(D\cup M)=10+10=\boxed{20}.$$
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 3 - Library Shelves and Subsets|Set Theory - Subsets - Practice 3 - Library Shelves and Subsets]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 3 - Library Shelves and Subsets|Set Theory - Subsets - Practice 3 - Library Shelves and Subsets]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

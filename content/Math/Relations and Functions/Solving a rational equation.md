@@ -76,11 +76,12 @@ State the original non-permissible value and **verify** the solution by substitu
 
 > [!abstract] Review First
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
+> - [[Math/Rational Expressions & Equations/Solving Rational Equations 2|Solving Rational Equations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Rational Expressions & Equations/Solving Rational Equations 2|Solving Rational Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

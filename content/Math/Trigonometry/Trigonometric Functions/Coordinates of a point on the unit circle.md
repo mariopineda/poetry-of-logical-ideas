@@ -52,14 +52,15 @@ A rotating marker stops at a terminal-arm angle of $\theta=215^\circ$ in standar
 > On the unit circle the coordinates are $(\cos\theta,\sin\theta)$. Since $215^\circ$ lies in quadrant III, both coordinates are negative. $\cos215^\circ\approx-0.81915$ and $\sin215^\circ\approx-0.57358$. Therefore the point is $\boxed{(-0.82,-0.57)}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 4|Unit Circle and Trigonometric Ratios 4]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]

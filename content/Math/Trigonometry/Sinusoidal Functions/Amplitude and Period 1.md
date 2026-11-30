@@ -115,7 +115,6 @@ State the following for the function $f(x)=\sin{x}$ defined on the set of real n
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 3|Unit Circle and Trigonometric Ratios 3]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
-> - [[Math/Trigonometry/Trigonometric Functions/Angular Measure 1|Angular Measure 1]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 10|Unit Circle and Trigonometric Ratios 10]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 7|Unit Circle and Trigonometric Ratios 7]]
 
@@ -124,3 +123,6 @@ State the following for the function $f(x)=\sin{x}$ defined on the set of real n
 > [!success] Build Toward
 > - [[Math/Sinusoidal Functions/Amplitude and frequency from wildlife counts|Amplitude and frequency from wildlife counts]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Oscillating platform and repeated selections|Oscillating platform and repeated selections]]
+> - [[Math/Trigonometric Functions/Elapsed time between two sinusoidal temperatures|Elapsed time between two sinusoidal temperatures]]
+> - [[Math/Trigonometric Functions/Height model for a rotating observation platform|Height model for a rotating observation platform]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Water levels and two-event availability probabilities|Water levels and two-event availability probabilities]]

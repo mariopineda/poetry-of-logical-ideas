@@ -70,7 +70,7 @@ How many different three-word labels begin with **either Alpine or Boreal**? Sho
 > Order matters because the words have distinct roles (first, second, and third), but we do not multiply by $3!$ because those positions are predetermined.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -80,4 +80,4 @@ How many different three-word labels begin with **either Alpine or Boreal**? Sho
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 11 - Two-Part Snack Special|Counting Methods Review - Practice 11 - Two-Part Snack Special]]
+> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]

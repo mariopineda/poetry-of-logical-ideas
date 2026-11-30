@@ -52,15 +52,15 @@ A survey finds that $76\%$ of people own a laptop, $71\%$ own a tablet, and $19\
 > The overlap is $71\%-19\%=52\%$, so the events are **not** mutually exclusive. The union is $76\%+71\%-52\%=\boxed{95\%}$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
 > - [[Math/Probability/Identifying mutually exclusive event pairs|Identifying mutually exclusive event pairs]]
+> - [[Math/Probability/Converting a probability to odds in favour|Converting a probability to odds in favour]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
+> _No linked questions yet._

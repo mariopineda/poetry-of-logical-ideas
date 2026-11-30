@@ -59,14 +59,14 @@ Let $f(x)=x^2+2x+7$ and $g(x)=3x+2$. Express $(f\circ g)(x)$ in the form $ax^2+b
 > Comparison with $ax^2+bx+c$ yields $\boxed{a=9,\ b=18,\ c=15}$. The $y$-intercept is independently checked using $f(g(0))=f(2)=4+4+7=15$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Notation 1|Function Notation 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Notation 3|Function Notation 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Properties of Functions 2|Properties of Functions 2]]
+> _No linked questions yet._

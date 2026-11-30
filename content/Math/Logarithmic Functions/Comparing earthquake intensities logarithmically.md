@@ -62,12 +62,11 @@ Calculate how many times as intense the stronger earthquake is, **to the nearest
 > Thus the stronger earthquake is approximately $\boxed{25\text{ times as intense}}$. The magnitude difference itself is not the intensity ratio.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
 > - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
 

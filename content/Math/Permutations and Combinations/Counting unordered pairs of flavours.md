@@ -58,7 +58,7 @@ How many distinct two-extract combinations are possible if the order of mixing d
 > The division by $2$ accounts for counting each pair twice if the flavours had first been ordered.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting ordered and unordered selections|Counting ordered and unordered selections]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

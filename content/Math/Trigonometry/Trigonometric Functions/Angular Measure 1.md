@@ -66,7 +66,6 @@ Sketch the unit circle indicating the reference angles 30$^\circ$, 45$^\circ$ an
 
 > [!info] Explore Also
 > - [[Math/Trigonometry/Trigonometric Functions/Angular Measure 2|Angular Measure 2]]
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

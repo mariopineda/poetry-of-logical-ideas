@@ -77,12 +77,14 @@ Use combinations to derive a formula for the number of diagonals in an arbitrary
 > $$\binom n2-n=\frac{n(n-1)}2-n=\boxed{\frac{n(n-3)}2}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations - Practice 6 - Chords and Triangles on a Circle|Combinations - Practice 6 - Chords and Triangles on a Circle]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 6 - Chords and Triangles on a Circle|Combinations - Practice 6 - Chords and Triangles on a Circle]]
+> - [[Math/Combinatorics/Counting polygons from marked points|Counting polygons from marked points]]
+> - [[Math/Permutations and Combinations/Counting unordered pairs of flavours|Counting unordered pairs of flavours]]
+> - [[Math/Permutations and Combinations/Selecting a team from two categories|Selecting a team from two categories]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

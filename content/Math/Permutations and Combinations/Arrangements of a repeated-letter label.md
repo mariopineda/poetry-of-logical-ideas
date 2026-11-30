@@ -48,6 +48,9 @@ A gallery keeps its entrance panel permanently at the far left. To its right, it
 
 How many visibly different orders of the five prints are possible? Show why treating all five prints as different would overcount.
 
+> [!info]- Hint 1
+> Ignore the position that is already fixed. Which of the remaining prints are indistinguishable?
+
 ## Solution
 
 > [!example]- Show solution
@@ -64,7 +67,6 @@ How many visibly different orders of the five prints are possible? Show why trea
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 > - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

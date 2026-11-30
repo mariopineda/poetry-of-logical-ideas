@@ -59,14 +59,14 @@ Suppose $p$ and $q$ are distinct positive real numbers. Solve for $x$ in the equ
 > Substituting $x=6/5$ yields exponent $28/5$ on both sides.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponent Laws 3|Exponent Laws 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
+> _No linked questions yet._

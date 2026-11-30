@@ -50,15 +50,15 @@ For an angle $\theta$ in quadrant IV, $\sec\theta=17/15$. Determine the exact va
 > From $\sec\theta=17/15$, $\cos\theta=15/17$. The $8$-$15$-$17$ triangle gives $|\sin\theta|=8/17$. Since the angle is in quadrant IV, $\sin\theta=-8/17$ and $\boxed{\csc\theta=-17/8}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and cycle length of a rotating marker|Amplitude and cycle length of a rotating marker]]
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and midline from maximum wheel height|Amplitude and midline from maximum wheel height]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
+> _No linked questions yet._

@@ -64,14 +64,14 @@ Identify the numbered region representing each group:
 > Reading the diagram gives (a) $\boxed{7}$; (b) $\boxed{5}$; (c) $\boxed{2}$; (d) $\boxed{8}$. The complement of the union consists of people with **none** of the three interests, so they lie inside the universe rectangle but outside every circle.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 10 - A Nest of Number Systems|Set Theory - Subsets - Practice 10 - A Nest of Number Systems]]
+> _No linked questions yet._

@@ -74,12 +74,12 @@ Sixty students are surveyed about **online tutoring (O)** and **in-person tutori
 > The calculation $38-17=21$ counts only $O\setminus I$ and **omits the 15 students using neither**. Therefore it is not $n(I')$.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 10 - A Flawed Science Course Survey|Set Theory - Venn - Practice 10 - A Flawed Science Course Survey]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 10 - A Flawed Science Course Survey|Set Theory - Venn - Practice 10 - A Flawed Science Course Survey]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

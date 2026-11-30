@@ -61,7 +61,9 @@ Without using logarithms, solve each equation. Explain your strategy.
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
 > - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
-> - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
+> - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
+> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

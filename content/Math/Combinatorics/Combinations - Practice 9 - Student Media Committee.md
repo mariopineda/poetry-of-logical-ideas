@@ -83,8 +83,10 @@ Suppose instead the committee has **one Grade 12 chair**, **one Grade 11 vice-ch
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Combinations - Practice 10 - Science Exhibition Judging Panel|Combinations - Practice 10 - Science Exhibition Judging Panel]]
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 10 - Two Chairs and Four Helpers|Counting Methods Review - Practice 10 - Two Chairs and Four Helpers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 10 - Two Chairs and Four Helpers|Counting Methods Review - Practice 10 - Two Chairs and Four Helpers]]
+> _No linked questions yet._

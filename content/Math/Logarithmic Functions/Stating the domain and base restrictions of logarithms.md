@@ -63,12 +63,11 @@ State **all** necessary restrictions on the base $b$ and the input $x$ for $f$ t
 > The logarithm itself can be positive, zero, or negative depending on its positive argument and the base. Only the **argument**, not the result, is required to be positive.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Logarithmic Functions/Predicting acidification trends from a logarithmic model|Predicting acidification trends from a logarithmic model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

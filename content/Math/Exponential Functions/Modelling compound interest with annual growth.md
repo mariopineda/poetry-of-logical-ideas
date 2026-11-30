@@ -60,14 +60,14 @@ A community art fund deposits $2\,400$ into an account that earns $3.5\%$ intere
 > The factor $1.035$ includes the original balance plus $3.5\%$ interest each year; using $0.035$ alone would not model the account balance.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
+> _No linked questions yet._

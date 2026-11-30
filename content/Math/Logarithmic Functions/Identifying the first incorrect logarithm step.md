@@ -68,4 +68,4 @@ For $x>0$, two students simplify $\left(3\log_2 x+\log_2 x^2\right)^2$. Student 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> _No linked questions yet._

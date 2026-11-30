@@ -56,12 +56,12 @@ How many distinct arrangements of the six different letters in **GARDEN** have t
 > Every valid arrangement has a unique block location and one of these two internal orders, so nothing is counted twice.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Permutations - At Least and At Most 1|Permutations - At Least and At Most 1]]
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

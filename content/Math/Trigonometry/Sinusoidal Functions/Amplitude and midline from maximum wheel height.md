@@ -57,14 +57,14 @@ A rotating observation wheel has a diameter of $38$ m, and its highest seat reac
 > The midline is halfway between maximum and minimum, giving $(44+6)/2=\boxed{25\text{ m}}$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Trigonometry/Trigonometric Functions/Comparing sinusoidal models for observation wheels|Comparing sinusoidal models for observation wheels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> _No linked questions yet._

@@ -52,14 +52,14 @@ During a production audit, $82$ of $260$ components passed a particular quality 
 > Failures total $260-82=178$. Odds against passing are failures : successes, $178:82=\boxed{89:41}$. By contrast, the probability of passing is $82/260=41/130$.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 1 - Numbered Museum Collections|Set Theory - Subsets - Practice 1 - Numbered Museum Collections]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Venn - Practice 12 - What the Union Equations Reveal|Set Theory - Venn - Practice 12 - What the Union Equations Reveal]]
+> _No linked questions yet._

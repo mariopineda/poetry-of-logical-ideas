@@ -60,14 +60,14 @@ Determine the **domain and range** of $g$. Explain how each transformation chang
 > Thus the domain is $\boxed{[-9,15]}$ and the range is $\boxed{[-14,4]}$.
 
 > [!abstract] Review First
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._

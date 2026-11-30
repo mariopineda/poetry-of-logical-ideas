@@ -89,18 +89,19 @@ A curator calls $F$ the fossils, $V$ the volcanic rocks, and $S$ the selected fo
 > $$\boxed{S'=\{1,3,5,7,9,10,11,12,13,14,15,16,17,18\}}.$$
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory 2|Set Theory 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Set Theory/Set Theory 2|Set Theory 2]]
+> - [[Math/Set Theory/Set Theory - Subsets - Practice 3 - Library Shelves and Subsets|Set Theory - Subsets - Practice 3 - Library Shelves and Subsets]]
+> - [[Math/Set Theory/Union and intersection of nested sets|Union and intersection of nested sets]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 3 - Library Shelves and Subsets|Set Theory - Subsets - Practice 3 - Library Shelves and Subsets]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 5 - Known and Unknown Complements|Set Theory - Subsets - Practice 5 - Known and Unknown Complements]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 7 - Icons with Straight and Curved Features|Set Theory - Subsets - Practice 7 - Icons with Straight and Curved Features]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]

@@ -105,12 +105,18 @@ Using the digits 2 ,3, 4, and 5 and if no digits can be repeated...
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 2|Fundamental Counting Principle with Restrictions 2]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 2|Factorial Notation - Applications 2]]
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 3|Fundamental Counting Principle with Restrictions 3]]
+> - [[Math/Combinatorics/Factorial Notation - Algebraic 1|Factorial Notation - Algebraic 1]]
+> - [[Math/Combinatorics/Factorial Notation - Algebraic 2|Factorial Notation - Algebraic 2]]
+> - [[Math/Combinatorics/Factorial Notation - Algebraic 3|Factorial Notation - Algebraic 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 > - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
+> - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
+> - [[Math/Combinatorics/Counting restricted access codes|Counting restricted access codes]]
+> - [[Math/Combinatorics/Grouping specified letters in an arrangement|Grouping specified letters in an arrangement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -123,3 +129,10 @@ Using the digits 2 ,3, 4, and 5 and if no digits can be repeated...
 > - [[Math/Combinatorics/Combinations 3|Combinations 3]]
 > - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> - [[Math/Combinatorics/Alternating arrangement of two workshop teams|Alternating arrangement of two workshop teams]]
+> - [[Math/Permutations and Combinations/Arrangements with opposite end and centre constraints|Arrangements with opposite end and centre constraints]]
+> - [[Math/Combinatorics/Assigning lockers with two fixed ends|Assigning lockers with two fixed ends]]
+> - [[Math/Combinatorics/Counting Methods Challenge 3|Counting Methods Challenge 3]]
+> - [[Math/Combinatorics/Permutations with Restrictions - Archaeology Lab 1|Permutations with Restrictions - Archaeology Lab 1]]
+> - [[Math/Combinatorics/Permutations with Restrictions - Film Festival 1|Permutations with Restrictions - Film Festival 1]]
+> - [[Math/Combinatorics/Reserved seat on a shuttle|Reserved seat on a shuttle]]

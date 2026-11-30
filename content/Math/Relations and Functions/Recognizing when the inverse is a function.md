@@ -58,14 +58,14 @@ Determine **which two graphs** have inverse relations that are functions on thei
 > Graph **B** has a local maximum and minimum, so some horizontal lines meet it more than once. Graph **D** is V-shaped; a horizontal line above its vertex meets it twice. Both fail the horizontal-line test, so their inverse relations fail the vertical-line test.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

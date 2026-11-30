@@ -59,14 +59,14 @@ Explain the effect of each translation.
 > $$Q(2,25)\longrightarrow Q'(2+3,25+4)=(5,29).$$
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
+> _No linked questions yet._

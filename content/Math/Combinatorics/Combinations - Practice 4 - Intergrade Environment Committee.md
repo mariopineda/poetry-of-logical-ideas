@@ -92,12 +92,14 @@ A student committee of **six** members must be selected from **seven Grade 12** 
 > $$\binom75\binom91+\binom76\binom90=189+7=\boxed{196}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations - Practice 3 - Field Study Volunteers|Combinations - Practice 3 - Field Study Volunteers]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 9 - Student Media Committee|Combinations - Practice 9 - Student Media Committee]]
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
+> - [[Math/Combinatorics/Combinations - Practice 3 - Field Study Volunteers|Combinations - Practice 3 - Field Study Volunteers]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 3 - Shared Garden Planning Group|Counting Methods Review - Practice 3 - Shared Garden Planning Group]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -105,5 +107,3 @@ A student committee of **six** members must be selected from **seven Grade 12** 
 > - [[Math/Combinatorics/Combinations - Practice 9 - Student Media Committee|Combinations - Practice 9 - Student Media Committee]]
 > - [[Math/Combinatorics/Combinations - Practice 10 - Science Exhibition Judging Panel|Combinations - Practice 10 - Science Exhibition Judging Panel]]
 > - [[Math/Combinatorics/Combinations - Practice 13 - Five-Card Suit and Rank Counts|Combinations - Practice 13 - Five-Card Suit and Rank Counts]]
-> - [[Math/Combinatorics/Combinations - Practice 14 - Art Society Committee Sizes|Combinations - Practice 14 - Art Society Committee Sizes]]
-> - [[Math/Combinatorics/Counting Methods Review - Practice 19 - Community Programs Committee|Counting Methods Review - Practice 19 - Community Programs Committee]]

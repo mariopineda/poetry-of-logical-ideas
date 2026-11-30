@@ -60,14 +60,15 @@ A wildlife rehabilitation centre tracked an animal population that grew by $4.5\
 > To the nearest whole animal, the estimated initial population is $\boxed{12\,657}$. The model assumes a constant annual percentage growth rate.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
+> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
+> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]

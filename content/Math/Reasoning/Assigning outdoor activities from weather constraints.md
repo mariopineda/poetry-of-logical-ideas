@@ -57,7 +57,7 @@ A nature club schedules **painting**, **birdwatching**, and **canoeing**, one ac
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

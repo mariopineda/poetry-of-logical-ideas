@@ -47,6 +47,9 @@ used_in: []
 
 A neighbourhood science society has 14 members eligible for three different positions: chair, secretary and treasurer. No member may hold more than one position. How many assignments of these roles are possible? Show why combinations alone are inappropriate.
 
+> [!info]- Hint 1
+> Would exchanging the chair and secretary give the same result? Consider the number of eligible people left after each choice.
+
 ## Solution
 
 > [!example]- Show solution
@@ -57,14 +60,15 @@ A neighbourhood science society has 14 members eligible for three different posi
 > A combination would count the selection of the three people but not their allocation to the named offices.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
+> _No linked questions yet._

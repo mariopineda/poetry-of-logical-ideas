@@ -50,20 +50,24 @@ A vehicle has six distinct seats, including the driver's seat. Four adults will 
 
 ![[batch13-six-seat-vehicle.svg]]
 
+> [!info]- Hint 1
+> Treat the driver’s seat as already occupied. Are all remaining seats required to be filled?
+
 ## Solution
 
 > [!example]- Show solution
 > The driver occupies the fixed driver seat. The other three adults are assigned distinct seats from the five available: ${}_5P_3=5\cdot4\cdot3=\boxed{60}$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
+> - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
+> _No linked questions yet._

@@ -50,13 +50,12 @@ A cubic calibration model is $P(x)=2x^3-5x^2-17x+20$. A zero occurs at $x=4$. Wr
 > The zero $4$ produces factor $x-4$, so $a=-4$. Synthetic division of coefficients $2,-5,-17,20$ by $4$ gives quotient $2x^2+3x-5$ and remainder $0$. Therefore $\boxed{a=-4,\ b=3,\ c=-5}$.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 2|Factoring Polynomials 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomial Functions/Time for a falling object to reach ground level|Time for a falling object to reach ground level]]
-> - [[Math/Polynomial Functions/Width from the volume of a rectangular prism|Width from the volume of a rectangular prism]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -174,7 +174,6 @@ $$
 > [!abstract] Review First
 > - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 7|Simplifying Rational Expressions 7]]
-> - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
 > - [[Math/Polynomials/Factoring Polynomials 3|Factoring Polynomials 3]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 4|Simplifying Rational Expressions 4]]
 > - [[Math/Rational Expressions & Equations/Arithmetic Operations with Quotients|Arithmetic Operations with Quotients]]
@@ -184,6 +183,9 @@ $$
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 2|Simplifying Rational Expressions 2]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 6|Simplifying Rational Expressions 6]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 5|Simplifying Rational Expressions 5]]
+> - [[Math/Relations and Functions/Expanding a product of rational expressions|Expanding a product of rational expressions]]
+> - [[Math/Rational Expressions & Equations/Factoring a rational expression without losing restrictions|Factoring a rational expression without losing restrictions]]
+> - [[Math/Relations and Functions/Reducing a factored rational quotient|Reducing a factored rational quotient]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -196,6 +198,7 @@ $$
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 5|Multiplying and Dividing Rational Expressions 5]]
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 4|Multiplying and Dividing Rational Expressions 4]]
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 1|Adding and Subtracting Rational Expressions 1]]
+> - [[Math/Relations and Functions/Rational restrictions and travel comparison|Rational restrictions and travel comparison]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -51,9 +51,7 @@ B. Determine exponential regression function with parameters to hundredths.
 C. Determine the population half-life in years, to one decimal.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

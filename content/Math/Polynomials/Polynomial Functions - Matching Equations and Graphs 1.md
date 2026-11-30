@@ -96,6 +96,9 @@ $$
 > [!info] Explore Also
 > - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 2|Polynomial Functions - Matching Equations and Graphs 2]]
 > - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 3|Polynomial Functions - Matching Equations and Graphs 3]]
+> - [[Math/Polynomial Functions/Determining polynomial coefficients from a quartic graph|Determining polynomial coefficients from a quartic graph]]
+> - [[Math/Polynomials/Interpreting end behaviour and repeated zeros|Interpreting end behaviour and repeated zeros]]
+> - [[Math/Polynomials/Recovering a repeated polynomial zero|Recovering a repeated polynomial zero]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

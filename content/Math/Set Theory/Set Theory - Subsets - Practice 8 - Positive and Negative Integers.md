@@ -73,7 +73,7 @@ $$P=\{1,2,\ldots,12\},\qquad N=\{-12,-11,\ldots,-1\}.$$
 > 5. **False:** all integers from -20 to -15 lie outside U, so their intersection with U is the empty set.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

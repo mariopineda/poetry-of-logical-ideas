@@ -50,13 +50,12 @@ A terminal arm intersects the unit circle in quadrant IV at $(2a,-a)$ where $a>0
 > On the unit circle, $(2a)^2+(-a)^2=1$, so $5a^2=1$. Since $a>0$, $\boxed{a=1/\sqrt5=\sqrt5/5}$. Indeed $4/5+1/5=1$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and cycle length of a rotating marker|Amplitude and cycle length of a rotating marker]]
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and midline from maximum wheel height|Amplitude and midline from maximum wheel height]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

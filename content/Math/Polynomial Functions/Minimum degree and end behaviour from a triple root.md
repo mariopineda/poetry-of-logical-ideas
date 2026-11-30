@@ -50,15 +50,14 @@ A polynomial $P$ has a zero at $x=-1$ of multiplicity $3$, satisfies $P(0)=-6$, 
 > An odd-multiplicity factor $(x+1)^3$ alone gives a cubic, which cannot have an absolute minimum over all real $x$. The least possible degree is at least $4$, requiring a positive leading coefficient for an absolute minimum. The example $P(x)=2(x+1)^3(x-3)$ satisfies $P(0)=-6$. Its derivative is $P'(x)=8(x+1)^2(x-2)$, so it decreases until $x=2$ and increases afterward; $P(2)=2(27)(-1)=-54$. Thus $\boxed{\text{degree }4,\text{ positive leading coefficient}}$.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Polynomial Functions 1|Polynomial Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomial Functions/Time for a falling object to reach ground level|Time for a falling object to reach ground level]]
-> - [[Math/Polynomial Functions/Width from the volume of a rectangular prism|Width from the volume of a rectangular prism]]
+> - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 2|Polynomial Functions - Analyzing a Polynomial Equation 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 2|Polynomial Functions - Analyzing a Polynomial Equation 2]]
+> _No linked questions yet._

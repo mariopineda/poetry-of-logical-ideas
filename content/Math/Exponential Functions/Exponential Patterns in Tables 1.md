@@ -85,19 +85,21 @@ For every table, decide whether it is exponential, explain using successive rati
 > **Reasoning check:** For table d, $x=-1$ gives $100(\frac15)^{-1}=500$, which matches the table. A constant difference is evidence for a linear function; a constant ratio is evidence for an exponential function.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
-> - [[Math/Exponential Functions/Common Ratio 2|Common Ratio 2]]
-> - [[Math/Exponential Functions/Common Ratio 3|Common Ratio 3]]
 > - [[Math/Exponential Functions/Exponential Growth and Decay 2|Exponential Growth and Decay 2]]
+> - [[Math/Exponential Functions/Identifying an exponential ancestry pattern|Identifying an exponential ancestry pattern]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 2|Exponential Graph Characteristics 2]]
+> - [[Math/Exponential Functions/Finding an exponential solution by graph intersection|Finding an exponential solution by graph intersection]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
 > - [[Math/Sequences and Series/Infinite Geometric Sequences 2|Infinite Geometric Sequences 2]]
+> - [[Math/Exponential Functions/Predicting when a membership target is reached|Predicting when a membership target is reached]]
+> - [[Math/Patterns and Sequences/Summing a week of increasing craft payments|Summing a week of increasing craft payments]]
+> - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]

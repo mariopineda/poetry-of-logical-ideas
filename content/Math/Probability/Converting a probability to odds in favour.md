@@ -63,12 +63,12 @@ Determine the **odds in favour** of selecting a bicycle commuter at random. Give
 > The four Venn regions total $21+17+20+42=100$, confirming that every commuter has been counted once.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Probability of a delayed train|Probability of a delayed train]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -125,15 +125,17 @@ Use permutation notation.
 > [!abstract] Review First
 > - [[Math/Combinatorics/Factorial Notation - Applications 2|Factorial Notation - Applications 2]]
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 2|Fundamental Counting Principle with Restrictions 2]]
-> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
 > - [[Math/Combinatorics/Counting Methods Challenge 3|Counting Methods Challenge 3]]
+> - [[Math/Combinatorics/Counting alternative meal bundles|Counting alternative meal bundles]]
+> - [[Math/Combinatorics/Nonrepeating workshop serial suffixes|Nonrepeating workshop serial suffixes]]
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Choosing authorized workshop signers|Choosing authorized workshop signers]]

@@ -64,7 +64,7 @@ Write the sum of combination products that counts all permitted sets, then evalu
 > Therefore $\boxed{N=432\,432}$ sets. A selection cannot contain exactly two and exactly three folk songs simultaneously, so the alternatives are **added**.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -74,4 +74,4 @@ Write the sum of combination products that counts all permitted sets, then evalu
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
+> _No linked questions yet._

@@ -47,9 +47,7 @@ B. Determine when it is worth $1800$, to the nearest hundredth of a year.
 C. Identify the calendar year.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Exponential Functions/Exponential Equations 5|Exponential Equations 5]]
-> - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

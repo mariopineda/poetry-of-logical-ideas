@@ -62,7 +62,7 @@ Model each passenger's height with $h(t)=a\cos[b(t-c)]+d$, where $t$ is measured
 > Therefore the **amplitude parameter $a$** and **vertical shift $d$** must differ in magnitude/value, while $\boxed{b=\pi/25}$ and $\boxed{c=0}$ may be the same. In these models, $\boxed{a_1=-8,\ a_2=-15;\ d_1=10,\ d_2=17}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Graphing Sinusoidal Functions 1|Graphing Sinusoidal Functions 1]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 3|Sinusoidal Functions - Equation from Characteristics 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -73,4 +73,4 @@ Model each passenger's height with $h(t)=a\cos[b(t-c)]+d$, where $t$ is measured
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 3|Sinusoidal Functions - Equation from Characteristics 3]]
+> _No linked questions yet._

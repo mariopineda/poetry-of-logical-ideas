@@ -65,8 +65,10 @@ $$\log_p q+3\log_p(pr)-3.$$
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
+> - [[Math/Logarithmic Functions/Combining three logarithms into one|Combining three logarithms into one]]
+> - [[Math/Logarithmic Functions/Using log powers to combine a difference|Using log powers to combine a difference]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> _No linked questions yet._

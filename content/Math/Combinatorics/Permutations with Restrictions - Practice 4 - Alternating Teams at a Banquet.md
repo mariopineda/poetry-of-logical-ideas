@@ -55,7 +55,7 @@ How many seating arrangements are possible if a person from one club must sit be
 > $$2\cdot4!\cdot4!=2\cdot24\cdot24=\boxed{1152}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits|Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits]]
+> - [[Math/Combinatorics/Alternating arrangement of two workshop teams|Alternating arrangement of two workshop teams]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

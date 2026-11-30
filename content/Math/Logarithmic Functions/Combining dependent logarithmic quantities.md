@@ -61,6 +61,7 @@ as an expression involving only $u$ and $v$. Show the logarithm laws used.
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
+> - [[Math/Logarithmic Functions/Solving a mixed exponential and logarithmic condition|Solving a mixed exponential and logarithmic condition]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

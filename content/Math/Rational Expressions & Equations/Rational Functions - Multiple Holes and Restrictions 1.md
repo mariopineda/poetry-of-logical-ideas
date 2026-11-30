@@ -131,11 +131,13 @@ $$
 > [!info] Explore Also
 > - [[Math/Rational Expressions & Equations/Rational Functions - Holes and Vertical Asymptotes 1|Rational Functions - Holes and Vertical Asymptotes 1]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Equivalent Rules and Domains 1|Rational Functions - Equivalent Rules and Domains 1]]
-> - [[Math/Relations and Functions/Domain and Range - Reciprocal and Quadratic Functions|Domain and Range - Reciprocal and Quadratic Functions]]
+> - [[Math/Rational Expressions & Equations/Distinguishing a removable hole from a vertical asymptote|Distinguishing a removable hole from a vertical asymptote]]
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
+> - [[Math/Rational Expressions & Equations/Locating a removable discontinuity|Locating a removable discontinuity]]
+> - [[Math/Rational Expressions & Equations/Reconstructing a rational function from its features|Reconstructing a rational function from its features]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
-> - [[Math/Relations and Functions/Domain and Range - Reciprocal and Quadratic Functions|Domain and Range - Reciprocal and Quadratic Functions]]
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]

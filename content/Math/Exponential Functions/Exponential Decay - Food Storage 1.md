@@ -45,16 +45,13 @@ A. Calculate shelf life at $T=6$ to the nearest tenth of an hour.
 B. Determine $T$ for a shelf life of 5 days (120 hours), to the nearest tenth of a degree.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
 > - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

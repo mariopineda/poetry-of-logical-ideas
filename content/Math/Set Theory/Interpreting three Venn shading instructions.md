@@ -62,7 +62,7 @@ Write **a set expression** in $H$, $J$, union, intersection and complement for e
 > A region-by-region check confirms that C contains $J$-only, the overlap, and neither; it excludes only $H$-only.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

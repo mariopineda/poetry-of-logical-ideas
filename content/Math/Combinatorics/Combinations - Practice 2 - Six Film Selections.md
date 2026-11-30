@@ -62,5 +62,4 @@ How many different selections are possible? State why a combination is appropria
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations - Practice 3 - Field Study Volunteers|Combinations - Practice 3 - Field Study Volunteers]]
 > - [[Math/Combinatorics/Combinations - Practice 5 - Five-Number Conservation Raffle|Combinations - Practice 5 - Five-Number Conservation Raffle]]

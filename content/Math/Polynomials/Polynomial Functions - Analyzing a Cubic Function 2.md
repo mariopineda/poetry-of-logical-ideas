@@ -124,6 +124,8 @@ Round non-integer coordinates to the nearest hundredth.
 > [!info] Explore Also
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 3|Polynomial Functions - Analyzing a Cubic Function 3]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 1|Polynomial Functions - Analyzing a Cubic Function 1]]
+> - [[Math/Polynomials/Interpreting end behaviour and repeated zeros|Interpreting end behaviour and repeated zeros]]
+> - [[Math/Polynomials/Signs of cubic coefficients from a graph|Signs of cubic coefficients from a graph]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

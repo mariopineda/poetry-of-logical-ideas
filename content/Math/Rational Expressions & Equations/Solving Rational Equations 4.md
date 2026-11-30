@@ -121,6 +121,7 @@ $$
 
 > [!abstract] Review First
 > - [[Math/Rational Expressions & Equations/Arithmetic Operations with Quotients|Arithmetic Operations with Quotients]]
+> - [[Math/Rational Expressions and Equations/Simplifying products of algebraic powers|Simplifying products of algebraic powers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

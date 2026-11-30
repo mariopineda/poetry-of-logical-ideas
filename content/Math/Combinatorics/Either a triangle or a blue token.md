@@ -64,7 +64,6 @@ Determine the probability that a randomly selected token is **triangular or blue
 > $$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

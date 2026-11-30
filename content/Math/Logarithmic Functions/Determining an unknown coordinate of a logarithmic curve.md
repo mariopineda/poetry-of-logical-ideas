@@ -54,16 +54,14 @@ Two points $Q(4,\frac23)$ and $P(k,\frac53)$ lie on the logarithmic curve $y=\lo
 > From $Q$, $b^{2/3}=4$, so $b=4^{3/2}=\boxed{8}$. From $P$, $k=b^{5/3}=8^{5/3}=\boxed{32}$. Thus $P=(32,\frac53)$, which agrees with the increasing logarithmic graph.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Predicting acidification trends from a logarithmic model|Predicting acidification trends from a logarithmic model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Logarithmic Functions/Interpreting time to reach a savings target|Interpreting time to reach a savings target]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._

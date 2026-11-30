@@ -209,8 +209,10 @@ $$
 
 > [!info] Explore Also
 > - [[Math/Relations and Functions/Function Transformations 5|Function Transformations 5]]
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/Tracking quadrants through three changes|Tracking quadrants through three changes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Finding the horizontal parameter from a mapped point|Finding the horizontal parameter from a mapped point]]

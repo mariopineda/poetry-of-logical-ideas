@@ -76,6 +76,7 @@ $$
 
 > [!abstract] Review First
 > - [[Math/Polynomials/Factoring Polynomials 1|Factoring Polynomials 1]]
+> - [[Math/Rational Expressions & Equations/Simplifying a rational quotient with restrictions|Simplifying a rational quotient with restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -83,6 +84,8 @@ $$
 > - [[Math/Rational Expressions & Equations/Arithmetic Operations with Quotients|Arithmetic Operations with Quotients]]
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
+> - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
+> - [[Math/Rational Expressions & Equations/Subtracting unlike rational fractions|Subtracting unlike rational fractions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -90,3 +93,4 @@ $$
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
 > - [[Math/Rational Expressions/Simplifying a rational expression with a restriction|Simplifying a rational expression with a restriction]]
 > - [[Math/Rational Expressions/Subtracting rational expressions with different denominators|Subtracting rational expressions with different denominators]]
+> - [[Math/Rational Expressions & Equations/Travel distance from rational models and combined-speed planning|Travel distance from rational models and combined-speed planning]]

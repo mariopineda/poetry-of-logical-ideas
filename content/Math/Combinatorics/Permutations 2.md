@@ -95,12 +95,17 @@ Using **permutations and factorial notation**, determine the number of distinct 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Factorial Notation 1|Factorial Notation 1]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 2|Fundamental Counting Principle 2]]
+> - [[Math/Permutations and Combinations/Counting unordered pairs of flavours|Counting unordered pairs of flavours]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 > - [[Math/Combinatorics/Permutations 3|Permutations 3]]
+> - [[Math/Counting Methods/Arranging passengers with a fixed driver|Arranging passengers with a fixed driver]]
+> - [[Math/Permutations and Combinations/Permutations with identical objects|Permutations with identical objects]]
+> - [[Math/Counting Methods/Two coordinators at opposite ends|Two coordinators at opposite ends]]
+> - [[Math/Counting Methods/When order matters and when it does not|When order matters and when it does not]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

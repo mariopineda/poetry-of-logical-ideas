@@ -92,7 +92,7 @@ Exactly **4 songs**.
 > $$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -103,4 +103,4 @@ Exactly **4 songs**.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations 1|Combinations 1]]
+> _No linked questions yet._

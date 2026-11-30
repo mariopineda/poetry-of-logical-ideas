@@ -126,6 +126,7 @@ $$
 > - [[Math/Exponential Functions/Exponent Laws 1|Exponent Laws 1]]
 > - [[Math/Exponent Laws/Exponent Laws 6|Exponent Laws 6]]
 > - [[Math/Foundations/Linear Equations 1|Linear Equations 1]]
+> - [[Math/Exponential Functions/Recovering an initial population from growth|Recovering an initial population from growth]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -134,6 +135,10 @@ $$
 > - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
+> - [[Math/Exponential Functions/Beginning a logarithmic solution|Beginning a logarithmic solution]]
+> - [[Math/Exponential Functions/Doubling period of an exponential culture|Doubling period of an exponential culture]]
+> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
+> - [[Math/Exponential Functions/Solving exponential equations with related bases|Solving exponential equations with related bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

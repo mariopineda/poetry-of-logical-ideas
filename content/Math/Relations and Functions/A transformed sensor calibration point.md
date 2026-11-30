@@ -50,15 +50,14 @@ A sensor's calibration curve is represented by $y=f(x)$ and contains the point $
 > The input of $f$ must equal $-2$: $2x-4=-2$, giving $x=1$. The new output is $3(5)+1=16$. Thus the corresponding point is $\boxed{(1,16)}$. The horizontal coordinate changes by solving the inside transformation, while the vertical coordinate is multiplied by $3$ and increased by $1$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Annual compound growth over nine years|Annual compound growth over nine years]]
-> - [[Math/Relations and Functions/Changing exponential form to logarithmic form|Changing exponential form to logarithmic form]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
+> _No linked questions yet._

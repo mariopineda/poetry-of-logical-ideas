@@ -61,7 +61,7 @@ Evaluate all four and place them in order from **least to greatest**, with justi
 > Thus $\boxed{R<Q<S<P}$, or $\log_a(1/a)<\log_a\sqrt a<\log_a a<\log_a(a^3)$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -74,4 +74,4 @@ Evaluate all four and place them in order from **least to greatest**, with justi
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> _No linked questions yet._

@@ -160,6 +160,7 @@ $$
 > - [[Math/Polynomials/Polynomial Functions 1|Polynomial Functions 1]]
 > - [[Math/Polynomials/Polynomial Functions 3|Polynomial Functions 3]]
 > - [[Math/Quadratics/Completing the Square 1|Completing the Square 1]]
+> - [[Math/Polynomial Functions/Determining the roots and behaviour of a cubic model|Determining the roots and behaviour of a cubic model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

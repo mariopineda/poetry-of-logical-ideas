@@ -66,14 +66,14 @@ Let $f(x)=(x+4)(x-2)$ and define $g(x)=\sqrt{f(x)}$. Determine the domain of $g$
 > **Answer:** $\boxed{(-4,0),\ (2,0),\ (-1-\sqrt{10},1),\ (-1+\sqrt{10},1)}$.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 1|Factoring Polynomials 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._

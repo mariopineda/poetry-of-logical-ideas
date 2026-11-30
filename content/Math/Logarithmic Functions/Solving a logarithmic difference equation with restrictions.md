@@ -56,13 +56,14 @@ $$\log_4(x+1)-\log_4(x-3)=2.$$
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
-> [!success] Build Toward
+> [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

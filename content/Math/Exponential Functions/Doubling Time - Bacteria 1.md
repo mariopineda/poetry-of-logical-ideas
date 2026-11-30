@@ -41,7 +41,6 @@ used_in: []
 In a school science lab, students place a bacterial culture in conditions under which its population is expected to double every $35$ minutes. The culture begins with 75,000 organisms. The model $N(t)=75000(2)^{t/35}$ estimates the number of organisms after $t$ minutes. Assuming the growth pattern continues, calculate how long it takes the population to reach 450,000, rounded to the nearest minute.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 2|Exponential Growth 2]]
 > - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 

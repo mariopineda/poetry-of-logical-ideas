@@ -89,12 +89,12 @@ Identify the **first incorrect step**, explain the exponent-law error, and solve
 > Verification: when $n=7$, both sides equal $4^{15}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponent Laws 1|Exponent Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

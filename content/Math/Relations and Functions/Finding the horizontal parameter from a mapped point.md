@@ -56,14 +56,14 @@ A sensor-response curve $y=f(x)$ is transformed to $g(x)=3f(b(x+2))$, where $b>0
 > The matching ordinate is $3(-2)=-6$, verifying the correspondence. The restriction $b>0$ is satisfied.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
+> _No linked questions yet._

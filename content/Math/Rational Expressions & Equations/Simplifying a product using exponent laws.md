@@ -74,7 +74,7 @@ Any option from the left column may be paired with any option from the right col
 > Their ratios all equal $3q/p^2$. The fourth available numerator, $2q$, divided by any listed denominator cannot give that ratio for all nonzero $p,q$. No other cross-pair has the required constant coefficient and power of $q$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -84,4 +84,4 @@ Any option from the left column may be paired with any option from the right col
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
+> _No linked questions yet._

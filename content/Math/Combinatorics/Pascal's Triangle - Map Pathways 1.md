@@ -79,7 +79,7 @@ Using **Pascal's Triangle**, determine the number of distinct shortest pathways 
 > $$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Pascal's Triangle|Pascal's Triangle]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

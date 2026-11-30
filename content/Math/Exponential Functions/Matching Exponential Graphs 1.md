@@ -52,15 +52,14 @@ F. $y=4^x$.
 ![[EF_T1_Q09.png]]
 
 > [!abstract] Review First
-> - [[Math/Exponent Laws/Exponent Laws 5|Exponent Laws 5]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Exponential Growth and Decay 2|Exponential Growth and Decay 2]]
 > - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
+> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -80,4 +80,4 @@ A regional map uses **1 cm = 35 km**. Two provincial parks are **4.8 cm** apart 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Proportional Reasoning/Scale Drawings 7 - Map Distance Between Recreation Areas|Scale Drawings 7 - Map Distance Between Recreation Areas]]
+> _No linked questions yet._

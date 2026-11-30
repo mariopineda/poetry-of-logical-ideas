@@ -119,4 +119,4 @@ Show how you determined the values of $a$, $b$, and $d$.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Comparing sinusoidal models for observation wheels|Comparing sinusoidal models for observation wheels]]

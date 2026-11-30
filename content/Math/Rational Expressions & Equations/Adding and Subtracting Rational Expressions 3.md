@@ -141,8 +141,9 @@ $$
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 2|Adding and Subtracting Rational Expressions 2]]
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 4|Adding and Subtracting Rational Expressions 4]]
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
+> - [[Math/Rational Functions/Finding the removable discontinuity value|Finding the removable discontinuity value]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Functions/Identifying asymptotes and a hole|Identifying asymptotes and a hole]]

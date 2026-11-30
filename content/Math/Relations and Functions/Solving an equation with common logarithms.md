@@ -74,13 +74,14 @@ for $x$, rounded to the nearest tenth. Show the common-logarithm step and explai
 
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
+> [!info] Explore Also
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> _No linked questions yet._

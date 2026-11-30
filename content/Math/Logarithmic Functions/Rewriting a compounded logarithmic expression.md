@@ -51,14 +51,12 @@ Suppose $\log_5 2=u$, $\log_5 7=v$, and $\log_5(m^2)=4$, where $m>0$. Express $\
 > Since $28=2^2\cdot7$ and $m^6=(m^2)^3$, $\log_5(28m^6)=2\log_5 2+\log_5 7+3\log_5(m^2)=\boxed{2u+v+12}$.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Changing a logarithmic equation into exponential form|Changing a logarithmic equation into exponential form]]
 > - [[Math/Logarithmic Functions/Combining dependent logarithmic quantities|Combining dependent logarithmic quantities]]
-> - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

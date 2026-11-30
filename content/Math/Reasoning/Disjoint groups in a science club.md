@@ -52,14 +52,15 @@ Explain what it means for two nonempty sets $A$ and $B$ to be **disjoint**. Writ
 > Disjoint sets have no elements in common, so $A\cap B=\varnothing$. If $A\subseteq B$, every element of $A$ would also belong to $B$. Because $A$ is nonempty, that would make $A\cap B=A\ne\varnothing$, contradicting disjointness. Therefore two **nonempty** disjoint sets cannot satisfy $A\subseteq B$.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 3 - Library Shelves and Subsets|Set Theory - Subsets - Practice 3 - Library Shelves and Subsets]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
+> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
+> - [[Math/Set Theory/Set Theory - Subsets - Practice 3 - Library Shelves and Subsets|Set Theory - Subsets - Practice 3 - Library Shelves and Subsets]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
+> _No linked questions yet._

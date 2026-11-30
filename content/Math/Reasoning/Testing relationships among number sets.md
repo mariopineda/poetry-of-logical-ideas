@@ -52,14 +52,14 @@ Let $A$ be the multiples of $4$ between $1$ and $50$, $B$ the even integers, and
 > All members of $C$ are multiples of $4$ between $1$ and $50$, so $C\subseteq A$. Every multiple of $4$ is even, so $A\subseteq B$. The last statement is false: for example, $2\in B$ but $2\notin A$.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
+> _No linked questions yet._

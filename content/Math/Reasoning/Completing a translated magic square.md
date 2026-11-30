@@ -58,7 +58,7 @@ A $3\times3$ number puzzle contains every integer from $2$ through $10$ exactly 
 > The integers sum to $54$, so each row totals $18$. The left-to-right diagonal and columns give $A=9$, $B=7$, $C=5$, and $D=3$. The completed square is $\begin{pmatrix}9&2&7\\4&6&8\\5&10&3\end{pmatrix}$. Each row, column and diagonal totals $18$.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -68,4 +68,4 @@ A $3\times3$ number puzzle contains every integer from $2$ through $10$ exactly 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
+> _No linked questions yet._

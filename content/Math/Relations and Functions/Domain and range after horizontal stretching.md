@@ -71,7 +71,7 @@ Determine the domain and range of each transformed function. Use the graphs to e
 > A horizontal stretch modifies inputs, not attainable outputs, so each range is unchanged.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Absolute Value Equations 1|Absolute Value Equations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -81,4 +81,4 @@ Determine the domain and range of each transformed function. Use the graphs to e
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
+> _No linked questions yet._

@@ -40,9 +40,6 @@ Each graph includes two marked points. Determine its exponential equation in the
 ![[EF_T4_Q08.png]]
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 2|Exponential Graph Characteristics 2]]
 > - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
 > - [[Math/Exponential Functions/Matching Exponential Graphs 1|Matching Exponential Graphs 1]]

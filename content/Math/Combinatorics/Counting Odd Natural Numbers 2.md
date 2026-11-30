@@ -86,7 +86,6 @@ Digits may be repeated?
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
-> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

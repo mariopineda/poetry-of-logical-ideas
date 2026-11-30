@@ -59,7 +59,7 @@ Determine the number of possible identifiers and explain the number of choices f
 > Repetition is allowed, so later positions still have ten choices even if a digit has already appeared.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -126,6 +126,8 @@ Use permutation notation.
 > - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
+> - [[Math/Combinatorics/Counting alternative meal bundles|Counting alternative meal bundles]]
+> - [[Math/Counting Methods/When order matters and when it does not|When order matters and when it does not]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -133,6 +135,8 @@ Use permutation notation.
 > - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
 > - [[Math/Combinatorics/Counting Methods Challenge 3|Counting Methods Challenge 3]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 11 - Five-Digit Number Error|Factorial Notation - Applications 11 - Five-Digit Number Error]]
+> - [[Math/Permutations and Combinations/Arrangements of a repeated-letter label|Arrangements of a repeated-letter label]]
+> - [[Math/Permutations and Combinations/Assigning unique chairs to a group|Assigning unique chairs to a group]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

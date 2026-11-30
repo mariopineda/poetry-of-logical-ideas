@@ -153,7 +153,6 @@ $$
 
 > [!success] Build Toward
 > - [[Math/Inequalities/Inequalities 1|Inequalities 1]]
-> - [[Math/Inequalities/Inequalities 2|Inequalities 2]]
 > - [[Math/Inequalities/Inequalities 3|Inequalities 3]]
 > - [[Math/Inequalities/Inequalities 4|Inequalities 4]]
 > - [[Math/Inequalities/Inequalities 5|Inequalities 5]]

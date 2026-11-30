@@ -73,3 +73,4 @@ How many assignments of people to the four roles are possible? Show the Fundamen
 > - [[Math/Combinatorics/Permutation Formula - Practice 5 - Planetarium Finale Playlist|Permutation Formula - Practice 5 - Planetarium Finale Playlist]]
 > - [[Math/Combinatorics/Permutation Formula - Practice 7 - Miscounted Trail Lunches|Permutation Formula - Practice 7 - Miscounted Trail Lunches]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 7 - Shuttle Passenger Seating|Counting Methods Review - Practice 7 - Shuttle Passenger Seating]]
+> - [[Math/Combinatorics/Arranging a photograph with two designated positions|Arranging a photograph with two designated positions]]

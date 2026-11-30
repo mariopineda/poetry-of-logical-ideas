@@ -151,8 +151,11 @@ $$
 > [!info] Explore Also
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 2|Sinusoidal Functions - Characteristics from an Equation 2]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 3|Sinusoidal Functions - Characteristics from an Equation 3]]
+> - [[Math/Trigonometric Functions/Finding an earliest minimum from a sinusoidal model|Finding an earliest minimum from a sinusoidal model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Sinusoidal Functions/Evaluating a periodic daylight model|Evaluating a periodic daylight model]]
+> - [[Math/Trigonometric Functions/Amplitude and midline for a rotating wheel marker|Amplitude and midline for a rotating wheel marker]]
+> - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]

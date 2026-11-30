@@ -120,17 +120,16 @@ Use the conventional block-letter forms in which $J$ and $U$ contain curved port
 > $$
 
 > [!abstract] Review First
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Set Theory/Set Theory 2|Set Theory 2]]
 > - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
 > - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 7 - Icons with Straight and Curved Features|Set Theory - Subsets - Practice 7 - Icons with Straight and Curved Features]]
+> _No linked questions yet._

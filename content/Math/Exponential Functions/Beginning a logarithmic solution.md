@@ -54,7 +54,7 @@ Solve $5=4^{3x+1}$ for $x$. Show how taking a logarithm gives a linear equation 
 > Take natural logarithms: $\ln5=(3x+1)\ln4$, so $3x+1=\frac{\ln5}{\ln4}$. Thus $\boxed{x=\frac{\ln5/\ln4-1}{3}\approx0.054}$ (to three decimals).
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -64,4 +64,4 @@ Solve $5=4^{3x+1}$ for $x$. Show how taking a logarithm gives a linear equation 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> _No linked questions yet._

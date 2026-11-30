@@ -53,14 +53,14 @@ A product's value after $t$ years is modelled by $V(t)=1250(0.84)^t$. Determine 
 > $V(0)=\boxed{\$1250}$. Since $0<0.84<1$, it decreases. Each year $84\%$ of the previous value remains, so the annual loss is $\boxed{16\%}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> _No linked questions yet._

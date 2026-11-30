@@ -194,6 +194,7 @@ $$
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 3|Simplifying Rational Expressions 3]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 7|Simplifying Rational Expressions 7]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 4|Simplifying Rational Expressions 4]]
+> - [[Math/Relations and Functions/Simplifying a rational expression|Simplifying a rational expression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

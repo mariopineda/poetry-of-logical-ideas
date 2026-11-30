@@ -82,17 +82,16 @@ For **each** segment, determine its signed rise, run, and slope to the nearest t
 
 > [!abstract] Review First
 > - [[Math/Relations and Functions/Representing Relations 1|Representing Relations 1]]
-> - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
+> - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Geometry/Coordinate Geometry 2|Coordinate Geometry 2]]
 > - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
 > - [[Math/Slope and Rate of Change/Slope - Trail Elevation Profile|Slope - Trail Elevation Profile]]
 > - [[Math/Slope and Rate of Change/Slope - Warehouse Package Transfer System|Slope - Warehouse Package Transfer System]]

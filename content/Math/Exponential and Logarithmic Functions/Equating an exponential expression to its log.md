@@ -57,14 +57,14 @@ Determine $x$. Explain why the logarithm can be simplified.
 > The quotient law gives $y=b^{2x+8}$, so $\log_by=2x+8$. Thus $2x+8=5x$, which gives $\boxed{x=\frac83}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._

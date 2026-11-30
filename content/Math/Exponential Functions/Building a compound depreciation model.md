@@ -61,12 +61,12 @@ A conservation survey recorded $8\,500$ nesting sites. Analysts expect the count
 > The count decreases because the base lies between 0 and 1.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Exponential Functions/Intercept of an inverse exponential model|Intercept of an inverse exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

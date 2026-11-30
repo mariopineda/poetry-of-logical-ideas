@@ -54,15 +54,14 @@ Write $\dfrac25\log_3x-\log_3 7$ as one logarithm, given $x>0$.
 > First use the power law, then the quotient law: $\frac25\log_3x-\log_3 7=\log_3(x^{2/5})-\log_3 7=\boxed{\log_3\left(\frac{x^{2/5}}{7}\right)}$.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Creating sum difference and power representations|Creating sum difference and power representations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
+> _No linked questions yet._

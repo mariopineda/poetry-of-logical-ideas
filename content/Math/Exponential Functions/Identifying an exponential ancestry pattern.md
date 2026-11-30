@@ -63,14 +63,14 @@ Identify which model familyâ€”**linear, quadratic, sinusoidal, or exponential**â
 > A linear model would have constant first differences, but the differences here are $3,6,12,\ldots$, which double. Check $N(0)=3$, $N(1)=6$, and $N(3)=24$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
+> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]

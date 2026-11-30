@@ -52,12 +52,11 @@ For $a>0$, $a\ne1$, suppose $\log_a u=5$. Express $u^2$ as a single power of $a$
 > The logarithmic statement $\log_a u=5$ is equivalent to $u=a^5$ when $a>0$ and $a\ne1$. Squaring both sides gives $u^2=(a^5)^2=\boxed{a^{10}}$. No extra branch appears because $u=a^5>0$, consistent with the logarithm's argument restriction.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Logarithmic Functions/Explaining a variable-base logarithmic identity|Explaining a variable-base logarithmic identity]]
 > - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
 

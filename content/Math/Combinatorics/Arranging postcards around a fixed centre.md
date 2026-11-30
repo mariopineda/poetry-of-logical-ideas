@@ -47,6 +47,9 @@ used_in: []
 
 A gallery has $10$ distinct postcards and space for exactly $6$ in one horizontal row. One particular postcard must occupy the **third position**. Determine the number of different displays and justify whether to use permutations or combinations.
 
+> [!info]- Hint 1
+> Reserve the required position first; distinguish the number of available postcards from the number of empty positions.
+
 ## Solution
 
 > [!example]- Show solution
@@ -62,9 +65,9 @@ A gallery has $10$ distinct postcards and space for exactly $6$ in one horizonta
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 10 - Science Exhibition Judging Panel|Combinations - Practice 10 - Science Exhibition Judging Panel]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 14 - Research Team Lineup|Counting Methods Review - Practice 14 - Research Team Lineup]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 14 - Research Team Lineup|Counting Methods Review - Practice 14 - Research Team Lineup]]
+> _No linked questions yet._

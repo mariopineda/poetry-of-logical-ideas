@@ -64,14 +64,14 @@ Determine the four missing entries $A$, $B$, $C$, and $D$ at Stage 4. Explain th
 > Thus $(A,B,C,D)=\boxed{(12,1,5,3)}$.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Inductive Reasoning 2|Inductive Reasoning 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Inductive Reasoning 4|Inductive Reasoning 4]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
+> _No linked questions yet._

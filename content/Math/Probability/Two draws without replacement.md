@@ -55,14 +55,14 @@ A case contains 9 identical-size camera batteries and 5 chargers. Two items are 
 > The second denominator is $13$ (not $14$) because the selections are **without replacement**.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Probability of a delayed train|Probability of a delayed train]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]
+> _No linked questions yet._

@@ -55,7 +55,7 @@ How many different visible colour sequences are possible?
 > $$\frac{10!}{3!4!3!}=\boxed{4\,200}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 8 - Coloured Bead Row|Identical-Object Permutations - Practice 8 - Coloured Bead Row]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

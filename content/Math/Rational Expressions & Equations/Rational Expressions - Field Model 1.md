@@ -180,6 +180,7 @@ metres.
 > - [[Math/Rational Expressions & Equations/Rational Functions - Holes and Vertical Asymptotes 1|Rational Functions - Holes and Vertical Asymptotes 1]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Reciprocal Form and Asymptotes 1|Rational Functions - Reciprocal Form and Asymptotes 1]]
 > - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
+> - [[Math/Rational Expressions & Equations/Removable discontinuity versus vertical asymptote|Removable discontinuity versus vertical asymptote]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

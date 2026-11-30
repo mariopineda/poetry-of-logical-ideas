@@ -61,8 +61,9 @@ Simplify $\dfrac{x+4}{x-2}-\dfrac{x-1}{x+3}$ as one rational expression. State a
 
 > [!info] Explore Also
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 5|Simplifying Rational Expressions 5]]
+> - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
+> _No linked questions yet._

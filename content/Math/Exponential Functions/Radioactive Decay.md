@@ -162,6 +162,8 @@ Use unrounded values in subsequent calculations.
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
+> - [[Math/Relations and Functions/Determining the initial quantity in decay|Determining the initial quantity in decay]]
+> - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

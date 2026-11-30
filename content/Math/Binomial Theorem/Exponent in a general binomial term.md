@@ -81,7 +81,7 @@ in **descending powers of $x$**. Find an expression for the exponent of $x$ in t
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Counting Methods Challenge 3|Counting Methods Challenge 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

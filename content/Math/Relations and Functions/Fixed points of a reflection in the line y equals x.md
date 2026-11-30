@@ -52,14 +52,14 @@ A drone's altitude profile is represented by $f(x)=(x-2)^2$. The graph is reflec
 > Invariant points under reflection in $y=x$ must lie on that line, so solve $x=(x-2)^2$. Therefore $x^2-5x+4=(x-1)(x-4)=0$, giving the invariant points $\boxed{(1,1)\text{ and }(4,4)}$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

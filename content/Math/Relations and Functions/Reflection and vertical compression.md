@@ -67,14 +67,14 @@ Describe the two graph transformations, identify their reflection axis, and give
 > The input change $x\mapsto-x$ reflects the graph in the **$y$-axis**. The outside multiplier $\frac15$ scales every $y$-coordinate by $\frac15$ relative to the $x$-axis, a **vertical compression**. The scale factor is $\boxed{\frac15}$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

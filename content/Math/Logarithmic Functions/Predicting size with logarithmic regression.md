@@ -69,12 +69,11 @@ Use logarithmic regression to model the data in the form $L=a+b\ln t$. Report $a
 > The logarithmic model is consistent with growth that slows as $t$ increases; it should not be assumed accurate indefinitely outside the measured range.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption|Modelling the timing of electric vehicle adoption]]
 > - [[Math/Logarithmic Functions/Regression of time against a community investment balance|Regression of time against a community investment balance]]
 

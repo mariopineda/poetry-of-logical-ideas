@@ -70,11 +70,15 @@ Verify your result using permutation notation.
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Factorial Notation - Applications 5 - Three Event Arrangements|Factorial Notation - Applications 5 - Three Event Arrangements]]
+> - [[Math/Permutations and Combinations/Counting combinations of clothing choices|Counting combinations of clothing choices]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
+> - [[Math/Permutations and Combinations/Assigning three distinct committee offices|Assigning three distinct committee offices]]
+> - [[Math/Permutations and Combinations/Choosing raised positions in a dot pattern|Choosing raised positions in a dot pattern]]
+> - [[Math/Permutations and Combinations/Comparing codes with and without repetition|Comparing codes with and without repetition]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -82,3 +86,4 @@ Verify your result using permutation notation.
 > - [[Math/Combinatorics/Permutation Formula - Practice 2 - Seven Rare Minerals|Permutation Formula - Practice 2 - Seven Rare Minerals]]
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 1 - Vowels First in ASTRIDE|Permutations with Restrictions - Practice 1 - Vowels First in ASTRIDE]]
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits|Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits]]
+> - [[Math/Combinatorics/Arranging a photograph with two designated positions|Arranging a photograph with two designated positions]]

@@ -56,14 +56,15 @@ For $b>1$, combine $\log_b48+\log_b27-\log_b12$ into a single logarithm $\log_b 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Creating sum difference and power representations|Creating sum difference and power representations]]
+> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
+> - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
+> _No linked questions yet._

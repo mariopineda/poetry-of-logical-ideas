@@ -40,21 +40,22 @@ A. Write an exponential growth function and an exponential decay function that e
 B. Describe their shared and differing properties.
 
 > [!abstract] Review First
-> - [[Math/Exponent Laws/Exponent Laws 5|Exponent Laws 5]]
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Matching Exponential Graphs 1|Matching Exponential Graphs 1]]
 > - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
+> - [[Math/Exponential Functions/Reconstructing the starting mass from half-life|Reconstructing the starting mass from half-life]]
+> - [[Math/Exponential Functions/Recovering an initial population from growth|Recovering an initial population from growth]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Exponential Functions/Doubling period of an exponential culture|Doubling period of an exponential culture]]
 
 ## Solution
 

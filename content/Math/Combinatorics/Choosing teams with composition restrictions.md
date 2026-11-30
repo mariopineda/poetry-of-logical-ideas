@@ -61,8 +61,9 @@ A robotics club has 8 senior members and 7 junior members. A committee of 5 must
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Combinations - Practice 4 - Intergrade Environment Committee|Combinations - Practice 4 - Intergrade Environment Committee]]
+> - [[Math/Combinatorics/Combinations - Practice 9 - Student Media Committee|Combinations - Practice 9 - Student Media Committee]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations - Practice 9 - Student Media Committee|Combinations - Practice 9 - Student Media Committee]]
+> _No linked questions yet._

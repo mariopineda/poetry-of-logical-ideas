@@ -62,14 +62,14 @@ For a specified year prefix, how many different complete inventory labels can be
 > The rule forbids repetition only **within the final four digits**; digits may equal those appearing earlier in the fixed prefix or category position.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting ordered and unordered selections|Counting ordered and unordered selections]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 7 - Counting Polygon Diagonals|Combinations - Practice 7 - Counting Polygon Diagonals]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutations 2|Permutations 2]]
+> _No linked questions yet._

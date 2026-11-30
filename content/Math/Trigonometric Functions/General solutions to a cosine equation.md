@@ -60,11 +60,12 @@ Solve $4\cos\theta+2=0$ for **all real** $\theta$. Give the complete general sol
 
 > [!abstract] Review First
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 8|Unit Circle and Trigonometric Ratios 8]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 8|Unit Circle and Trigonometric Ratios 8]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -172,7 +172,6 @@ $$
 > $$
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
 > - [[Math/Polynomials/Factoring Polynomials 1|Factoring Polynomials 1]]
 > - [[Math/Exponential Functions/Exponent Laws 1|Exponent Laws 1]]
 > - [[Math/Polynomials/Exponent and Polynomial Skills 6|Exponent and Polynomial Skills 6]]
@@ -199,3 +198,7 @@ $$
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
 > - [[Math/Rational Expressions and Equations/Producing equivalent rational expressions|Producing equivalent rational expressions]]
+> - [[Math/Relations and Functions/Combining rational expressions|Combining rational expressions]]
+> - [[Math/Rational Expressions & Equations/Distinguishing a removable hole from a vertical asymptote|Distinguishing a removable hole from a vertical asymptote]]
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
+> - [[Math/Relations and Functions/Simplifying a rational expression|Simplifying a rational expression]]

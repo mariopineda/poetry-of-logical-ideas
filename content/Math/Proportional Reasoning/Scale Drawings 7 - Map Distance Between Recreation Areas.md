@@ -64,7 +64,6 @@ A route between two recreation areas measures **210 km** in a straight line. At 
 
 > [!abstract] Review First
 > - [[Math/Proportional Reasoning/Scale Drawings 1 - Classifying Enlargements and Reductions|Scale Drawings 1 - Classifying Enlargements and Reductions]]
-> - [[Math/Proportional Reasoning/Scale Drawings 6 - Park Map Distance|Scale Drawings 6 - Park Map Distance]]
 > - [[Math/Proportional Reasoning/Scale Factors 1|Scale Factors 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

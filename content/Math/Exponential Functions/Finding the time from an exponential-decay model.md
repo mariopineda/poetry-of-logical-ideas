@@ -53,14 +53,14 @@ The mass of a substance remaining after $t$ hours follows $M(t)=360(0.5)^{t/5}$ 
 > $45/360=1/8=(1/2)^3$, so $t/5=3$, giving $\boxed{15\text{ h}}$. The exponent $t/5$ counts the number of five-hour half-lives.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> _No linked questions yet._

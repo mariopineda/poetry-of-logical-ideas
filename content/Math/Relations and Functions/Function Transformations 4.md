@@ -156,6 +156,7 @@ $$
 > - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
 > - [[Math/Relations and Functions/Function Transformations 5|Function Transformations 5]]
 > - [[Math/Polynomials/Polynomial Functions 27 - Building a Graph|Polynomial Functions 27 - Building a Graph]]
+> - [[Math/Relations and Functions/Vertex after two translations|Vertex after two translations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

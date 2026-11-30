@@ -59,14 +59,14 @@ A cubic function has three distinct zeros at $-2$, $1$, and $4$. Its $y$-interce
 > At $x=3$, $P(3)=2(5)(2)(-1)=\boxed{-20}$.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Factoring Polynomials 2|Factoring Polynomials 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 1|Polynomial Functions - Matching Equations and Graphs 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 2|Polynomial Functions - Analyzing a Cubic Function 2]]
+> _No linked questions yet._

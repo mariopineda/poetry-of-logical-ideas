@@ -50,15 +50,14 @@ Consider the expression $\dfrac{\sec x-\cos x}{\tan x}$. Simplify it to a single
 > $\sec x-\cos x=\dfrac{1-\cos^2x}{\cos x}=\dfrac{\sin^2x}{\cos x}$. Dividing by $\tan x=\sin x/\cos x$ gives $\boxed{\sin x}$. The original requires both $\cos x\ne0$ and $\tan x\ne0$, hence $\sin x\ne0$. The excluded values are $\boxed{x=n\pi/2,\ n\in\mathbb Z}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and cycle length of a rotating marker|Amplitude and cycle length of a rotating marker]]
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and midline from maximum wheel height|Amplitude and midline from maximum wheel height]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 13|Unit Circle and Trigonometric Ratios 13]]
+> _No linked questions yet._

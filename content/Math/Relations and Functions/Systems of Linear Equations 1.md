@@ -49,6 +49,9 @@ Solve by graphing and check your answer algebraically
    \end{array}
    $$
 
+> [!info]- Hint 1
+> The point of intersection must satisfy both original equations. Substitute both coordinates, not just one.
+
 ## Solution
 
 > [!example]- Show solution
@@ -97,7 +100,7 @@ Solve by graphing and check your answer algebraically
 > $$
 > \begin{array}{rcl}
 > x+y & = & 7 \\
-> 4+5 & = & 7 \\
+> 4+3 & = & 7 \\
 > 7 & = & 7 \\
 > \mbox{LHS} & = & \mbox{RHS} \\
 > & & \\

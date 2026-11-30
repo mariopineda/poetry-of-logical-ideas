@@ -68,7 +68,7 @@ Determine **all pairs** of different sets whose intersection is precisely $\{6,1
 > The **only** pairs giving the specified intersection are $\boxed{(A,B)\text{ and }(B,C)}$.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

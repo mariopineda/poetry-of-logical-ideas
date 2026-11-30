@@ -85,6 +85,7 @@ Explain why your answers in parts A and B differ.
 > [!info] Explore Also
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 2|Fundamental Counting Principle with Restrictions 2]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 6 - ORBITS Letter Sequences|Factorial Notation - Applications 6 - ORBITS Letter Sequences]]
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

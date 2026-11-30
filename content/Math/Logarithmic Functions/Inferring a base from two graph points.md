@@ -54,13 +54,13 @@ A logarithmic sensor is modelled by $f(x)=\log_b(x+c)$ with $b>1$. The curve pas
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-> - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
 > - [[Math/Logarithmic Functions/Matching equations to logarithmic and exponential graphs|Matching equations to logarithmic and exponential graphs]]
+> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

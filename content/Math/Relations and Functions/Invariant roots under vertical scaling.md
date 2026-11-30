@@ -60,14 +60,14 @@ Of the following transformations, determine which **always leaves all three labe
 > A horizontal scaling changes the $x$-coordinates to $-2$, $-\frac12$ and $\frac32$. An upward shift changes each $y$-coordinate from $0$ to $2$; a rightward shift changes each $x$-coordinate by $2$. Those transformations therefore do not fix all three labelled points.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
+> _No linked questions yet._

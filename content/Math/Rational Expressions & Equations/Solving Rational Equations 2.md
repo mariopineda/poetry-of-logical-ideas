@@ -102,4 +102,4 @@ $$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Solving a rational equation|Solving a rational equation]]

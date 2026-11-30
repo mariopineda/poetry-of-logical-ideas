@@ -69,7 +69,7 @@ $$
 > Therefore $\boxed{R_2}$ is the expression with exactly three distinct non-permissible values. These restrictions come from the **original** expressions even if factors subsequently cancel.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

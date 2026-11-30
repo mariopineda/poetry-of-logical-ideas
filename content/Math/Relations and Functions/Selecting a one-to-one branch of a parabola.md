@@ -50,15 +50,14 @@ An arch profile is modeled by $f(x)=-3(x+4)^2+7$. Provide two different maximal 
 > The vertex is at $x=-4$, and the parabola is symmetric about this vertical line. Restricting the domain to either monotonic branch makes each output correspond to only one input. The maximal restrictions are $\boxed{x\le -4}$ and $\boxed{x\ge -4}$.
 
 > [!abstract] Review First
-> - [[Math/Quadratics/Quadratic Functions 1|Quadratic Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Annual compound growth over nine years|Annual compound growth over nine years]]
-> - [[Math/Relations and Functions/Changing exponential form to logarithmic form|Changing exponential form to logarithmic form]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Properties of Functions 4|Properties of Functions 4]]
+> _No linked questions yet._

@@ -162,4 +162,4 @@ Consider the periodic function $f(x) = 15.3 \sin (\pi x)$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Elapsed time between two sinusoidal temperatures|Elapsed time between two sinusoidal temperatures]]

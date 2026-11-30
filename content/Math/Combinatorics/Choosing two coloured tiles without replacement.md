@@ -64,14 +64,14 @@ A fabric studio has a box containing 5 orange tiles, 7 teal tiles, and 6 grey ti
 > **Answer:** $\boxed{0.11}$ to the nearest hundredth. The order matters: orange first, teal second is a different event.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Fundamental Counting Principle 8 - Wildlife Survey Kits|Fundamental Counting Principle 8 - Wildlife Survey Kits]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 11 - Two-Part Snack Special|Counting Methods Review - Practice 11 - Two-Part Snack Special]]
+> _No linked questions yet._

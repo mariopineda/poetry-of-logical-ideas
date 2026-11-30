@@ -111,9 +111,7 @@ D. Use the **unrounded** model to predict when the covered area reaches $60\%$, 
 > **Limitation:** The model cannot remain valid indefinitely: coverage cannot exceed $100\%$. The 60% prediction is outside the observed 18–29% range, so it is an **extrapolation** and should be interpreted cautiously.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Exponential Growth 2|Exponential Growth 2]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

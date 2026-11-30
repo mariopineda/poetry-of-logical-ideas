@@ -57,14 +57,14 @@ Find the corresponding point on $g$. Show your horizontal and vertical calculati
 > Set the input of $f$ equal to $-2$: $5x-10=-2$, so $x=8/5=1.6$. The output is $-2(7)+4=-10$. The image point is $\boxed{(1.6,-10)}$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 2|Function Transformations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._

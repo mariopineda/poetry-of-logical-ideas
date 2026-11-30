@@ -64,9 +64,9 @@ When $(x+\sqrt2)^8$ is expanded in descending powers of $x$, determine the numer
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponent Laws 3|Exponent Laws 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Exponent and Polynomial Skills 2|Exponent and Polynomial Skills 2]]
+> _No linked questions yet._

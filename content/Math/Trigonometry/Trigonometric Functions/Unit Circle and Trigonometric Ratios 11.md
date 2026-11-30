@@ -67,8 +67,13 @@ Find $\theta$ for $0^\circ\leq\theta<360^\circ$, to the nearest degree.
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 10|Unit Circle and Trigonometric Ratios 10]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 12|Unit Circle and Trigonometric Ratios 12]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
+> - [[Math/Trigonometry/Trigonometric Functions/Determining cosecant from secant and quadrant|Determining cosecant from secant and quadrant]]
+> - [[Math/Trigonometry/Trigonometric Functions/Terminal-arm coordinates at an obtuse angle|Terminal-arm coordinates at an obtuse angle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Exact tangent of the sum of two terminal-arm angles|Exact tangent of the sum of two terminal-arm angles]]
+> - [[Math/Trigonometry/Trigonometric Functions/Ordering equivalent trigonometric expressions|Ordering equivalent trigonometric expressions]]
+> - [[Math/Trigonometry/Trigonometric Functions/Simplifying a trigonometric quotient|Simplifying a trigonometric quotient]]
+> - [[Math/Trigonometric Functions/Using cofunction identities to simplify|Using cofunction identities to simplify]]

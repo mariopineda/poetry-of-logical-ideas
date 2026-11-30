@@ -47,8 +47,7 @@ B. Explain whether the data are exponential.
 C. Graph the model and predict the number newly informed in hour $8$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

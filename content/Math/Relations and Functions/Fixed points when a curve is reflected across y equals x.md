@@ -59,15 +59,14 @@ The original graph of $y=f(x)$ is shown below. It will be reflected across the l
 > Therefore there are $\boxed{3}$ invariant points. The coordinates are $\boxed{(-3,-3),\ (1,1),\ (4,4)}$.
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Notation 3|Function Notation 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Annual compound growth over nine years|Annual compound growth over nine years]]
-> - [[Math/Relations and Functions/Changing exponential form to logarithmic form|Changing exponential form to logarithmic form]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Properties of Functions 4|Properties of Functions 4]]
+> _No linked questions yet._

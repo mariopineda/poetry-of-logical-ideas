@@ -54,14 +54,14 @@ A five-person planning committee is chosen from 10 students and 8 staff members.
 > The 3 students can be selected in $\binom{10}{3}=120$ ways and the 2 staff in $\binom82=28$ ways. The choices are independent, giving $120\cdot28=\boxed{3360}$ committees.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Permutations 2|Permutations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
+> _No linked questions yet._

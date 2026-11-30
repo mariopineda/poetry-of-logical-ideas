@@ -53,7 +53,7 @@ Using all seven distinct letters of **EQUATOR**, how many arrangements begin wit
 > $$4\cdot3\cdot5!=12\cdot120=\boxed{1440}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 1 - Vowels First in ASTRIDE|Permutations with Restrictions - Practice 1 - Vowels First in ASTRIDE]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

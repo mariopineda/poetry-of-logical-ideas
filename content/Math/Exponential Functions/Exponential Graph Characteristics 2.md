@@ -40,9 +40,7 @@ For each plotted exponential function, record the number of $x$-intercepts, $y$-
 ![[EF_T1_Q05.png]]
 
 > [!abstract] Review First
-> - [[Math/Functions/Domain and Range 1|Domain and Range 1]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
-> - [[Math/Exponential Functions/Exponential Decay 1|Exponential Decay 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

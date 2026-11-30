@@ -65,7 +65,7 @@ holds for $p>1$ and $q>0$. Rewrite the relationship **in exponential form** usin
 > The restrictions $p>1$ and $q>0$ make the logarithm well-defined.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -75,4 +75,5 @@ holds for $p>1$ and $q>0$. Rewrite the relationship **in exponential form** usin
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> - [[Math/Logarithmic Functions/Recovering a logarithmic base from measured points|Recovering a logarithmic base from measured points]]
+> - [[Math/Logarithmic Functions/Solving a mixed exponential and logarithmic condition|Solving a mixed exponential and logarithmic condition]]

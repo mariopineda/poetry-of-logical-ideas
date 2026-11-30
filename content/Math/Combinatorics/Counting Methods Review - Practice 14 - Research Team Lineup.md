@@ -69,9 +69,11 @@ Five researchers and four field guides are all distinct and are lining up in a r
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Counting Methods Review - Practice 22 - Artists and Programmers at the Right|Counting Methods Review - Practice 22 - Artists and Programmers at the Right]]
+> - [[Math/Combinatorics/Arranging postcards around a fixed centre|Arranging postcards around a fixed centre]]
+> - [[Math/Combinatorics/Determining counts from repeated colour arrangements|Determining counts from repeated colour arrangements]]
+> - [[Math/Combinatorics/Ordered four-symbol labels|Ordered four-symbol labels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 22 - Artists and Programmers at the Right|Counting Methods Review - Practice 22 - Artists and Programmers at the Right]]
+> _No linked questions yet._

@@ -86,12 +86,12 @@ Two local conservation volunteers, **A** and **B**, separately request approval 
 
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Exploring Sinusoidal Functions 1|Exploring Sinusoidal Functions 1]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Ferris Wheel 1|Sinusoidal Functions - Ferris Wheel 1]]
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

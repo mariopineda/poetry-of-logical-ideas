@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 9
 topic: "Inequalities"
 show_solution: true
 qod_id: "QOD-2B789F0758BBAB372598C249"
@@ -34,6 +35,9 @@ used_in: []
 ---
 
 Solve $5x+4 \leq 2x-11<8x+13$. Answer in interval notation.
+
+> [!info]- Hint 1
+> Treat the chain as two inequalities that must be true at the same time. Where do their solution sets overlap?
 
 ## Solution
 
@@ -105,7 +109,7 @@ Solve $5x+4 \leq 2x-11<8x+13$. Answer in interval notation.
 > > https://www.youtube.com/embed/juwVCC2E7oU
 
 > [!abstract] Review First
-> - [[Math/Quadratics/Completing the Square 1|Completing the Square 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

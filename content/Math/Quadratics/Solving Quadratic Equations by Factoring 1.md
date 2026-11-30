@@ -97,14 +97,12 @@ $$
 > [!abstract] Review First
 > - [[Math/Polynomials/Factoring Polynomials 4|Factoring Polynomials 4]]
 > - [[Math/Quadratics/Quadratic Equations 1|Quadratic Equations 1]]
-> - [[Math/Quadratics/Quadratic Equations 2|Quadratic Equations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Quadratics/Solving Quadratic Equations by Factoring 2|Solving Quadratic Equations by Factoring 2]]
 > - [[Math/Quadratics/Solving Quadratic Equations by Factoring 3|Solving Quadratic Equations by Factoring 3]]
-> - [[Math/Quadratics/Quadratic Equations 2|Quadratic Equations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

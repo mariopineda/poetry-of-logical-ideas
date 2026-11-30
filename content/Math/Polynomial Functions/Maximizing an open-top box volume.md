@@ -63,12 +63,12 @@ State the physical domain, and use **graphing technology or a table** to determi
 > Therefore the maximizing cut size is $\boxed{x=5\text{ cm}}$ and the greatest volume is $\boxed{2000\text{ cm}^3}$. Near either endpoint, the volume approaches $0$, whereas the graph has a maximum within the physical domain.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Polynomial Functions 1|Polynomial Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Functions 2|Polynomial Functions 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -77,12 +77,11 @@ $$C=\{B,C,D,G,H,J\}\quad\text{(includes a curved segment)}.$$
 
 > [!abstract] Review First
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 1 - Numbered Museum Collections|Set Theory - Subsets - Practice 1 - Numbered Museum Collections]]
-> - [[Math/Set Theory/Set Theory 1|Set Theory 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory 1|Set Theory 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

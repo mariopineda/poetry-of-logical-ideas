@@ -52,14 +52,14 @@ At a community arts centre, $36$ visitors registered for a drawing or pottery wo
 > Let drawing attendance be $D$; pottery is $D+5$. By inclusion–exclusion, $36=D+(D+5)-7$, hence $2D=38$, $D=19$, pottery $24$. Pottery only $=24-7=\boxed{17}$ visitors.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
+> _No linked questions yet._

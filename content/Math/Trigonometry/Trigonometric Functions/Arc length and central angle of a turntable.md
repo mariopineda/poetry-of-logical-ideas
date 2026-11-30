@@ -46,20 +46,23 @@ used_in: []
 
 A circular observation platform has a radius of $9$ m. A marker on its rim travels an arc length of $7.5$ m. Determine the corresponding central angle to the nearest degree, showing the calculation first in radians.
 
+> [!info]- Hint 1
+> Which units for angle make the relationship between arc length and radius simplest?
+
 ## Solution
 
 > [!example]- Show solution
 > Using $s=r\theta$, $\theta=7.5/9=5/6$ rad. Convert to degrees: $\theta=(5/6)(180/\pi)\approx47.746^\circ$, or $\boxed{48^\circ}$.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 1|Unit Circle and Trigonometric Ratios 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 3|Unit Circle and Trigonometric Ratios 3]]
+> _No linked questions yet._

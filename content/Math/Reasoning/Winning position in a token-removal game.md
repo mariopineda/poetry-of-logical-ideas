@@ -52,14 +52,14 @@ Two players alternately remove $1$, $2$, or $3$ counters from a pile. The player
 > Casey removes $1$ counter, leaving $12$. After each subsequent opponent move of $r\in\{1,2,3\}$, Casey removes $4-r$. Together the two moves remove $4$ counters. After three complete pairs of moves the pile is empty on Casey’s turn. Thus removing $\boxed{1}$ counter first guarantees victory.
 
 > [!abstract] Review First
-> - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
+> _No linked questions yet._

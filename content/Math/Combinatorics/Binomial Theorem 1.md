@@ -97,7 +97,7 @@ Determine:
 
 > [!info] Explore Also
 > - [[Math/Binomial Theorem/Coefficient of a chosen binomial term|Coefficient of a chosen binomial term]]
-> - [[Math/Binomial Theorem/Term count and highest power in a binomial expansion|Term count and highest power in a binomial expansion]]
+> - [[Math/Binomial Theorem/Identifying the middle term of a binomial expansion|Identifying the middle term of a binomial expansion]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

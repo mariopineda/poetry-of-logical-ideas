@@ -54,12 +54,13 @@ Simplify $\dfrac{x^2-7x}{x^2-49}$ fully and state every non-permissible value. E
 > $\frac{x(x-7)}{(x-7)(x+7)}=\boxed{\frac{x}{x+7}}$, with original restrictions $\boxed{x\ne7,-7}$. Cancellation does not restore $x=7$ to the domain.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
+> - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

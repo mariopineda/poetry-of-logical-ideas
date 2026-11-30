@@ -77,12 +77,17 @@ A school has 44 students. The Venn diagram represents membership in the **photog
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 2 - Correcting a Survey Diagram|Set Theory - Venn - Practice 2 - Correcting a Survey Diagram]]
 > - [[Math/Reasoning/Checking a claim about subset notation|Checking a claim about subset notation]]
+> - [[Math/Sets and Logic/Finding the intersection of two described sets|Finding the intersection of two described sets]]
+> - [[Math/Sets and Logic/Illustrating disjoint sets with a Venn diagram|Illustrating disjoint sets with a Venn diagram]]
+> - [[Math/Set Theory/Interpreting three Venn shading instructions|Interpreting three Venn shading instructions]]
+> - [[Math/Probability/Three activity sets at a festival|Three activity sets at a festival]]
+> - [[Math/Reasoning/Three overlapping workshop memberships|Three overlapping workshop memberships]]
+> - [[Math/Sets and Logic/Using a Venn diagram to solve for a missing category|Using a Venn diagram to solve for a missing category]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Venn - Practice 2 - Correcting a Survey Diagram|Set Theory - Venn - Practice 2 - Correcting a Survey Diagram]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
 > - [[Math/Probability/Union probability in a balanced token collection|Union probability in a balanced token collection]]
+> - [[Math/Sets and Logic/Union of overlapping activities from a Venn classification|Union of overlapping activities from a Venn classification]]

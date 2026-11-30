@@ -53,8 +53,7 @@ C. Predict mass at $L=400$ mm.
 D. Find length for $M=650$ g; explain how you read each estimate.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

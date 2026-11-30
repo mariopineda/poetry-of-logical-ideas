@@ -115,6 +115,7 @@ Show how you determined the values of $a$, $b$, and $d$.
 > [!info] Explore Also
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 1|Sinusoidal Functions - Equation from Characteristics 1]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 3|Sinusoidal Functions - Equation from Characteristics 3]]
+> - [[Math/Trigonometric Functions/Height model for a rotating observation platform|Height model for a rotating observation platform]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

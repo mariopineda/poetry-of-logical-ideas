@@ -66,14 +66,14 @@ For **each** of the following transformations, determine the quadrant containing
 > $$\boxed{\text{(1) III,\quad (2) II,\quad (3) I}}.$$
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
+> _No linked questions yet._

@@ -54,14 +54,14 @@ A radioactive tracer has a half-life of 30 years. After 75 years, 16 g remains. 
 > Use $M(t)=M_0(1/2)^{t/30}$. Since $16=M_0(1/2)^{75/30}$, $M_0=16\cdot2^{2.5}\approx\boxed{90.5\text{ g}}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> _No linked questions yet._

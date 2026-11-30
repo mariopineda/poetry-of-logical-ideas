@@ -60,7 +60,7 @@ A monitored insect colony contains $1\,800$ individuals and grows by $7\%$ each 
 > Thus $\boxed{9\text{ completed years}}$ are required.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -70,4 +70,4 @@ A monitored insect colony contains $1\,800$ individuals and grows by $7\%$ each 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> _No linked questions yet._

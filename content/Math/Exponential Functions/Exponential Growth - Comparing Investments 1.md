@@ -49,9 +49,8 @@ C. both balances after 5 years
 D. the time to reach $3600$, to the nearest tenth of a year.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
 > - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
-> - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
+> - [[Math/Exponential Functions/Exponential Growth - Information Spread 1|Exponential Growth - Information Spread 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

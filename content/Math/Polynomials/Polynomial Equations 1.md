@@ -91,6 +91,7 @@ Solve $x^3+x^2 = 24x+24$
 > - [[Math/Quadratics/Solving Quadratic Equations by Factoring 1|Solving Quadratic Equations by Factoring 1]]
 > - [[Math/Quadratics/Solving Quadratic Equations by Factoring 3|Solving Quadratic Equations by Factoring 3]]
 > - [[Math/Quadratics/Solving Quadratic Equations by Factoring 2|Solving Quadratic Equations by Factoring 2]]
+> - [[Math/Polynomials/Identifying a linear factor by the remainder theorem|Identifying a linear factor by the remainder theorem]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

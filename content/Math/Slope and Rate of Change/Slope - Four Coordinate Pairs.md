@@ -66,12 +66,14 @@ Then identify which segments have **positive**, **negative**, and **zero** slope
 > **Positive:** GH. **Negative:** EF and JK. **Zero:** LM (horizontal line).
 
 > [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
+> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
+> - [[Math/Slope and Rate of Change/Slope - Trail Elevation Profile|Slope - Trail Elevation Profile]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -54,14 +54,15 @@ Angles $\alpha$ and $\beta$ are in standard position. The terminal arm of $\alph
 > $$\tan(\alpha+\beta)=\frac{\frac25-\frac13}{1-\frac25(-\frac13)}=\frac{1/15}{17/15}=\boxed{\frac1{17}}.$$
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 3|Unit Circle and Trigonometric Ratios 3]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 7|Unit Circle and Trigonometric Ratios 7]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 8|Unit Circle and Trigonometric Ratios 8]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 7|Unit Circle and Trigonometric Ratios 7]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 8|Unit Circle and Trigonometric Ratios 8]]
+> _No linked questions yet._

@@ -97,4 +97,4 @@ $$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Finding frequency and midline in a circular-motion model|Finding frequency and midline in a circular-motion model]]

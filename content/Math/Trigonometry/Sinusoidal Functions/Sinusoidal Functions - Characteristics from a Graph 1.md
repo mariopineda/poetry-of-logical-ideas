@@ -110,3 +110,7 @@ Use the graph to determine:
 > [!success] Build Toward
 > - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
 > - [[Math/Sinusoidal Functions/Interpreting a zero in a cyclical illumination model|Interpreting a zero in a cyclical illumination model]]
+> - [[Math/Trigonometric Functions/Amplitude and midline for a rotating wheel marker|Amplitude and midline for a rotating wheel marker]]
+> - [[Math/Trigonometric Functions/Finding an earliest minimum from a sinusoidal model|Finding an earliest minimum from a sinusoidal model]]
+> - [[Math/Trigonometric Functions/Height model for a rotating observation platform|Height model for a rotating observation platform]]
+> - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]

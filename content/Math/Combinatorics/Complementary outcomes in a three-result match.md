@@ -52,14 +52,14 @@ A school chess team estimates that its next match will end in a win with probabi
 > Win, draw and loss partition all outcomes, so their probabilities add to $1$. $P(\text{loss})=1-0.37-0.28=\boxed{0.35}$.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 12 - What the Union Equations Reveal|Set Theory - Venn - Practice 12 - What the Union Equations Reveal]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> _No linked questions yet._

@@ -71,6 +71,7 @@ How many **different collection labels** can the museum create?
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
+> - [[Math/Combinatorics/Naming three-part exhibition labels|Naming three-part exhibition labels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

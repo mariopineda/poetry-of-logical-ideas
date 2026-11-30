@@ -68,11 +68,7 @@ D. $y=18(1.6)^x$
 > **3. End behaviour:** A growth function approaches $0$ as $x\to-\infty$ and increases without bound as $x\to\infty$. A decay function increases without bound as $x\to-\infty$ and approaches $0$ as $x\to\infty$.
 
 > [!abstract] Review First
-> - [[Math/Exponent Laws/Exponent Laws 5|Exponent Laws 5]]
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
-> - [[Math/Exponential Functions/Exponential Growth and Decay 1|Exponential Growth and Decay 1]]
 > - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
@@ -80,6 +76,7 @@ D. $y=18(1.6)^x$
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Exponential Growth and Decay 1|Exponential Growth and Decay 1]]
 > - [[Math/Exponential Functions/Exponential Growth and Decay 2|Exponential Growth and Decay 2]]
+> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

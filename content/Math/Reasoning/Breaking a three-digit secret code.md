@@ -68,14 +68,14 @@ Determine the secret four-symbol code and explain why no other code satisfies al
 > A systematic elimination of all four-symbol codes using five permitted symbols leaves $24$ codes after guess 1, $8$ after guess 2, $2$ after guess 3, and **one** after guess 4: $\boxed{BDBE}$. These totals can be reproduced with a short table or organized case analysis.
 
 > [!abstract] Review First
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 5 - Known and Unknown Complements|Set Theory - Subsets - Practice 5 - Known and Unknown Complements]]
+> _No linked questions yet._

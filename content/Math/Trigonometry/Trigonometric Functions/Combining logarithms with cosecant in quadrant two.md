@@ -50,15 +50,14 @@ A positive constant $k$ satisfies $\log_3 k=\tfrac12$. An angle $\theta$ is in q
 > Since $k=3^{1/2}=\sqrt3$, we have $\sin\theta=1/\sqrt3$. The reference angle is $\sin^{-1}(1/\sqrt3)\approx35.264^\circ$. In quadrant II, $\theta=180^\circ-35.264^\circ\approx\boxed{145^\circ}$.
 
 > [!abstract] Review First
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and cycle length of a rotating marker|Amplitude and cycle length of a rotating marker]]
-> - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and midline from maximum wheel height|Amplitude and midline from maximum wheel height]]
+> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 10|Unit Circle and Trigonometric Ratios 10]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 10|Unit Circle and Trigonometric Ratios 10]]
+> _No linked questions yet._

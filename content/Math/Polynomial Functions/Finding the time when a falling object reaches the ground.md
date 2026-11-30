@@ -61,12 +61,12 @@ where $h$ is measured in metres and $t\ge0$ in seconds. How long after release w
 > Because $t\ge0$, the physical answer is $\boxed{t\approx3.8\text{ s}}$. The negative root would represent a time before the model's starting event.
 
 > [!abstract] Review First
-> - [[Math/Polynomials/Polynomial Functions 1|Polynomial Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Functions 2|Polynomial Functions 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

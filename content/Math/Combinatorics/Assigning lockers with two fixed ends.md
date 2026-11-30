@@ -73,12 +73,12 @@ Determine the number of distinct assignments. Explain how you count the placemen
 > There is no division by $2!$, because swapping the leaders produces a different assignment.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
+> - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

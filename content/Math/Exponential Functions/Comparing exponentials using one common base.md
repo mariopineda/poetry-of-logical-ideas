@@ -75,7 +75,7 @@ $$
 > Thus the required constant term is $\boxed{c=7}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -85,4 +85,4 @@ $$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
+> _No linked questions yet._

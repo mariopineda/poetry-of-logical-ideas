@@ -70,7 +70,6 @@ How many codes are possible if the digit **4 occurs exactly once**, while other 
 > $$5\cdot9^4=\boxed{32\,805}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 5 - Colour Chip Trials|Permutations with Restrictions - Practice 5 - Colour Chip Trials]]
 > - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 > - [[Math/Combinatorics/Forgotten digits of a locker code|Forgotten digits of a locker code]]
 
@@ -82,4 +81,4 @@ How many codes are possible if the digit **4 occurs exactly once**, while other 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 7 - Regional Observatory IDs|Permutations with Restrictions - Practice 7 - Regional Observatory IDs]]
+> _No linked questions yet._

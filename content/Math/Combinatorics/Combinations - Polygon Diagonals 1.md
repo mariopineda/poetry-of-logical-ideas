@@ -45,6 +45,9 @@ used_in:
 **A.** How many different line segments can be drawn by connecting any two vertices of the polygon?
 **B.** How many **diagonals** does the polygon have? Explain how you determined your answer.
 
+> [!info]- Hint 1
+> Every pair of vertices determines a segment, but not every segment is a diagonal. Which pairs must be excluded?
+
 ## Solution
 
 > [!example]- Show solution
@@ -79,7 +82,7 @@ used_in:
 > Therefore, the dodecagon has **54 diagonals**.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations 1|Combinations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -87,6 +90,7 @@ used_in:
 > - [[Math/Combinatorics/Combinations - Playing Card Hands 1|Combinations - Playing Card Hands 1]]
 > - [[Math/Combinatorics/Combinations - Research Team 1|Combinations - Research Team 1]]
 > - [[Math/Combinatorics/Combinations 3|Combinations 3]]
+> - [[Math/Combinatorics/Combinations 1|Combinations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

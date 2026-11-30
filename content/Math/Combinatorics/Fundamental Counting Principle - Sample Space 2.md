@@ -83,3 +83,4 @@ Use the Fundamental Counting Principle to determine the total number of elements
 > [!success] Build Toward
 > - [[Math/Combinatorics/Fundamental Counting Principle 2|Fundamental Counting Principle 2]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> - [[Math/Probability/Probability of selecting one of two colours|Probability of selecting one of two colours]]

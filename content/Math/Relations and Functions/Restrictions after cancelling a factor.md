@@ -53,14 +53,14 @@ A student simplifies $\dfrac{x^2-16}{x-4}$ to $x+4$ and concludes that every rea
 > Factor to $\frac{(x-4)(x+4)}{x-4}=x+4$, but the **original** denominator is zero at $x=4$. Thus the simplified rule is $x+4$ with $\boxed{x\ne4}$. Restrictions are taken from the original expression before cancelling.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
+> _No linked questions yet._

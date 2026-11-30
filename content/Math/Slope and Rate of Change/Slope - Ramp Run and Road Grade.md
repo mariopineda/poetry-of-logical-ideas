@@ -86,13 +86,13 @@ Explain what a **negative** percent grade indicates.
 > The grade has a **magnitude of $4\%$**, with a negative sign to show that the road descends in the direction being considered.
 
 > [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Roof Pitch and Comparing Hills|Slope - Roof Pitch and Comparing Hills]]
 > - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
+> - [[Math/Slope and Rate of Change/Slope - Roof Pitch and Comparing Hills|Slope - Roof Pitch and Comparing Hills]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -55,14 +55,15 @@ Determine the complete **middle term** in the expansion of $(a^2+a^5)^8$, writte
 > This is indeed the fifth term in ascending powers of $a$.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
+> - [[Math/Exponential Functions/Exponent Laws 3|Exponent Laws 3]]
+> - [[Math/Polynomials/Exponent and Polynomial Skills 2|Exponent and Polynomial Skills 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponent Laws 3|Exponent Laws 3]]
+> - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Polynomials/Exponent and Polynomial Skills 2|Exponent and Polynomial Skills 2]]
+> _No linked questions yet._

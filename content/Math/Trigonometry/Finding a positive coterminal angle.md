@@ -65,7 +65,7 @@ Show how you used complete revolutions to choose the specified representative.
 > Because $0\le\frac{7\pi}{6}<2\pi$, the answer is in the required interval and is the unique representative there.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 1|Sinusoidal Function Transformations 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -76,3 +76,4 @@ Show how you used complete revolutions to choose the specified representative.
 
 > [!success] Build Toward
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 3|Sinusoidal Function Transformations 3]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 1|Sinusoidal Function Transformations 1]]

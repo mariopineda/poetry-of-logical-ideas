@@ -70,14 +70,14 @@ determine the coordinates of its removable discontinuity. Also state the vertica
 > Thus the hole is $\boxed{(2,\tfrac{11}{6})}$. The uncancelled denominator $x+4$ vanishes at $x=-4$; there is a vertical asymptote at $\boxed{x=-4}$.
 
 > [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Rational Functions - Equivalent Rules and Domains 1|Rational Functions - Equivalent Rules and Domains 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
 > _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
-> [!success] Build Toward
+> [!info] Explore Also
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 3|Adding and Subtracting Rational Expressions 3]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

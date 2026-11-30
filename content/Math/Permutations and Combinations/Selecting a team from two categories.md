@@ -60,7 +60,7 @@ A school has seven mathematics teachers and eight student mentors. A planning te
 > Permutations would overcount because changing the order in which team members are named does not create a different team.
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Counting ordered and unordered selections|Counting ordered and unordered selections]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -70,4 +70,4 @@ A school has seven mathematics teachers and eight student mentors. A planning te
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutations 2|Permutations 2]]
+> _No linked questions yet._

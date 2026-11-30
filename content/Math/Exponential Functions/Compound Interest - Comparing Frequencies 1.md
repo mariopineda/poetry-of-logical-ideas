@@ -43,9 +43,6 @@ A student receives a \$1600 achievement award and plans to leave it untouched fo
 
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Models - Community Funds 1|Exponential Models - Community Funds 1]]
-> - [[Math/Exponential Functions/Exponential Growth 1|Exponential Growth 1]]
-> - [[Math/Exponential Functions/Exponential Growth - Finance|Exponential Growth - Finance]]
-> - [[Math/Exponential Functions/Exponential Growth 2|Exponential Growth 2]]
 > - [[Math/Exponential Functions/Compound Interest - Annual Savings 1|Compound Interest - Annual Savings 1]]
 > - [[Math/Exponential Functions/Exponential Growth - Comparing Investments 1|Exponential Growth - Comparing Investments 1]]
 

@@ -53,14 +53,14 @@ Solve exactly for $x$ and show the common-base step: $$9^{2x-3}=3^{1/2}.$$
 > Since $9=3^2$, $3^{4x-6}=3^{1/2}$. Thus $4x-6=1/2$, so $4x=13/2$ and $\boxed{x=13/8}$.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> _No linked questions yet._

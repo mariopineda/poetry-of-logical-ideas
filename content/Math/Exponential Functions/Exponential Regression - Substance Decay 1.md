@@ -51,8 +51,6 @@ B. Find when the amount falls below 4 mg, nearest hour.
 C. Calculate the half-life, nearest tenth of an hour.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Exponential Decay 2|Exponential Decay 2]]
 > - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
 > - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
 > - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]

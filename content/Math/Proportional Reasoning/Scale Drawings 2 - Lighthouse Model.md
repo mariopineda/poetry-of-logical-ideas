@@ -80,9 +80,9 @@ A museum builds a miniature **lighthouse**. The model is 18 cm tall and its scal
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Proportional Reasoning/Scale Drawings 5 - Wind Turbine Model|Scale Drawings 5 - Wind Turbine Model]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Proportional Reasoning/Scale Drawings 5 - Wind Turbine Model|Scale Drawings 5 - Wind Turbine Model]]
+> _No linked questions yet._

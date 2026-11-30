@@ -75,9 +75,9 @@ A student writes $17+20+6=43$ and concludes that everyone in the class takes at 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 11 - Online and In-Person Tutoring|Set Theory - Venn - Practice 11 - Online and In-Person Tutoring]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Venn - Practice 11 - Online and In-Person Tutoring|Set Theory - Venn - Practice 11 - Online and In-Person Tutoring]]
+> _No linked questions yet._

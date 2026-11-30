@@ -60,14 +60,14 @@ Determine the $y$-intercept of $f^{-1}$ to the nearest hundredth, and explain ho
 > The inverse has $\boxed{y\text{-intercept }-0.79}$. Its point $(0,-0.79)$ corresponds to $(-0.79,0)$ on the original function.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Functions 1|Exponential Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 3|Function Transformations 3]]
+> _No linked questions yet._

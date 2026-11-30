@@ -78,13 +78,13 @@ Calculate both slopes and state which hill is steeper.
 > **Hill B** is steeper because its slope is greater ($0.4>0.2$) and both hills rise from left to right.
 
 > [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
 > - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Slope and Rate of Change/Slope - Ramp Run and Road Grade|Slope - Ramp Run and Road Grade]]
+> - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

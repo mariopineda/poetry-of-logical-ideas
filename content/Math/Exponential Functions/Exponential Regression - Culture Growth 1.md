@@ -92,8 +92,6 @@ C. The technician repeats the experiment using a second culture with the **same 
 > **Check:** $N_{\mathrm{treated}}(0)=4200(1.18)^0=4200$, as required. The new model uses the measured initial population and the specified treatment growth rate.
 
 > [!abstract] Review First
-> - [[Math/Exponential Functions/Common Ratio 4|Common Ratio 4]]
-> - [[Math/Exponential Functions/Exponential Growth 2|Exponential Growth 2]]
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 1|Doubling Time - Bacteria 1]]
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
 > - [[Math/Exponential Functions/Exponential Growth - Information Spread 1|Exponential Growth - Information Spread 1]]

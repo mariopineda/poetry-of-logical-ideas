@@ -66,14 +66,14 @@ When the graph is reflected in the line $y=x$, how many points remain in their o
 > $$\boxed{(-3,-3)\text{ and }(-2/3,-2/3)},\qquad\boxed{2\text{ invariant points}}.$$
 
 > [!abstract] Review First
-> - [[Math/Relations and Functions/Properties of Functions 1|Properties of Functions 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Relations and Functions/Properties of Functions 4|Properties of Functions 4]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Function Transformations 5|Function Transformations 5]]
+> _No linked questions yet._

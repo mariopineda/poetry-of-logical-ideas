@@ -66,7 +66,6 @@ The Trans Mountain Pipeline starts at the Edmonton Terminal located between Sher
 
 > [!info] Explore Also
 > - [[Math/Measurement/Surface Area and Volume 2|Surface Area and Volume 2]]
-> - [[Math/Proportional Reasoning/Area Scale Factors 1|Area Scale Factors 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -75,4 +74,3 @@ The Trans Mountain Pipeline starts at the Edmonton Terminal located between Sher
 > - [[Math/Proportional Reasoning/Scale Factors 1|Scale Factors 1]]
 > - [[Math/Proportional Reasoning/Scale Factors 2|Scale Factors 2]]
 > - [[Math/Proportional Reasoning/Volume Scale Factors 1|Volume Scale Factors 1]]
-> - [[Math/Proportional Reasoning/Area Scale Factors 1|Area Scale Factors 1]]
