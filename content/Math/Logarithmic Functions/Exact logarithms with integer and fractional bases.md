@@ -2,41 +2,40 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3603
-show_solution: false
-source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
-  Question 3
+show_solution: true
+source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice, Question 3
 source_kind: workbook-adaptation
 source_question: 3
-source_topic: 'Topic 1: Evaluating Logarithmic Expressions'
+source_topic: "Topic 1: Evaluating Logarithmic Expressions"
 source_format: written-response
 source_equivalence: skill-equivalent
-source_percent_correct: null
-source_mean_score: null
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF4
-- Mathematics 30-1 RF7
+  - Mathematics 30-2 RF4
+  - Mathematics 30-1 RF7
 curriculum_review_required: false
 calculator: not-required
 estimated_minutes: 7
 question_format: written-response
 cognitive_level:
-- Procedural
+  - Procedural
 performance_standard:
-- Acceptable
+  - Acceptable
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-11-29'
+review_date: 2026-11-29
 tags:
-- qod
-- workbook-practice
-- diploma-preparation
+  - qod
+  - workbook-practice
+  - diploma-preparation
 qod_id: QOD-C83A4B3D8B043A405C86A737
 title: Exact logarithms with integer and fractional bases
 aliases: []
@@ -67,6 +66,26 @@ h) $\log_r r^{-4}$
 >
 > Rewrite each argument as a power of its base; a reciprocal may require a negative exponent.
 
+## Solution
+
+> [!example]- Show solution
+>
+> a) $7^2=49\Rightarrow 2$
+>
+> b) $5^3=125\Rightarrow3$
+>
+> c) $4^4=256\Rightarrow4$
+>
+> d) $2^7=128\Rightarrow7$
+>
+> e) $11^0=1\Rightarrow0$
+>
+> f) $4^{-3}=1/64\Rightarrow-3$
+>
+> g) $(1/3)^{-3}=27\Rightarrow-3$
+>
+> h) $\log_r(r^{-4})=-4$
+
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
 > - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
@@ -88,23 +107,3 @@ h) $\log_r r^{-4}$
 > - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
 > - [[Math/Logarithmic Functions/Explaining a variable-base logarithmic identity|Explaining a variable-base logarithmic identity]]
 > - [[Math/Logarithmic Functions/Reading the features of a logarithmic curve|Reading the features of a logarithmic curve]]
-
-## Solution
-
-> [!example]- Show solution
->
-> a) $7^2=49\Rightarrow 2$
->
-> b) $5^3=125\Rightarrow3$
->
-> c) $4^4=256\Rightarrow4$
->
-> d) $2^7=128\Rightarrow7$
->
-> e) $11^0=1\Rightarrow0$
->
-> f) $4^{-3}=1/64\Rightarrow-3$
->
-> g) $(1/3)^{-3}=27\Rightarrow-3$
->
-> h) $\log_r(r^{-4})=-4$
