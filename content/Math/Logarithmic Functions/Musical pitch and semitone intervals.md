@@ -57,7 +57,7 @@ Use the ideal equal-temperament model.
 
 1. A tuner measures a note at $370\,\mathrm{Hz}$. Determine its pitch difference from A4 to the nearest tenth of a semitone. State whether it is above or below A4.
 2. The musician wants a second note seven semitones above A4. Determine its frequency to the nearest tenth of a hertz.
-3. How many times as large is the second note's frequency as the first note's frequency? Round to the nearest hundredth.
+3. Calculate the ratio of the frequency of the note in part 2 to the frequency of the note in part 1. Round your answer to the nearest hundredth and explain what your answer means in this context.
 
 Use unrounded values in subsequent calculations.
 
@@ -100,7 +100,7 @@ Use unrounded values in subsequent calculations.
 >
 > The required frequency is $\boxed{659.3\,\mathrm{Hz}}$.
 >
-> **3. Compare the frequencies.**
+> **3. Calculate and interpret the frequency ratio.**
 >
 > $$\frac{f_2}{f_1}=\frac{440(2^{7/12})}{370}\approx1.78177\approx\boxed{1.78}.$$
 >
