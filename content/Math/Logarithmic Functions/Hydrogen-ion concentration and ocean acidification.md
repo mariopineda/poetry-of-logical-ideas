@@ -7,7 +7,7 @@ course:
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3610
-show_solution: true
+show_solution: false
 source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
   Question 10
 source_kind: workbook-adaptation
@@ -25,7 +25,7 @@ curriculum_alignment:
 - Mathematics 30-1 RF10
 curriculum_review_required: false
 calculator: required
-estimated_minutes: 12
+estimated_minutes: 7
 question_format: written-response
 cognitive_level:
 - Problem Solving
@@ -34,7 +34,7 @@ performance_standard:
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-11-29'
+review_date: '2026-11-30'
 tags:
 - qod
 - workbook-practice
@@ -45,46 +45,33 @@ aliases: []
 used_in: []
 ---
 
-Dissolved carbon dioxide alters seawater chemistry. For this simplified classroom model, use $pH=-\log H$, where $H$ is hydrogen-ion concentration in $\mathrm{mol/L}$. All values below are illustrative, not measurements from a published dataset.
+When carbon dioxide dissolves in seawater, it changes the water's chemistry, increasing its hydrogen-ion concentration and decreasing its pH. This process is known as **ocean acidification**.
 
-| Illustrative reference sample | pH |
-| --- | ---: |
-| Acidic drainage | $3.0$ |
-| Fresh water near neutral | $7.0$ |
-| Coastal seawater | $8.1$ |
-| Offshore seawater | $8.3$ |
+Scientists use a logarithmic scale to express hydrogen-ion concentrations because these concentrations are typically very small.
 
-(a) Find pH to the nearest tenth for three samples with $H=2.50\times10^{-4}$, $7.40\times10^{-7}$ and $1.90\times10^{-8}$.
+For seawater, using the same marine pH scale for both samples, the relationship can be expressed as
 
-(b) Calculate $H$ for the coastal and offshore reference samples. Express each in scientific notation with a coefficient rounded to the nearest tenth.
+$$\mathrm{pH}=-\log_{10}\left(\frac{H}{H_0}\right),$$
 
-(c) How many times the hydrogen-ion concentration of the fresh water does the acidic drainage have?
+where $H$ is the hydrogen-ion concentration in moles per kilogram of seawater ($\mathrm{mol/kg}$), $H_0=1\,\mathrm{mol/kg}$ is the reference concentration, and $\mathrm{pH}$ is a dimensionless measure of acidity. A lower pH indicates a greater hydrogen-ion concentration.
 
-(d) A seawater sample changes from pH $8.3$ to $8.0$. By what factor does its hydrogen-ion concentration increase? Round to the nearest tenth.
+Scientists examine two hypothetical seawater samples collected from a coastal monitoring station at different times.
 
-(e) If the coastal reference sample's hydrogen-ion concentration increases by a factor of $1.5$, calculate its new pH to the nearest tenth.
+1. Sample A has a hydrogen-ion concentration of $6.2\times10^{-9}\,\mathrm{mol/kg}$. Determine its pH to the nearest tenth.
+2. Sample B has a pH of $7.8$. Determine its hydrogen-ion concentration. Express your answer in scientific notation, rounding the coefficient to the nearest tenth.
+3. Calculate the ratio of the hydrogen-ion concentration of Sample B to that of Sample A. Round your answer to the nearest tenth and explain what it means in the context of ocean acidification.
 
-## Hint
+Use unrounded values in subsequent calculations.
 
-> [!hint]- Show hint
->
-> Use $H=10^{-pH}$ when pH is known. Compare concentrations by division, not by dividing pH values.
+> [!info]- Hint 1
+> A lower pH does not mean a lower hydrogen-ion concentration. Pay attention to the negative sign in the logarithmic model. When comparing the samples, distinguish between their pH values and their actual hydrogen-ion concentrations.
 
-## Solution
-
-> [!example]- Show solution
->
-> (a) $-\log(2.50\times10^{-4})\approx\boxed{3.6}$; $-\log(7.40\times10^{-7})\approx\boxed{6.1}$; $-\log(1.90\times10^{-8})\approx\boxed{7.7}$.
->
-> (b) $10^{-8.1}\approx\boxed{7.9\times10^{-9}\,\mathrm{mol/L}}$ and $10^{-8.3}\approx\boxed{5.0\times10^{-9}\,\mathrm{mol/L}}$.
->
-> (c) $10^{-3.0}/10^{-7}=10^4=\boxed{10000}$ times.
->
-> (d) $10^{-8.0}/10^{-8.3}=10^{0.3}\approx\boxed{2.0}$ times.
->
-> (e) $H=1.5(10^{-8.1})$, so $pH=-\log[1.5(10^{-8.1})]\approx\boxed{7.9}$.
->
-> A decrease in pH means an increase in hydrogen-ion concentration. In real ocean chemistry, pH is defined using activity or a specified seawater pH scale; this classroom formula is an approximation.
+> [!info]- Scientific references
+> **Fassbender, A. J., Orr, J. C., & Dickson, A. G. (2021). Technical note: Interpreting pH changes.** *Biogeosciences*, 18, 1407–1415.  
+> https://doi.org/10.5194/bg-18-1407-2021  
+> **Buck, R. P., et al. (2002). Measurement of pH: Definition, standards, and procedures (IUPAC Recommendations 2002).** *Pure and Applied Chemistry*, 74(11), 2169–2200.  
+> https://doi.org/10.1351/pac200274112169  
+> The first paper discusses the concentration-based total hydrogen-ion pH scale used in ocean science (mol/kg of seawater); the second describes the general activity-based definition. This exercise uses the marine concentration scale, not an activity calculation. The scenario and numerical values are illustrative, not published observations.
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
@@ -102,3 +89,24 @@ Dissolved carbon dioxide alters seawater chemistry. For this simplified classroo
 
 > [!success] Build Toward
 > - [[Math/Logarithmic Functions/Predicting acidification trends from a logarithmic model|Predicting acidification trends from a logarithmic model]]
+
+## Solution
+
+> [!example]- Show solution
+> **1. Determine Sample A's pH.**
+>
+> $$\begin{aligned}\mathrm{pH}_A&=-\log_{10}\left(\frac{6.2\times10^{-9}}{1}\right)\\&\approx8.207608.\end{aligned}$$
+>
+> Therefore, $\boxed{\mathrm{pH}_A\approx8.2}$. The ratio inside the logarithm and the pH are dimensionless.
+>
+> **2. Determine Sample B's hydrogen-ion concentration.**
+>
+> $$\begin{aligned}7.8&=-\log_{10}\left(\frac{H_B}{H_0}\right)\\-7.8&=\log_{10}\left(\frac{H_B}{H_0}\right)\\10^{-7.8}&=\frac{H_B}{H_0}\\H_B&=10^{-7.8}(1\,\mathrm{mol/kg})\\&\approx1.584893\times10^{-8}\,\mathrm{mol/kg}.\end{aligned}$$
+>
+> Thus $\boxed{H_B\approx1.6\times10^{-8}\,\mathrm{mol/kg}}$.
+>
+> **3. Compare the hydrogen-ion concentrations.**
+>
+> $$\frac{H_B}{H_A}=\frac{10^{-7.8}}{6.2\times10^{-9}}\approx2.556279\approx\boxed{2.6}.$$
+>
+> Sample B has about 2.6 times the hydrogen-ion concentration of Sample A. Its lower pH is consistent with increased acidity (acidification); the comparison alone does not establish the cause of the change. The ratio has no units and is not a ratio of pH values.
