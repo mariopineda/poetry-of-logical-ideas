@@ -49,12 +49,12 @@ Suppose a seismologist has adjusted the instrument readings to the standard refe
 
 $$M_L=\log_{10}\left(\frac{A}{A_0}\right),$$
 
-where $A$ is the standardized seismograph trace amplitude in micrometres ($\mu\mathrm{m}$), and $A_0=1\,\mu\mathrm{m}$ is the reference amplitude. One micrometre is one millionth of a metre. Magnitude has no physical unit.
+where $A$ is the standardized seismograph trace amplitude in metres (m), and $A_0=10^{-6}\,\mathrm{m}$ is the reference amplitude. Since both amplitudes are expressed in metres, the ratio $A/A_0$ has no units. Earthquake magnitude also has no physical unit.
 
 The following are hypothetical observations.
 
-1. Earthquake A has a standardized amplitude of $1800\,\mu\mathrm{m}$. Determine its local magnitude, to the nearest tenth.
-2. Earthquake B has a local magnitude of $4.1$. Determine its standardized amplitude, to the nearest micrometre.
+1. Earthquake A has a standardized amplitude of $0.0018\,\mathrm{m}$. Determine its local magnitude, to the nearest tenth.
+2. Earthquake B has a local magnitude of $4.1$. Determine its standardized amplitude in metres, rounded to six decimal places.
 3. How many times as large is the standardized amplitude of Earthquake B as that of Earthquake A? Round to the nearest tenth.
 
 Use unrounded values in subsequent calculations.
@@ -90,18 +90,18 @@ Use unrounded values in subsequent calculations.
 > [!example]- Show solution
 > **1. Determine the magnitude of Earthquake A.**
 >
-> $$M_L=\log_{10}\left(\frac{1800}{1}\right)\approx3.25527$$
+> $$M_L=\log_{10}\left(\frac{0.0018\,\mathrm{m}}{10^{-6}\,\mathrm{m}}\right)=\log_{10}(1800)\approx3.25527$$
 >
 > Therefore, $\boxed{M_L\approx3.3}$ (unitless).
 >
 > **2. Determine the amplitude of Earthquake B.**
 >
-> $$\begin{aligned}4.1&=\log_{10}\left(\frac{A}{1\,\mu\mathrm{m}}\right)\\10^{4.1}&=\frac{A}{1\,\mu\mathrm{m}}\\A&=10^{4.1}\,\mu\mathrm{m}\\&\approx12589.2541\,\mu\mathrm{m}.\end{aligned}$$
+> $$\begin{aligned}4.1&=\log_{10}\left(\frac{A}{10^{-6}\,\mathrm{m}}\right)\\10^{4.1}&=\frac{A}{10^{-6}\,\mathrm{m}}\\A&=10^{4.1}\left(10^{-6}\,\mathrm{m}\right)\\&\approx0.0125892541\,\mathrm{m}.\end{aligned}$$
 >
-> Thus $\boxed{A\approx12\,589\,\mu\mathrm{m}}$.
+> Thus $\boxed{A\approx0.012589\,\mathrm{m}}$.
 >
 > **3. Compare the amplitudes.**
 >
-> $$\frac{A_B}{A_A}=\frac{10^{4.1}}{1800}\approx6.99403\approx\boxed{7.0}.$$
+> $$\frac{A_B}{A_A}=\frac{10^{4.1}(10^{-6}\,\mathrm{m})}{0.0018\,\mathrm{m}}\approx6.99403\approx\boxed{7.0}.$$
 >
 > Earthquake B's standardized trace amplitude is about 7.0 times Earthquake A's. This is an instrument-amplitude ratio, not a ratio of released energy or local shaking intensity.
