@@ -40,7 +40,10 @@ tags:
 qod_id: QOD-DD1B8FE806F298D844ECFC74
 title: Estimating logarithms before checking with technology
 aliases: []
-used_in: []
+used_in:
+  - "2026-11-30|B1"
+  - "2026-11-30|B2"
+  - "2026-11-30|B4"
 ---
 
 For each expression, first identify the two consecutive integer exponents between which its value lies. Explain which endpoint it is closer to, using a midpoint power if needed. Then use the change-of-base formula to report the value to the nearest tenth.

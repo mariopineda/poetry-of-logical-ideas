@@ -40,7 +40,10 @@ tags:
 qod_id: QOD-ECE4E0E988E9982997222BD0
 title: Calculator evaluation of logarithms with varied bases
 aliases: []
-used_in: []
+used_in:
+  - "2026-11-30|B1"
+  - "2026-11-30|B2"
+  - "2026-11-30|B4"
 ---
 
 Use technology to evaluate each expression. Report every result to the nearest hundredth. Show the change-of-base calculation for each.

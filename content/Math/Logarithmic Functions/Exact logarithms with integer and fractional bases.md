@@ -39,7 +39,10 @@ tags:
 qod_id: QOD-C83A4B3D8B043A405C86A737
 title: Exact logarithms with integer and fractional bases
 aliases: []
-used_in: []
+used_in:
+  - "2026-11-30|B1"
+  - "2026-11-30|B2"
+  - "2026-11-30|B4"
 ---
 
 Determine the exact value of every expression without a calculator. Show the power relationship. Assume $r>0$ and $r\ne1$.
