@@ -6,7 +6,7 @@ course:
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3602
-show_solution: true
+show_solution: false
 source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
   Question 2
 source_kind: workbook-adaptation
@@ -65,6 +65,22 @@ h) $V=c^{5u}$
 >
 > The exponent is the value of the logarithm. A base of $10$ may be omitted; base $e$ is written $\ln$.
 
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Converting an equation to logarithmic form|Converting an equation to logarithmic form]]
+> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
+> - [[Math/Logarithmic Functions/Moving between exponential and logarithmic notation|Moving between exponential and logarithmic notation]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
+
 ## Solution
 
 > [!example]- Show solution
@@ -84,19 +100,3 @@ h) $V=c^{5u}$
 > g) $\log_{13}8=z$
 >
 > h) $\log_c V=5u$
-
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
-> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Converting an equation to logarithmic form|Converting an equation to logarithmic form]]
-> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
-> - [[Math/Logarithmic Functions/Moving between exponential and logarithmic notation|Moving between exponential and logarithmic notation]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]

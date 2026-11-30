@@ -7,7 +7,7 @@ course:
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3601
-show_solution: true
+show_solution: false
 source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
   Question 1
 source_kind: workbook-adaptation
@@ -67,6 +67,23 @@ h) $2h-3=\log(5h)$
 >
 > Identify the base, argument and exponent. The argument becomes the result of the power.
 
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Converting an exponential relation to logarithmic form|Converting an exponential relation to logarithmic form]]
+> - [[Math/Logarithmic Functions/Moving between exponential and logarithmic notation|Moving between exponential and logarithmic notation]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
+> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
+> - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
+> - [[Math/Logarithmic Functions/Rewriting powers as logarithmic statements|Rewriting powers as logarithmic statements]]
+
 ## Solution
 
 > [!example]- Show solution
@@ -86,20 +103,3 @@ h) $2h-3=\log(5h)$
 > g) $5^4=2z+1$
 >
 > h) $10^{2h-3}=5h$
-
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Converting an exponential relation to logarithmic form|Converting an exponential relation to logarithmic form]]
-> - [[Math/Logarithmic Functions/Moving between exponential and logarithmic notation|Moving between exponential and logarithmic notation]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
-> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
-> - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
-> - [[Math/Logarithmic Functions/Rewriting powers as logarithmic statements|Rewriting powers as logarithmic statements]]

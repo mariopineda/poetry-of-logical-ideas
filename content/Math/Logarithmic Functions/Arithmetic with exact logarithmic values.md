@@ -7,7 +7,7 @@ course:
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3606
-show_solution: true
+show_solution: false
 source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
   Question 6
 source_kind: workbook-adaptation
@@ -59,18 +59,6 @@ d) $\log_4 64\div\log_4(1/16)$
 >
 > Find each exponent independently before adding, subtracting, multiplying or dividing.
 
-## Solution
-
-> [!example]- Show solution
->
-> a) $4+2=6$
->
-> b) $6-3=3$
->
-> c) $0(-3)=0$
->
-> d) $3\div(-2)=-\frac32$
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
 
@@ -85,3 +73,15 @@ d) $\log_4 64\div\log_4(1/16)$
 > [!success] Build Toward
 > - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
 > - [[Math/Logarithmic Functions/Ranking logarithmic sums across bases|Ranking logarithmic sums across bases]]
+
+## Solution
+
+> [!example]- Show solution
+>
+> a) $4+2=6$
+>
+> b) $6-3=3$
+>
+> c) $0(-3)=0$
+>
+> d) $3\div(-2)=-\frac32$

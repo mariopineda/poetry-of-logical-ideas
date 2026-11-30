@@ -7,7 +7,7 @@ course:
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3605
-show_solution: true
+show_solution: false
 source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
   Question 5
 source_kind: workbook-adaptation
@@ -60,18 +60,6 @@ d) $\log_743$
 >
 > Compare the argument with $b^k$, $b^{k+1/2}$ and $b^{k+1}$; only then use technology.
 
-## Solution
-
-> [!example]- Show solution
->
-> a) $2^3<13<2^4\Rightarrow 3<\log_213<4;\quad 13>2^{3.5}\Rightarrow\text{ nearer }4;\quad\frac{\log13}{\log2}\approx3.7$
->
-> b) $5^2<95<5^3\Rightarrow 2<\log_595<3;\quad 95>5^{2.5}\Rightarrow\text{ nearer }3;\quad\frac{\log95}{\log5}\approx2.8$
->
-> c) $6^3<250<6^4\Rightarrow 3<\log_6250<4;\quad 250<6^{3.5}\Rightarrow\text{ nearer }3;\quad\frac{\log250}{\log6}\approx3.1$
->
-> d) $7^1<43<7^2\Rightarrow 1<\log_743<2;\quad 43>7^{1.5}\Rightarrow\text{ nearer }2;\quad\frac{\log43}{\log7}\approx1.9$
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
@@ -87,3 +75,15 @@ d) $\log_743$
 > [!success] Build Toward
 > - [[Math/Logarithmic Functions/Ranking logarithmic sums across bases|Ranking logarithmic sums across bases]]
 > - [[Math/Logarithmic Functions/Solving a mixed exponential and logarithmic condition|Solving a mixed exponential and logarithmic condition]]
+
+## Solution
+
+> [!example]- Show solution
+>
+> a) $2^3<13<2^4\Rightarrow 3<\log_213<4;\quad 13>2^{3.5}\Rightarrow\text{ nearer }4;\quad\frac{\log13}{\log2}\approx3.7$
+>
+> b) $5^2<95<5^3\Rightarrow 2<\log_595<3;\quad 95>5^{2.5}\Rightarrow\text{ nearer }3;\quad\frac{\log95}{\log5}\approx2.8$
+>
+> c) $6^3<250<6^4\Rightarrow 3<\log_6250<4;\quad 250<6^{3.5}\Rightarrow\text{ nearer }3;\quad\frac{\log250}{\log6}\approx3.1$
+>
+> d) $7^1<43<7^2\Rightarrow 1<\log_743<2;\quad 43>7^{1.5}\Rightarrow\text{ nearer }2;\quad\frac{\log43}{\log7}\approx1.9$
