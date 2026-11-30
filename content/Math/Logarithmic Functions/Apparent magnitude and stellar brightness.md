@@ -60,7 +60,7 @@ An astronomer compares two hypothetical stars.
 Use unrounded values in subsequent calculations.
 
 > [!info]- Hint 1
-> Pay close attention to the negative coefficient in the model. In part 3, compare the actual flux ratios rather than the numerical magnitudes.
+> Saying that a star has a flux equal to $k$ times the reference flux means that $\frac{F}{F_0}=k$. In part 2, you are being asked to find this ratio, not the flux $F$ itself.
 
 > [!info]- Scientific references
 > **Rodrigo, C., Cruz, P., Aguilar, J. F., et al. (2024). Photometric segregation of dwarf and giant FGK stars using the SVO Filter Profile Service and photometric tools.** *Astronomy & Astrophysics*, 689, A93.  
