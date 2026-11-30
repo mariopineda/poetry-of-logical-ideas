@@ -51,10 +51,6 @@ $$M_L=\log_{10}\left(\frac{A}{A_0}\right),$$
 
 where $A$ is the standardized seismograph trace amplitude in micrometres ($\mu\mathrm{m}$), and $A_0=1\,\mu\mathrm{m}$ is the reference amplitude. One micrometre is one millionth of a metre. Magnitude has no physical unit.
 
-The diagram shows the quantity called amplitude.
-
-![[Assets/logarithmic-scale-earthquake-diagram.png]]
-
 The following are hypothetical observations.
 
 1. Earthquake A has a standardized amplitude of $1800\,\mu\mathrm{m}$. Determine its local magnitude, to the nearest tenth.

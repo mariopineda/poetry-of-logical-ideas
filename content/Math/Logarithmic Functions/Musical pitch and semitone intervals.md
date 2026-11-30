@@ -53,10 +53,6 @@ $$n=12\log_2\left(\frac{f}{440}\right),$$
 
 where $f$ is the numerical frequency in Hz. A positive $n$ means the pitch is above A4; a negative $n$ means it is below A4.
 
-The diagram shows the reference note A4, the octave above it, and the idea of semitone steps on a keyboard.
-
-![[Assets/logarithmic-scale-music-keyboard-diagram.png]]
-
 Use the ideal equal-temperament model.
 
 1. A tuner measures a note at $370\,\mathrm{Hz}$. Determine its pitch difference from A4 to the nearest tenth of a semitone. State whether it is above or below A4.

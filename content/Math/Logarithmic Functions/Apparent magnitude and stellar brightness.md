@@ -51,10 +51,6 @@ $$m=-2.5\log_{10}\left(\frac{F}{F_0}\right),$$
 
 where $m$ is apparent magnitude (measured in magnitudes, abbreviated mag), $F$ is the received light flux and $F_0$ is a fixed reference flux corresponding to magnitude zero. Both fluxes are measured in watts per square metre ($\mathrm{W/m^2}$) for the same band of light. The ratio $F/F_0$ has no units.
 
-The schematic below shows two stars observed with the same telescope and the same light filter.
-
-![[Assets/logarithmic-scale-stellar-brightness-diagram.png]]
-
 An astronomer compares two hypothetical stars.
 
 1. Star A has a flux equal to $0.18$ times the reference flux. Determine its apparent magnitude, to the nearest tenth of a magnitude.
