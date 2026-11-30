@@ -59,6 +59,7 @@ For $b>1$, $p>0$, and $q>0$, write $\log_b p+3\log_b(bq)-2$ as a single logarith
 > - [[Math/Logarithmic Functions/Changing a logarithmic equation into exponential form|Changing a logarithmic equation into exponential form]]
 > - [[Math/Logarithmic Functions/Combining dependent logarithmic quantities|Combining dependent logarithmic quantities]]
 > - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
+> - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

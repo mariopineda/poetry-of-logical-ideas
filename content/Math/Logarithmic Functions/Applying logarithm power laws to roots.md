@@ -57,11 +57,15 @@ If $\log_a b=1.47$, with $a>0$, $a\ne1$, and $b>0$, determine $\log_a(\sqrt[3]{b
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Correcting a power of a power argument|Correcting a power of a power argument]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
+> - [[Math/Logarithmic Functions/Expanding logarithms of composite expressions|Expanding logarithms of composite expressions]]
+> - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

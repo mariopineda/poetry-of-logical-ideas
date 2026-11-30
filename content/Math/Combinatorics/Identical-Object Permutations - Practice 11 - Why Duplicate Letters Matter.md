@@ -81,6 +81,7 @@ Explain **how many times as many** arrangements PROBING has, and why.
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations with Identical Objects 3|Permutations with Identical Objects 3]]
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 10 - ASSESSMENT With Fixed Ends|Identical-Object Permutations - Practice 10 - ASSESSMENT With Fixed Ends]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

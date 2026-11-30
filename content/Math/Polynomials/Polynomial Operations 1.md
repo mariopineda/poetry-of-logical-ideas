@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 9
 topic: "Polynomial Operations"
 show_solution: true
 qod_id: "QOD-75667F07D31B1BDE753F7360"

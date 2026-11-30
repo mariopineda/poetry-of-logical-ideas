@@ -177,6 +177,8 @@ The approximate temperature of the Earth's atmosphere at different altitudes up 
 
 > [!abstract] Review First
 > - [[Math/Relations and Functions/Function Notation 1|Function Notation 1]]
+> - [[Math/Slope and Rate of Change/Slope - Trail Elevation Profile|Slope - Trail Elevation Profile]]
+> - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -187,5 +189,4 @@ The approximate temperature of the Earth's atmosphere at different altitudes up 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Slope and Rate of Change/Slope - Trail Elevation Profile|Slope - Trail Elevation Profile]]
-> - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
+> _No linked questions yet._

@@ -90,3 +90,5 @@ During an archaeological survey, researchers recover an old wooden tool from a d
 > - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
 > - [[Math/Exponential Functions/Exponential Regression - Substance Decay 1|Exponential Regression - Substance Decay 1]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Estimating the half-life of environmental radioactivity|Estimating the half-life of environmental radioactivity]]
+> - [[Math/Logarithmic Functions/Radiocarbon regression for archaeological wood samples|Radiocarbon regression for archaeological wood samples]]

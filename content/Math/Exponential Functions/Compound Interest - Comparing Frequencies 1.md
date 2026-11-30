@@ -60,6 +60,7 @@ A student receives a \$1600 achievement award and plans to leave it untouched fo
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/How quickly unpaid revolving debt doubles|How quickly unpaid revolving debt doubles]]
 
 ## Solution
 

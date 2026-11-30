@@ -84,12 +84,12 @@ Practice questions for **Exponential Functions**.
 | [[Math/Exponential Functions/Finding the first incorrect step in an exponential solution\|Finding the first incorrect step in an exponential solution]] | Not specified |
 | [[Math/Exponential Functions/Finding the time from an exponential-decay model\|Finding the time from an exponential-decay model]] | Not specified |
 | [[Math/Exponential Functions/Graphing Exponential Functions 1\|Graphing Exponential Functions 1]] | Not specified |
-| [[Math/Exponential Functions/Half-Life - Caffeine and Sleep 1\|Half-Life - Caffeine and Sleep]] | Not specified |
-| [[Math/Exponential Functions/Half-Life - Cannabis Metabolite 1\|Half-Life - Cannabis Metabolite]] | Not specified |
+| [[Math/Exponential Functions/Half-Life - Caffeine and Sleep 1\|Half-Life - Caffeine and Sleep 1]] | Not specified |
+| [[Math/Exponential Functions/Half-Life - Cannabis Metabolite 1\|Half-Life - Cannabis Metabolite 1]] | Not specified |
 | [[Math/Exponential Functions/Half-Life - Carbon Dating 1\|Half-Life - Carbon Dating 1]] | Not specified |
-| [[Math/Exponential Functions/Half-Life - Emergency Contraception 1\|Half-Life - Emergency Contraception]] | Not specified |
-| [[Math/Exponential Functions/Half-Life - Melatonin and Sleep 1\|Half-Life - Melatonin and Sleep]] | Not specified |
-| [[Math/Exponential Functions/Half-Life - Nicotine and Vaping 1\|Half-Life - Nicotine and Vaping]] | Not specified |
+| [[Math/Exponential Functions/Half-Life - Emergency Contraception 1\|Half-Life - Emergency Contraception 1]] | Not specified |
+| [[Math/Exponential Functions/Half-Life - Melatonin and Sleep 1\|Half-Life - Melatonin and Sleep 1]] | Not specified |
+| [[Math/Exponential Functions/Half-Life - Nicotine and Vaping 1\|Half-Life - Nicotine and Vaping 1]] | Not specified |
 | [[Math/Exponential Functions/Identifying an exponential ancestry pattern\|Identifying an exponential ancestry pattern]] | Not specified |
 | [[Math/Exponential Functions/Inferring a compound growth rate from doubling time\|Inferring a compound growth rate from doubling time]] | Not specified |
 | [[Math/Exponential Functions/Intercept of an inverse exponential model\|Intercept of an inverse exponential model]] | Not specified |

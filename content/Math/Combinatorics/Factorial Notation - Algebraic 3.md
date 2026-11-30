@@ -44,13 +44,18 @@ $$
 \frac{(n+3)!}{(n+1)!}
 $$
 
-### C.
+### B.
 
 Solve:
 
 $$
 \frac{(n+2)!}{n!}=56
 $$
+
+> [!info]- Hint 1
+> Expand only the factors above the smaller factorial. Which integer values make every factorial in the original expression valid?
+
+## Solution
 
 > [!example]- Show solution
 >
@@ -69,7 +74,7 @@ $$
 > \boxed{(n+3)(n+2)}
 > $$
 >
-> ### C.
+> ### B.
 >
 > $$
 > \begin{aligned}

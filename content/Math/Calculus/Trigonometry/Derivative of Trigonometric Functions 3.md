@@ -63,7 +63,7 @@ Prove that $y=\sec x + \tan x$ is concave up on the following interval $\left( -
 > =~ & \sec x (\sec x + \tan x)^2
 > \end{align*}
 > $$
-> As $\left( -\frac{\displaystyle \pi}{\displaystyle 2}, \frac{\displaystyle \pi}{\displaystyle 2} \right)$ represents quadrant 1 and 4 $\sec x = \frac{\displaystyle 1}{\displaystyle \cos x} > 0$ and $(\sec x + \tan x)^2 > 0$ as it is squared. Thus, the second derivative is positive and the graph is always concave up on the interval $\left( -\frac{\displaystyle \pi}{\displaystyle 2}, \frac{\displaystyle \pi}{\displaystyle 2} \right)$.
+> As $\left( -\frac{\displaystyle \pi}{\displaystyle 2}, \frac{\displaystyle \pi}{\displaystyle 2} \right)$ represents quadrant 1 and 4 $\sec x = \frac{\displaystyle 1}{\displaystyle \cos x} > 0$ and $(\sec x + \tan x)^2 > 0$ because $\sec x+\tan x=(1+\sin x)/\cos x>0$ throughout the open interval. Thus, the second derivative is positive and the graph is always concave up on the interval $\left( -\frac{\displaystyle \pi}{\displaystyle 2}, \frac{\displaystyle \pi}{\displaystyle 2} \right)$.
 >
 
 > [!abstract] Review First

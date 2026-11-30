@@ -50,6 +50,7 @@ A research technician is monitoring a slowly growing bacterial culture. At the s
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
 > - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
+> - [[Math/Logarithmic Functions/Doubling time of a conservation reserve|Doubling time of a conservation reserve]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

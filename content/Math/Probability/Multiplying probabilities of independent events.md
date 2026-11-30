@@ -67,6 +67,7 @@ Assuming that the time-of-day and month classifications are **independent**, wha
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Fundamental Counting Principle - Sample Space 1|Fundamental Counting Principle - Sample Space 1]]
+> - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -76,4 +77,4 @@ Assuming that the time-of-day and month classifications are **independent**, wha
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
+> _No linked questions yet._

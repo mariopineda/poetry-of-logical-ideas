@@ -85,15 +85,19 @@ Two sides of a triangle have lengths 15 m and 20 m. The angle between the sides 
 > \dxdt & = \frac{300 \sin \frac{\pi}{3}}{5\sqrt{13}} \frac{\pi}{90} \\
 > & = \frac{\pi \sqrt{3}}{3\sqrt{13}} \\
 > & = \frac{\pi \sqrt{3}}{3\sqrt{13}} \times \frac{\sqrt{13}}{\sqrt{13}} \\
-> & \frac{\pi\sqrt{39}}{39} \mbox{m}/\mbox{s}
+> & = \frac{\pi\sqrt{39}}{39} \mbox{m}/\mbox{s}
 > \end{align*}
 > $$
 > The third side is increasing at the rate of $\frac{\displaystyle \pi\sqrt{39}}{\displaystyle 39} \mbox{m}/\mbox{s} \approx 0.50 \mbox{m}/\mbox{s}$
-> %%
 >
 
 > [!abstract] Review First
 > - [[Math/Calculus/Derivatives/Implicit Differentiation 1|Implicit Differentiation 1]]
+> - [[Math/Trigonometry/Approximating coordinates on the unit circle|Approximating coordinates on the unit circle]]
+> - [[Math/Trigonometry/Checking a trigonometric identity at a special angle|Checking a trigonometric identity at a special angle]]
+> - [[Math/Trigonometry/Locating an incomplete trigonometric solution|Locating an incomplete trigonometric solution]]
+> - [[Math/Trigonometry/Non-permissible values of a trigonometric identity|Non-permissible values of a trigonometric identity]]
+> - [[Math/Trigonometry/Solving a restricted cosine equation|Solving a restricted cosine equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

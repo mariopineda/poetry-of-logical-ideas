@@ -56,6 +56,8 @@ C. Estimate total interest with the model time.
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
+> - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
+> - [[Math/Logarithmic Functions/Time to reach a home energy retrofit savings goal|Time to reach a home energy retrofit savings goal]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -71,11 +71,17 @@ A technician calibrates a logarithmic vibration index $L$ against measured inten
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
+> - [[Math/Logarithmic Functions/Interpreting time to reach a savings target|Interpreting time to reach a savings target]]
+> - [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption|Modelling the timing of electric vehicle adoption]]
+> - [[Math/Logarithmic Functions/Radiocarbon regression for archaeological wood samples|Radiocarbon regression for archaeological wood samples]]
+> - [[Math/Logarithmic Functions/Regression of time against a community investment balance|Regression of time against a community investment balance]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Estimating mountain altitude from barometric pressure|Estimating mountain altitude from barometric pressure]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

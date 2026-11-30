@@ -66,11 +66,13 @@ into a **single logarithm** of the form $\log_4 a$. Determine the value of $a$ a
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Evaluating logarithms using multiple laws|Evaluating logarithms using multiple laws]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Combining and calculating logarithms|Combining and calculating logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

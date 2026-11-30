@@ -35,7 +35,7 @@ assessment_metadata_origin: null
 review_status: null
 review_date: null
 used_in:
-  - "2026-11-19|B2"
+  - "2026-11-19|B2|#2"
 ---
 
 A laptop worth \$1,200 loses $20\%$ of its value in one year. What is it worth after one year? If it loses another $20\%$ of its **new value** in the second year, what is it worth then?
@@ -73,13 +73,13 @@ A laptop worth \$1,200 loses $20\%$ of its value in one year. What is it worth a
 > - [[Math/Exponential Functions/Exponential Growth and Decay 1|Exponential Growth and Decay 1]]
 > - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
 > - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
 > - [[Math/Exponential Functions/Half-Life - Caffeine and Sleep 1|Half-Life - Caffeine and Sleep 1]]
 > - [[Math/Exponential Functions/Half-Life - Nicotine and Vaping 1|Half-Life - Nicotine and Vaping 1]]
 > - [[Math/Exponential Functions/Half-Life - Melatonin and Sleep 1|Half-Life - Melatonin and Sleep 1]]
 > - [[Math/Exponential Functions/Half-Life - Emergency Contraception 1|Half-Life - Emergency Contraception 1]]
 > - [[Math/Exponential Functions/Half-Life - Cannabis Metabolite 1|Half-Life - Cannabis Metabolite 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]

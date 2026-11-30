@@ -76,6 +76,9 @@ where $I_0$ is a fixed reference intensity. One signal registers $L=7.3$. Anothe
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
+> - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
+> - [[Math/Logarithmic Functions/Interpreting a logarithmic carbon dioxide forcing curve|Interpreting a logarithmic carbon dioxide forcing curve]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

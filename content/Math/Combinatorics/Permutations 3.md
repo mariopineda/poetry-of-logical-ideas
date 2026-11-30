@@ -101,6 +101,7 @@ Using **permutations and factorial notation**, determine the number of distinct 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 > - [[Math/Combinatorics/Permutations 4|Permutations 4]]
+> - [[Math/Combinatorics/Permutations - Map Pathways 3|Permutations - Map Pathways 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

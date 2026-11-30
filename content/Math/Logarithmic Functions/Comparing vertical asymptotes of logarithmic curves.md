@@ -54,6 +54,8 @@ Consider the five functions below, all with base $4$. Determine which have the v
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Reading the features of a logarithmic curve|Reading the features of a logarithmic curve]]
+> - [[Math/Logarithmic Functions/Sketching increasing and decreasing logarithmic curves|Sketching increasing and decreasing logarithmic curves]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

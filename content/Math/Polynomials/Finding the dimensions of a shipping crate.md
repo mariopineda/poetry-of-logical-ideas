@@ -79,6 +79,7 @@ Determine the crate's width, length, and height to the nearest tenth of a centim
 
 > [!info] Explore Also
 > - [[Math/Polynomials/Polynomial Functions - Reviewing a Cubic Volume Model 1|Polynomial Functions - Reviewing a Cubic Volume Model 1]]
+> - [[Math/Polynomial Functions/Width from the volume of a rectangular prism|Width from the volume of a rectangular prism]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

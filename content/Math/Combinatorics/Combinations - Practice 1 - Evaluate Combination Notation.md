@@ -85,3 +85,5 @@ Evaluate **by hand**, showing the combination formula and any useful simplificat
 > [!success] Build Toward
 > - [[Math/Combinatorics/Combinations - Practice 2 - Six Film Selections|Combinations - Practice 2 - Six Film Selections]]
 > - [[Math/Combinatorics/Combinations - Practice 6 - Chords and Triangles on a Circle|Combinations - Practice 6 - Chords and Triangles on a Circle]]
+> - [[Math/Binomial Theorem/A particular coefficient in a binomial expansion|A particular coefficient in a binomial expansion]]
+> - [[Math/Binomial Theorem/A specified coefficient in a binomial expansion|A specified coefficient in a binomial expansion]]

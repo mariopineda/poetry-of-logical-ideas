@@ -60,6 +60,7 @@ Express $7=2^{3x-5}$ as an equivalent logarithmic equation. Then isolate $x$ exa
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

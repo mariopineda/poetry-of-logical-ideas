@@ -68,6 +68,8 @@ Calculate how many times as intense the stronger earthquake is, **to the nearest
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
+> - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -159,6 +159,9 @@ $$
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
+> - [[Math/Logarithmic Functions/Combining and calculating logarithms|Combining and calculating logarithms]]
+> - [[Math/Logarithmic Functions/Evaluating logarithms using multiple laws|Evaluating logarithms using multiple laws]]
+> - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

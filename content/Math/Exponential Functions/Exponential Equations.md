@@ -180,3 +180,7 @@ $$
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
+> - [[Math/Logarithmic Functions/Rewriting powers as logarithmic statements|Rewriting powers as logarithmic statements]]
+> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]

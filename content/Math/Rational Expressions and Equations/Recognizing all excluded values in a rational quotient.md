@@ -60,14 +60,14 @@ Determine every non-permissible value of $x$ in $$\frac{x-4}{x(x+5)}\div\frac{x-
 > Multiplying by the reciprocal later cannot remove any of these original restrictions.
 
 > [!abstract] Review First
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 1|Acceleration 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 2|Acceleration 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 3|Acceleration 3]]
+> _No linked questions yet._

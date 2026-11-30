@@ -56,6 +56,7 @@ C. Identify the calendar year.
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
 > - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
+> - [[Math/Logarithmic Functions/Light penetration and submerged aquatic habitat|Light penetration and submerged aquatic habitat]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

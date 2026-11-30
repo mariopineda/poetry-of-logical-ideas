@@ -33,7 +33,7 @@ curriculum_review_required: null
 used_in: []
 ---
 
-Evaluate without a calculator:
+Solve each equation without a calculator:
 
 1.
 
@@ -134,7 +134,7 @@ $$
 > -\frac34=\frac{6}{4x}
 > $$
 >
-> Cross-multiplying gives
+> Since $x\ne0$, cross-multiplying gives
 >
 > $$
 > -12x=24,

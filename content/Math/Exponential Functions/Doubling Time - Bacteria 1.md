@@ -55,6 +55,7 @@ In a school science lab, students place a bacterial culture in conditions under 
 
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
+> - [[Math/Logarithmic Functions/Doubling time of a conservation reserve|Doubling time of a conservation reserve]]
 
 ## Solution
 

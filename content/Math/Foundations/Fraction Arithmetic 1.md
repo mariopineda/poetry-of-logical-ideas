@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 7
 topic: "Foundational Algebra"
 show_solution: true
 qod_id: "QOD-63F91AC65F79F617FE5D00A9"
@@ -33,7 +34,7 @@ curriculum_review_required: null
 used_in: []
 ---
 
-Convert each of the improper fractions below into a decimal to nearest hundreth, a mixed fraction and find an equivalent fraction that has a denominator of 24.
+Convert each of the improper fractions below into a decimal to the nearest hundredth, a mixed fraction and find an equivalent fraction that has a denominator of 24.
 
 1.
 
@@ -66,12 +67,12 @@ $$
 > 2. Decimal: $$\frac{7}{2} = 3.50$$
 >    Mixed fractions: $$\frac{7}{2} = 3\frac{1}{2}$$
 >    Equivalent fraction: $$\frac{7}{2} = \frac{84}{24}$$
-> 3. Decimal: $$\frac{100}{48} = 2.08$$
+> 3. Decimal: $$\frac{100}{48} \approx 2.08$$
 >    Mixed fraction: $$\frac{100}{48} = 2\frac{4}{48} = 2\frac{1}{12}$$
 >    Equivalent fraction: $$\frac{100}{48} = \frac{50}{24}$$
 > 4. Decimal: $$\frac{48}{36} \approx 1.33$$
 >    Mixed fraction: $$\frac{48}{36} = 1\frac{12}{36} = 1\frac{1}{3}$$
->    Equivalen fraction: $$\frac{48}{36} = \frac{32}{24}$$
+>    Equivalent fraction: $$\frac{48}{36} = \frac{32}{24}$$
 >
 
 > [!abstract] Review First

@@ -62,6 +62,8 @@ For $x>0$, two students simplify $\left(3\log_2 x+\log_2 x^2\right)^2$. Student 
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Correcting a power of a power argument|Correcting a power of a power argument]]
+> - [[Math/Logarithmic Functions/Diagnosing a quotient law misconception|Diagnosing a quotient law misconception]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -55,11 +55,13 @@ Two points $Q(4,\frac23)$ and $P(k,\frac53)$ lie on the logarithmic curve $y=\lo
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Predicting acidification trends from a logarithmic model|Predicting acidification trends from a logarithmic model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Interpreting time to reach a savings target|Interpreting time to reach a savings target]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

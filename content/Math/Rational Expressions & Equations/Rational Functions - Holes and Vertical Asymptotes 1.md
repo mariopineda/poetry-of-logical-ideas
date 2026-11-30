@@ -120,6 +120,7 @@ $$
 > - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
 > - [[Math/Rational Expressions & Equations/Rational Expressions - Field Model 1|Rational Expressions - Field Model 1]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Reciprocal Form and Asymptotes 1|Rational Functions - Reciprocal Form and Asymptotes 1]]
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

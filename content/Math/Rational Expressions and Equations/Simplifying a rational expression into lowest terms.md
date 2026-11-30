@@ -61,14 +61,14 @@ Simplify $$\frac{2x+6}{8x+24}-\frac{1}{4x+12}$$ to one rational expression in lo
 > The result's denominator is $\boxed{4(x+3)}$. The cancellation does not restore the excluded input.
 
 > [!abstract] Review First
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 1|Acceleration 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 2|Acceleration 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 3|Acceleration 3]]
+> _No linked questions yet._

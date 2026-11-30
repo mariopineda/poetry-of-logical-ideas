@@ -54,13 +54,15 @@ A five-digit access code uses digits $0$ through $9$ with no repetitions. The fi
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
+> - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
+> [!info] Explore Also
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
+> _No linked questions yet._

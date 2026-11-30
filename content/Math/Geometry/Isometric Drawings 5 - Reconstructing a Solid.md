@@ -72,4 +72,4 @@ Use **isometric dot paper** for this question. If you need a printable copy, use
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Geometry/Isometric Drawings 6 - Reconstructing a Solid|Isometric Drawings 6 - Reconstructing a Solid]]
+> _No linked questions yet._

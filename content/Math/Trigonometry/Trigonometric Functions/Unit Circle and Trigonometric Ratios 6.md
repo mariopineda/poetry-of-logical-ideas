@@ -82,6 +82,7 @@ Include all standard angles based on $\frac{\pi}{6}$, $\frac{\pi}{4}$, and $\fra
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 7|Unit Circle and Trigonometric Ratios 7]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
+> - [[Math/Trigonometric Functions/Using cofunction identities to simplify|Using cofunction identities to simplify]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

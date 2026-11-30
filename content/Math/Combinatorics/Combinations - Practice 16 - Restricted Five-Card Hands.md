@@ -78,7 +78,7 @@ Use a standard 52-card deck; every **five-card hand** is an unordered selection 
 > $$\binom{13}2\binom{13}1\binom{26}2=\boxed{329\,550}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Combinations - Practice 13 - Five-Card Suit and Rank Counts|Combinations - Practice 13 - Five-Card Suit and Rank Counts]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

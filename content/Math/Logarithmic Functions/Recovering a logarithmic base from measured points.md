@@ -54,6 +54,7 @@ A calibration curve has the form $y=\log_b(x+c)$, where $b>1$. It passes through
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Estimating mountain altitude from barometric pressure|Estimating mountain altitude from barometric pressure]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

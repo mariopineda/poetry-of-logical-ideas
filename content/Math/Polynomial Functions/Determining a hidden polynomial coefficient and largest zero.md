@@ -61,14 +61,14 @@ The polynomial $P(x)=x^5-2x^4-9x^3+2x^2+kx$ has zeros at $x=-1$ and $x=-2$. Dete
 > Multiplying the factors reproduces the original coefficients. The real zeros are $-2,-1,0,1,4$, so the **greatest** is $\boxed{x=4}$.
 
 > [!abstract] Review First
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 1|Acceleration 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 2|Acceleration 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 3|Acceleration 3]]
+> _No linked questions yet._

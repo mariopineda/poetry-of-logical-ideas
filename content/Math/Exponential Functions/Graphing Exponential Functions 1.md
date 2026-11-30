@@ -74,6 +74,7 @@ $$
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Matching equations to logarithmic and exponential graphs|Matching equations to logarithmic and exponential graphs]]
 
 ## Solution
 

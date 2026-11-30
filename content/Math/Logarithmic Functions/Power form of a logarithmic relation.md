@@ -58,6 +58,8 @@ For $a>0$, $a\ne1$, suppose $\log_a u=5$. Express $u^2$ as a single power of $a$
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Explaining a variable-base logarithmic identity|Explaining a variable-base logarithmic identity]]
+> - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

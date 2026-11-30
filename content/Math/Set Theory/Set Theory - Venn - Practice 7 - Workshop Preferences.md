@@ -76,8 +76,9 @@ At a community centre, **120 people** are surveyed about a **ceramics workshop (
 
 > [!info] Explore Also
 > - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
+> - [[Math/Reasoning/Three overlapping workshop memberships|Three overlapping workshop memberships]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Probability/Union probability in a balanced token collection|Union probability in a balanced token collection]]

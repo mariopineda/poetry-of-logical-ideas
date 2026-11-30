@@ -69,6 +69,7 @@ State **all** necessary restrictions on the base $b$ and the input $x$ for $f$ t
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Predicting acidification trends from a logarithmic model|Predicting acidification trends from a logarithmic model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

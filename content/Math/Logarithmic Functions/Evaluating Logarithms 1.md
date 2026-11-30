@@ -171,6 +171,7 @@ $$
 > - [[Math/Exponential Functions/Exponential Equations 5|Exponential Equations 5]]
 > - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 1|Doubling Time - Bacteria 1]]
+> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -179,3 +180,7 @@ $$
 > - [[Math/Logarithmic Functions/Combining reciprocal logarithms with different bases|Combining reciprocal logarithms with different bases]]
 > - [[Math/Logarithmic Functions/Combining three logarithms into one|Combining three logarithms into one]]
 > - [[Math/Logarithmic Functions/Combining two logarithmic measurements|Combining two logarithmic measurements]]
+> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
+> - [[Math/Logarithmic Functions/Estimating logarithms before checking with technology|Estimating logarithms before checking with technology]]
+> - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
+> - [[Math/Logarithmic Functions/Reading the features of a logarithmic curve|Reading the features of a logarithmic curve]]

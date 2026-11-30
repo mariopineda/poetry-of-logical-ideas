@@ -66,6 +66,7 @@ Determine the base $b$ and the unknown $x$-coordinate $k$ **exactly**. Use the r
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Interpreting a logarithmic carbon dioxide forcing curve|Interpreting a logarithmic carbon dioxide forcing curve]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

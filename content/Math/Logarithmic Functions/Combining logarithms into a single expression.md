@@ -67,6 +67,7 @@ as one logarithm $\log_b k$. Determine $k$ **to the nearest hundredth**. Show th
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Multiple equivalent representations of a logarithm|Multiple equivalent representations of a logarithm]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -77,6 +77,8 @@ Use logarithmic regression of the form $h=a+b\ln t$ to estimate the average heig
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption|Modelling the timing of electric vehicle adoption]]
+> - [[Math/Logarithmic Functions/Radiocarbon regression for archaeological wood samples|Radiocarbon regression for archaeological wood samples]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

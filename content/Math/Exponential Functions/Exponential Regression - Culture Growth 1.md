@@ -98,6 +98,7 @@ C. The technician repeats the experiment using a second culture with the **same 
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
 > - [[Math/Exponential Functions/Exponential Growth - Information Spread 1|Exponential Growth - Information Spread 1]]
 > - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> - [[Math/Exponential Functions/Doubling time of a growing culture|Doubling time of a growing culture]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -110,3 +111,6 @@ C. The technician repeats the experiment using a second culture with the **same 
 > [!success] Build Toward
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Data Analysis/Environmental Data Analysis - Glaciers Lost 1|Environmental Data Analysis - Glaciers Lost 1]]
+> - [[Math/Logarithmic Functions/Estimating mountain altitude from barometric pressure|Estimating mountain altitude from barometric pressure]]
+> - [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption|Modelling the timing of electric vehicle adoption]]
+> - [[Math/Logarithmic Functions/Regression of time against a community investment balance|Regression of time against a community investment balance]]

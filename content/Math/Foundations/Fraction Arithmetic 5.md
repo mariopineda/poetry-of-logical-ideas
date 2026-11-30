@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 8
 topic: "Foundational Algebra"
 show_solution: true
 qod_id: "QOD-3F53957D61200DAD6A9EA612"
@@ -33,7 +34,10 @@ curriculum_review_required: null
 used_in: []
 ---
 
-Jona has a container of vanilla ice cream that is two-thirds full, and a container of chocolate ice cream that is three-quarters full. If she takes half of the vanilla ice cream and half of the chocolate ice cream and puts it into an empty ice cream container, how full will this new container be?
+Jona has three ice cream containers of equal capacity. She has a container of vanilla ice cream that is two-thirds full, and a container of chocolate ice cream that is three-quarters full. If she takes half of the vanilla ice cream and half of the chocolate ice cream and puts it into an empty ice cream container, how full will this new container be?
+
+> [!info]- Hint 1
+> Express the amount taken from each container as a fraction of one full container.
 
 ## Solution
 

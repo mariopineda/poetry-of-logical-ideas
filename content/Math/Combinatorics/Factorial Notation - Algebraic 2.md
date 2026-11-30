@@ -44,13 +44,18 @@ $$
 \frac{(n+5)!}{(n+3)!}
 $$
 
-### C.
+### B.
 
 Solve:
 
 $$
 \frac{(n+1)!}{(n-1)!}=30
 $$
+
+> [!info]- Hint 1
+> Expand only the factors above the smaller factorial. Which integer values make every factorial in the original expression valid?
+
+## Solution
 
 > [!example]- Show solution
 >
@@ -69,7 +74,7 @@ $$
 > \boxed{(n+5)(n+4)}
 > $$
 >
-> ### C.
+> ### B.
 >
 > $$
 > \begin{aligned}

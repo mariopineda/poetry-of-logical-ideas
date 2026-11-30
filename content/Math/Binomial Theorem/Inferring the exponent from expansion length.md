@@ -53,14 +53,14 @@ An expansion of $(x+3)^n$, where $n$ is a nonnegative integer, has exactly seven
 > The constant term of $(x+3)^6$ arises when no factor of $x$ is selected: $\binom60 x^0 3^6=\boxed{729}$. No other term is constant.
 
 > [!abstract] Review First
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 1|Acceleration 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 2|Acceleration 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 3|Acceleration 3]]
+> _No linked questions yet._

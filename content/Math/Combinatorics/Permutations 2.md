@@ -100,8 +100,10 @@ Using **permutations and factorial notation**, determine the number of distinct 
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
+> - [[Math/Combinatorics/Permutations 3|Permutations 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Combinatorics/Permutations - Map Pathways 1|Permutations - Map Pathways 1]]
+> - [[Math/Counting Methods/Security code with a known first digit|Security code with a known first digit]]

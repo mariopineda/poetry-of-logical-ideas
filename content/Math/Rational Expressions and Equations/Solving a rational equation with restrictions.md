@@ -64,14 +64,14 @@ State the non-permissible value, solve algebraically, and check your answer in t
 > Check in the original: $(2(4)+1)/(4-3)-4/(4-3)=9-4=5$. Thus the candidate is admissible and the equation has exactly one solution.
 
 > [!abstract] Review First
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 1|Acceleration 1]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 2|Acceleration 2]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Calculus/Applications of Derivatives/Acceleration 3|Acceleration 3]]
+> _No linked questions yet._

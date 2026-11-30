@@ -53,12 +53,15 @@ For a base $a>1$, a quantity $y$ satisfies $y=\dfrac{a^x}{a^{3x-8}}$ and $\log_a
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> - [[Math/Logarithmic Functions/Estimating logarithms before checking with technology|Estimating logarithms before checking with technology]]
+> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Changing a logarithmic equation into exponential form|Changing a logarithmic equation into exponential form]]
 > - [[Math/Logarithmic Functions/Combining dependent logarithmic quantities|Combining dependent logarithmic quantities]]
+> - [[Math/Logarithmic Functions/Exponential equations with compound and negative exponents|Exponential equations with compound and negative exponents]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

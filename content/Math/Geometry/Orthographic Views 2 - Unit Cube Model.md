@@ -62,7 +62,7 @@ The image shows a new solid built from identical unit cubes. **Draw its front, t
 > ![Worked solution diagram](/assets/orthographic-02-solution.svg)
 
 > [!abstract] Review First
-> - [[Math/Geometry/Orthographic Views 1 - Unit Cube Model|Orthographic Views 1 - Unit Cube Model]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

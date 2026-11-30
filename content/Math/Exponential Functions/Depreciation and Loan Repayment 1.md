@@ -206,6 +206,7 @@ D. Using the unrounded value of $n$, estimate the vehicle's resale value when th
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 1|Doubling Time - Bacteria 1]]
+> - [[Math/Logarithmic Functions/How quickly unpaid revolving debt doubles|How quickly unpaid revolving debt doubles]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

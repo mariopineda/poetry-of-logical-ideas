@@ -69,6 +69,7 @@ $$\log_5 4+\log_5 25.$$
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Condensing paired logarithms|Condensing paired logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -62,6 +62,7 @@ For positive $a$ and $b$, write $2\log a-2\log b$ as one logarithm. Show both lo
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
+> - [[Math/Logarithmic Functions/Evaluating logarithms using multiple laws|Evaluating logarithms using multiple laws]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

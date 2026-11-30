@@ -60,11 +60,13 @@ as an expression involving only $u$ and $v$. Show the logarithm laws used.
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Rewriting a compounded logarithmic expression|Rewriting a compounded logarithmic expression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -78,9 +78,11 @@ A school has 44 students. The Venn diagram represents membership in the **photog
 
 > [!info] Explore Also
 > - [[Math/Set Theory/Set Theory - Venn - Practice 2 - Correcting a Survey Diagram|Set Theory - Venn - Practice 2 - Correcting a Survey Diagram]]
+> - [[Math/Reasoning/Checking a claim about subset notation|Checking a claim about subset notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Set Theory/Set Theory - Venn - Practice 2 - Correcting a Survey Diagram|Set Theory - Venn - Practice 2 - Correcting a Survey Diagram]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
+> - [[Math/Probability/Union probability in a balanced token collection|Union probability in a balanced token collection]]

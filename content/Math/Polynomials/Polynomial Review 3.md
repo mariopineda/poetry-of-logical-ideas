@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 9
 topic: "Polynomial Operations"
 show_solution: true
 qod_id: "QOD-A9A68B382CAA38574C6D0AA3"
@@ -63,7 +64,7 @@ $$
 > 1. $$\frac{4x+8}{2} = \frac{4x}{2}+\frac{8}{2} = 2x+4$$
 > 2. $$\frac{9x+12}{3} = \frac{9x}{3}+\frac{12}{3} = 3x+4$$
 > 3. $$\frac{6x^2+4x-8}{2} = \frac{6x^2}{2}+\frac{4x}{2}-\frac{8}{2} = 3x^2+2x-4$$
-> 4. $$\frac{10x^2-15x}{5x} = \frac{10x^2}{5x}-\frac{15x}{5x} = 2x-3$$
+> 4. $$\frac{10x^2-15x}{5x} = \frac{10x^2}{5x}-\frac{15x}{5x} = 2x-3,\quad x\ne0$$
 >
 
 > [!abstract] Review First

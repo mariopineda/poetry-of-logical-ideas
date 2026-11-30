@@ -55,12 +55,15 @@ B. How much interest accumulates after two years?
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Compound Interest - Savings Table 1|Compound Interest - Savings Table 1]]
 > - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> - [[Math/Logarithmic Functions/Time to reach a home energy retrofit savings goal|Time to reach a home energy retrofit savings goal]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
+> - [[Math/Logarithmic Functions/Interpreting time to reach a savings target|Interpreting time to reach a savings target]]
 
 ## Solution
 

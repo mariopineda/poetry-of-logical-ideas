@@ -60,6 +60,7 @@ Condense $\log_4(x+3)+\log_4(x-5)$ into a single logarithm. State the domain of 
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Condensing paired logarithms|Condensing paired logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -63,11 +63,14 @@ Suppose $\log_a 27=3$ and $\log_9 b=\frac32$. Determine $\log_a b+\log_b a$ as a
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Arithmetic with exact logarithmic values|Arithmetic with exact logarithmic values]]
+> - [[Math/Logarithmic Functions/Ranking logarithmic sums across bases|Ranking logarithmic sums across bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

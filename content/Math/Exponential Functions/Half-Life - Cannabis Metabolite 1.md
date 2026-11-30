@@ -12,7 +12,7 @@ source: "Peer-reviewed scientific research; teaching model based on published ph
 curriculum_alignment: "Mathematics 30-2: exponential function characteristics, half-life applications and solving exponential equations; Mathematics 30-1: exponential functions and equations"
 curriculum_review_required: false
 calculator: allowed
-title: "Half-Life - Cannabis Metabolite"
+title: "Half-Life - Cannabis Metabolite 1"
 diploma_eligible: true
 diploma_ready: false
 diploma_screening: strong-candidate-2026-11-22

@@ -79,7 +79,6 @@ The image shows a new solid built from identical unit cubes. **Draw its front, t
 > - [[Math/Geometry/Isometric Drawings 4 - Reconstructing a Solid|Isometric Drawings 4 - Reconstructing a Solid]]
 > - [[Math/Geometry/Isometric Drawings 5 - Reconstructing a Solid|Isometric Drawings 5 - Reconstructing a Solid]]
 > - [[Math/Geometry/Isometric Drawings 6 - Reconstructing a Solid|Isometric Drawings 6 - Reconstructing a Solid]]
-> - [[Math/Geometry/Orthographic Views 2 - Unit Cube Model|Orthographic Views 2 - Unit Cube Model]]
 > - [[Math/Geometry/Orthographic Views 3 - Unit Cube Model|Orthographic Views 3 - Unit Cube Model]]
 > - [[Math/Geometry/Orthographic Views 4 - Unit Cube Model|Orthographic Views 4 - Unit Cube Model]]
 > - [[Math/Geometry/Orthographic Views 5 - Unit Cube Model|Orthographic Views 5 - Unit Cube Model]]

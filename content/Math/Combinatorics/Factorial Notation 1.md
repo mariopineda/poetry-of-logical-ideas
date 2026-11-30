@@ -64,33 +64,31 @@ $$
 
 
 ![[Page Break]]
-%%
+
+> [!info]- Hint 1
+> For each equation, identify the smallest factorial and the permissible integer values of n before cancelling factors.
 
 ## Solution
 
 > [!example]- Show solution
 >
-> 1.
-> $$
-> \begin{align*}
-> \frac{(n+1)!}{n!}& = 6 \\ \\
-> \frac{(n+1)(n)!}{n!} & = 6 \\ \\
-> n+1 & = 6 \\\\
-> n & = 5
-> \end{align*}
-> $$
-> 2. $$
-> \begin{align*}
-> (n+1)! & = 6(n-1)! \\ \\
-> \frac{(n+1)!}{(n-1)!} & = 6 \\\\
-> \frac{(n+1)(n)(n-1)!}{(n-1)!} & = 6 \\\\
-> (n+1)n & = 6 \\\\
-> n^2+n - 6 & = 0 \\\\
-> (n+3)(n-2) = 0 \\\\
-> n = -3, n=2
-> \end{align*}
-> $$
+> **1.** For integer $n\ge0$, $(n+1)!/n!=n+1=6$, so $\boxed{n=5}$.
 >
+> **2.** For integer $n\ge1$, divide by $(n-1)!$:
+> $$n(n+1)=6\quad\Rightarrow\quad(n+3)(n-2)=0.$$
+> Only $\boxed{n=2}$ is in the domain.
+>
+> **3.** For integer $n\ge0$,
+> $$(n+2)(n+1)=12\quad\Rightarrow\quad(n+5)(n-2)=0.$$
+> Only $\boxed{n=2}$ is valid.
+>
+> **4.** For integer $n\ge2$,
+> $$(n+1)n(n-1)=20(n-1).$$
+> Since $n-1\ne0$, divide to obtain $n(n+1)=20$, or $(n+5)(n-4)=0$. Thus $\boxed{n=4}$.
+>
+> **5.** For integer $n\ge3$,
+> $${}_{n-1}P_2=(n-1)(n-2)=90\quad\Rightarrow\quad(n-11)(n+8)=0.$$
+> Thus $\boxed{n=11}$.
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]

@@ -51,6 +51,7 @@ For each graph, estimate the $x$-value at $y=5$ and $y=12$. Show horizontal read
 
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
+> - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

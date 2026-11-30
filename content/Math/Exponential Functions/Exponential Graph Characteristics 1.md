@@ -54,6 +54,7 @@ Use only the exponential graphs from [[Recognizing Function Types 1]]. For each,
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Distinguishing logarithmic curves from other functions|Distinguishing logarithmic curves from other functions]]
 
 ## Solution
 

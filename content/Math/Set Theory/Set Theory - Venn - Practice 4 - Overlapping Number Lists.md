@@ -82,3 +82,4 @@ $$C=\{0,3,6,9,12,15,18\}.$$
 
 > [!success] Build Toward
 > - [[Math/Set Theory/Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges|Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges]]
+> - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]

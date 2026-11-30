@@ -63,6 +63,8 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > [!info] Explore Also
 > - [[Math/Exponential Functions/Solving Exponential Equations 1|Solving Exponential Equations 1]]
 > - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
+> - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
+> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

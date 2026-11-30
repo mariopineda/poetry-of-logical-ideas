@@ -116,3 +116,4 @@ P. $(1/8)^{2x}=2^{x-3}$.
 > [!success] Build Toward
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Exponential equations with compound and negative exponents|Exponential equations with compound and negative exponents]]

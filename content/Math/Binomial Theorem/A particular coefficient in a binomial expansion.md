@@ -51,6 +51,7 @@ Expand $(2x-1)^9$ conceptually using the binomial theorem. Determine the coeffic
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -61,4 +62,4 @@ Expand $(2x-1)^9$ conceptually using the binomial theorem. Determine the coeffic
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
+> _No linked questions yet._

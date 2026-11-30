@@ -60,7 +60,6 @@ Use **isometric dot paper** for this question. If you need a printable copy, use
 > ![Worked solution diagram](/assets/isometric-06-solution.svg)
 
 > [!abstract] Review First
-> - [[Math/Geometry/Isometric Drawings 5 - Reconstructing a Solid|Isometric Drawings 5 - Reconstructing a Solid]]
 > - [[Math/Geometry/Orthographic Views 1 - Unit Cube Model|Orthographic Views 1 - Unit Cube Model]]
 > - [[Math/Geometry/Orthographic Views 6 - Unit Cube Model|Orthographic Views 6 - Unit Cube Model]]
 

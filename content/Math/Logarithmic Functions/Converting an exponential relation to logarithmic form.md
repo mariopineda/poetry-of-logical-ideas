@@ -66,6 +66,7 @@ Express $7^{x-1}=49$ in logarithmic form, then solve for $x$. Explain what the l
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

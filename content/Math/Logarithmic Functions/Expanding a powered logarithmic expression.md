@@ -60,6 +60,7 @@ Assuming $p>0$, $q>0$, and $b>1$, expand $\log_b\!\left((pq)^3\right)$ into a su
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Expanding logarithms of composite expressions|Expanding logarithms of composite expressions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

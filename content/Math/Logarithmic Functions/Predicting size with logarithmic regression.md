@@ -75,6 +75,8 @@ Use logarithmic regression to model the data in the form $L=a+b\ln t$. Report $a
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption|Modelling the timing of electric vehicle adoption]]
+> - [[Math/Logarithmic Functions/Regression of time against a community investment balance|Regression of time against a community investment balance]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

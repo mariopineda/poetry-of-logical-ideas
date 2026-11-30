@@ -151,6 +151,8 @@ $$
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Arithmetic with exact logarithmic values|Arithmetic with exact logarithmic values]]
+> - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -159,3 +161,4 @@ $$
 > - [[Math/Logarithmic Functions/Signs of parameters in a logarithmic transformation|Signs of parameters in a logarithmic transformation]]
 > - [[Math/Logarithmic Functions/Combining logarithms of equal bases|Combining logarithms of equal bases]]
 > - [[Math/Logarithmic Functions/Combining several logarithms into one|Combining several logarithms into one]]
+> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]

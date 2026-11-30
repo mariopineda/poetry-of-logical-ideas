@@ -72,6 +72,7 @@ $$
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Diagnosing a quotient law misconception|Diagnosing a quotient law misconception]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

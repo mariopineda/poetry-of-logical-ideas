@@ -88,6 +88,7 @@ In each square, every row, column, and main diagonal must have the same sum.
 > - [[Math/Reasoning/Logical Puzzle 1|Logical Puzzle 1]]
 > - [[Math/Puzzles and Games/Puzzles & Games 1|Puzzles & Games 1]]
 > - [[Math/Set Theory/Set Theory 1|Set Theory 1]]
+> - [[Math/Reasoning/Completing a translated magic square|Completing a translated magic square]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

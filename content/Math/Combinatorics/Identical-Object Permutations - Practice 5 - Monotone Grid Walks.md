@@ -109,8 +109,9 @@ The route diagrams use a small grid as a model; each corner represents a possibl
 
 > [!info] Explore Also
 > - [[Math/Combinatorics/Permutations - Map Pathways 2|Permutations - Map Pathways 2]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 18 - Across the Festival Grid|Counting Methods Review - Practice 18 - Across the Festival Grid]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Counting Methods Review - Practice 18 - Across the Festival Grid|Counting Methods Review - Practice 18 - Across the Festival Grid]]
+> _No linked questions yet._

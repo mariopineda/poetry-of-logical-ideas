@@ -53,6 +53,7 @@ A survey finds that $76\%$ of people own a laptop, $71\%$ own a tablet, and $19\
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
+> - [[Math/Probability/Identifying mutually exclusive event pairs|Identifying mutually exclusive event pairs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

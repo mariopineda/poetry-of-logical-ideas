@@ -57,7 +57,7 @@ How many shortest routes are possible? Use factorial notation for repeated steps
 > $$\frac{9!}{5!4!}=\binom94=\boxed{126}.$$
 
 > [!abstract] Review First
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 5 - Monotone Grid Walks|Identical-Object Permutations - Practice 5 - Monotone Grid Walks]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

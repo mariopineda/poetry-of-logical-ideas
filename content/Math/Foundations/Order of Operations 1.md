@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 9
 topic: "Foundational Algebra"
 show_solution: true
 qod_id: "QOD-2FAE20236775D2EDA10AAF41"

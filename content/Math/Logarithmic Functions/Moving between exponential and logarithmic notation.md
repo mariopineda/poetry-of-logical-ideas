@@ -67,6 +67,8 @@ Express the equation in **logarithmic notation**, isolating $t$. Explain how the
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
+> - [[Math/Logarithmic Functions/Rewriting powers as logarithmic statements|Rewriting powers as logarithmic statements]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

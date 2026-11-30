@@ -46,6 +46,9 @@ Let $U=\{1,2,\ldots,250\,000\}$, and let $X\subseteq U$ contain exactly 17 numbe
 
 In the **same universe**, another subset $Y$ is defined, but all you are told is $n(X)=17$. Can you determine $n(Y)$? Explain what additional information would be required.
 
+> [!info]- Hint 1
+> Does knowing the size of one subset tell you how many elements belong to a different subset?
+
 ## Solution
 
 > [!example]- Show solution
@@ -71,7 +74,7 @@ In the **same universe**, another subset $Y$ is defined, but all you are told is
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 6 - Recovering the Universe Size|Set Theory - Subsets - Practice 6 - Recovering the Universe Size]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

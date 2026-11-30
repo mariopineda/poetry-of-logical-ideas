@@ -60,6 +60,7 @@ Write $\dfrac25\log_3x-\log_3 7$ as one logarithm, given $x>0$.
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Creating sum difference and power representations|Creating sum difference and power representations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -33,7 +33,7 @@ assessment_metadata_origin: null
 review_status: null
 review_date: null
 used_in:
-  - "2026-11-19|B2"
+  - "2026-11-19|B2|#1"
 ---
 
 Without using logarithms, solve each equation. Explain your strategy.

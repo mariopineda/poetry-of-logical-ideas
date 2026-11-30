@@ -72,7 +72,7 @@ Determine the equation of the straight line that passes through the points $C(-6
 > $$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -83,4 +83,4 @@ Determine the equation of the straight line that passes through the points $C(-6
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
+> _No linked questions yet._

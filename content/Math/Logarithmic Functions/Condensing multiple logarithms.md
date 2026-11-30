@@ -58,11 +58,13 @@ $$\log_p q+3\log_p(pr)-3.$$
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Multiple equivalent representations of a logarithm|Multiple equivalent representations of a logarithm]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

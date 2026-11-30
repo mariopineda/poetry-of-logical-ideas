@@ -67,6 +67,9 @@ Evaluate all four and place them in order from **least to greatest**, with justi
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/Estimating logarithms before checking with technology|Estimating logarithms before checking with technology]]
+> - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]
+> - [[Math/Logarithmic Functions/Ranking logarithmic sums across bases|Ranking logarithmic sums across bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

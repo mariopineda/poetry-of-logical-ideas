@@ -1,7 +1,8 @@
 ---
 type: qod
 publish: true
-course: []
+course:
+  - Mathematics 9
 topic: "Polynomial Operations"
 show_solution: true
 qod_id: "QOD-233D1437FAA0CF68933A3100"
@@ -33,7 +34,7 @@ curriculum_review_required: null
 used_in: []
 ---
 
-For each polynomial, state the leading coefficient, degree and constant.
+For each polynomial, state the coefficient of the highest-total-degree term, the total degree, and the constant term.
 
 1.
 
