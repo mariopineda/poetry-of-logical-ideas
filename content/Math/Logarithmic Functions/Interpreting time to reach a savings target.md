@@ -73,14 +73,6 @@ The contextual part of its graph appears below.
 >
 > (c) $t=\log2/\log1.045\approx\boxed{15.7\text{ years}}$.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 4, Practice Q8, p. 36. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF9.
-- [Financial Consumer Agency of Canada — Savings accounts](https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/savings-account.html) — savings and compound interest.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Compound Interest - Annual Savings 1|Compound Interest - Annual Savings 1]]
 > - [[Math/Logarithmic Functions/How quickly unpaid revolving debt doubles|How quickly unpaid revolving debt doubles]]

@@ -62,14 +62,6 @@ Using $A=P(1+i)^n$, solve algebraically for the modelled time to reach the targe
 >
 > The modelled time is $\boxed{13\text{ years}}$ to the nearest year. The first credited annual balance meeting the goal occurs at $\boxed{14\text{ years}}$.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 3, Practice Q6, p. 27. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF5, RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF10.
-- [Financial Consumer Agency of Canada — Savings accounts](https://www.canada.ca/en/financial-consumer-agency/services/banking/bank-accounts/savings-account.html) — savings and compound interest.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
 

@@ -71,13 +71,6 @@ d) $\frac13\log a-3\log b-2\log c$
 >
 > d) $\log(\sqrt[3]{a}/(b^3c^2))$
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 2, Practice Q5, p. 18. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF4.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF8.
-- No empirical dataset is claimed; the mathematical exercise and all numerical examples are independently authored.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Condensing paired logarithms|Condensing paired logarithms]]
 > - [[Math/Logarithmic Functions/Expanding logarithms of composite expressions|Expanding logarithms of composite expressions]]

@@ -87,13 +87,6 @@ h) $\log_r r^{-4}$
 >
 > h) $\log_r(r^{-4})=-4$
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 1, Practice Q3, p. 9. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF4.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF7.
-- No empirical dataset is claimed; the mathematical exercise and all numerical examples are independently authored.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
 > - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]

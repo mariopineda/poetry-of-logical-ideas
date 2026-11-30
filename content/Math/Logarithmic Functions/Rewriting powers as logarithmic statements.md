@@ -85,13 +85,6 @@ h) $V=c^{5u}$
 >
 > h) $\log_c V=5u$
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 1, Practice Q2, p. 9. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF4.
-- **Curriculum scope:** Part (a) uses base e and natural-log notation, outside the 30-2 diploma scope except regression and outside the 30-1 diploma scope. Parts (b)–(h) align with 30-1 RF7; the whole note is assigned to 30-2 only.
-- No empirical dataset is claimed; the mathematical exercise and all numerical examples are independently authored.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations|Exponential Equations]]
 > - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]

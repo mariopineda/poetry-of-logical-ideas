@@ -80,13 +80,6 @@ f) $\log_5(1/\sqrt{125})$
 >
 > f) $\frac{\log(1/\sqrt{125})}{\log5}=-1.50$
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 1, Practice Q4, p. 9. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF4.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF7, RF8.
-- No empirical dataset is claimed; the mathematical exercise and all numerical examples are independently authored.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]

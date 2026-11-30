@@ -66,14 +66,6 @@ where $h$ is the half-life in years. Estimate $h$ to the nearest tenth of a year
 >
 > The result is close to the physical half-life of cesium-137 (about $30.17$ years). The given measurements are synthetic.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 3, Practice Q9, p. 28. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF5, RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF10.
-- [CDC — Cesium-137](https://www.cdc.gov/radiation-emergencies/hcp/isotopes/cesium-137.html) — physical half-life about 30.17 years.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
 > - [[Math/Logarithmic Functions/Exponential equations with compound and negative exponents|Exponential equations with compound and negative exponents]]

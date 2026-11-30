@@ -61,13 +61,6 @@ The graph below represents $y=6\log x$. Use the graph to state its $x$-intercept
 >
 > As $x\to0^+$, $y\to-\infty$ (quadrant IV); as $x\to\infty$, $y\to\infty$ (quadrant I). The vertical asymptote is $x=0$ because the logarithm requires a positive input. The function is increasing.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 4, Practice Q1, p. 33. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF9.
-- No empirical dataset is claimed; the mathematical exercise and all numerical examples are independently authored.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]

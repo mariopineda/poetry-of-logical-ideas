@@ -59,15 +59,6 @@ An aquatic chemistry class defines a simplified acidity indicator $p(H)=-\log H$
 >
 > Graph $Y_1=-\log X$ using a window such as $0<X\le10^{-6}$ and $5\le Y\le10$. The downward trend verifies that greater hydrogen-ion concentration produces a lower pH. A tenfold increase reduces this simplified pH by one unit.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 4, Practice Q6, p. 35. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF9.
-- [Technical note: Interpreting pH changes (Biogeosciences, 2021)](https://bg.copernicus.org/articles/18/1407/2021/index.html) — peer-reviewed discussion of logarithmic pH and changes in hydrogen-ion concentration.
-- [NOAA — Ocean acidification](https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification) — background on carbonate chemistry and acidification.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
 > - [[Math/Logarithmic Functions/Predicting logarithmic characteristics from equations|Predicting logarithmic characteristics from equations]]

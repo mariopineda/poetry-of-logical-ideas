@@ -80,13 +80,6 @@ A municipality follows the growth of electric vehicle registrations after introd
 >
 > (c) $t=a+b\ln170\approx\boxed{47.5\text{ months}}$. Since $130<170<210$, this is interpolation. The model is descriptive over the example interval; it does not establish that registrations will grow exponentially indefinitely.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 5, Practice Q4, p. 42. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF6.
-- [IEA — Electric vehicles: stock and sales](https://www.iea.org/energy-system/transport/electric-vehicles) — context for tracking electric-vehicle adoption; the local data are invented for practice.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
 > - [[Math/Logarithmic Functions/Estimating mountain altitude from barometric pressure|Estimating mountain altitude from barometric pressure]]

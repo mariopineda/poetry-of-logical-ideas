@@ -67,14 +67,6 @@ Use the graph to identify any intercepts, the end behaviour, domain and range of
 >
 > This is a simplified approximation to CO₂ radiative forcing, not a temperature forecast, and should not be extrapolated to physically unrealistic concentrations.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 4, Practice Q7, p. 35. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF9.
-- [Myhre et al. (1998), New estimates of radiative forcing due to well mixed greenhouse gases, Geophysical Research Letters](https://doi.org/10.1029/98GL01908) — peer-reviewed basis for approximate logarithmic CO₂ forcing; this exercise uses a simplified common-log form.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Predicting logarithmic characteristics from equations|Predicting logarithmic characteristics from equations]]
 > - [[Math/Logarithmic Functions/Reading the features of a logarithmic curve|Reading the features of a logarithmic curve]]

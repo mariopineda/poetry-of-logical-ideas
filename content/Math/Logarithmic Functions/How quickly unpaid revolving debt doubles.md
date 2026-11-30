@@ -66,14 +66,6 @@ where $n$ is months. Determine the doubling time to the nearest year, showing th
 >
 > The first full monthly period is $\boxed{39\text{ months}}$. Actual credit cards may calculate interest daily; this is a mathematical illustration only.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 3, Practice Q8, p. 27. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF5, RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF10.
-- [Financial Consumer Agency of Canada — How credit cards work](https://www.canada.ca/en/financial-consumer-agency/services/credit-cards/credit-card-work.html) — credit-card rates and interest; the exercise uses an idealized monthly model, not an actual card agreement.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
 > - [[Math/Logarithmic Functions/Doubling time of a conservation reserve|Doubling time of a conservation reserve]]

@@ -80,13 +80,6 @@ A field-science team calibrates a barometric altimeter using six simulated obser
 >
 > (d) $P=e^{(7950-a)/b}\approx\boxed{38.8\,\mathrm{kPa}}$ (extrapolation; the simple model may not be reliable at this altitude).
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 5, Practice Q1, p. 40–41. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF6.
-- [NASA Glenn — Earth Atmosphere Equation (metric)](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/earth-atmosphere-equation-metric/) — pressure decreases with altitude; the exercise uses a simplified log regression, not the NASA standard-atmosphere model.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
 > - [[Math/Logarithmic Functions/Interpreting time to reach a savings target|Interpreting time to reach a savings target]]

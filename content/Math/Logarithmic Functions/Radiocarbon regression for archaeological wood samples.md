@@ -78,14 +78,6 @@ Retreating mountain ice in Norway can expose archaeological material that was pr
 >
 > (c) $t=a+b\ln50\approx\boxed{5734\text{ years}}$, close to the physical half-life of about $5730$ years. Real radiocarbon dates require calibration and other corrections; the values here are synthetic.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 5, Practice Q2, p. 41. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF6.
-- [USGS — Carbon-14 dating: How does it work?](https://pubs.usgs.gov/fs/1999/0190/report.pdf) — physical half-life of about 5730 years.
-- [The archaeology of glaciers and ice patches: The intersection of climate change, glacier retreat and cultural heritage, Annals of Glaciology](https://www.cambridge.org/core/journals/annals-of-glaciology/article/archaeology-of-glaciers-and-ice-patches-the-intersection-of-climate-change-glacier-retreat-and-cultural-heritage/CA12E07940A446A909FEC220E289B331) — peer-reviewed context for glacial archaeology; no published artifact measurements are reproduced.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
 > - [[Math/Logarithmic Functions/Estimating mountain altitude from barometric pressure|Estimating mountain altitude from barometric pressure]]

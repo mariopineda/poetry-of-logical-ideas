@@ -71,13 +71,6 @@ d) $2^{x+3}=3(3^{x-1})$
 >
 > d) $Y_1=2^{x+3},\ Y_2=3(3^{x-1});\quad x\approx\boxed{5.13}\quad (x:3\text{ to }8,\ y:0\text{ to }7000)$
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 3, Practice Q3, p. 26. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF5.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF10.
-- No empirical dataset is claimed; the mathematical exercise and all numerical examples are independently authored.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Exponential equations with compound and negative exponents|Exponential equations with compound and negative exponents]]
 

@@ -74,15 +74,6 @@ Determine the sound intensity level in decibels for each observation, to the nea
 >
 > $\text{Machinery}:\quad L=10\log(12000000)\approx\boxed{71\ \mathrm{dB}}.$
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 1, Practice Q7, p. 10. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF4, RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF10.
-- [OpenStax, College Physics 2e, §17.3: Sound Intensity and Sound Level](https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level) — intensity-level equation, not perceived loudness.
-- [McClure et al. (2013), An experimental investigation into the effects of traffic noise on distributions of birds: avoiding the phantom road, Proceedings of the Royal Society B](https://pmc.ncbi.nlm.nih.gov/articles/PMC3826227/) — peer-reviewed field experiment supporting the wildlife-noise context, not the example intensities.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
 

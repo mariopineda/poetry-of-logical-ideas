@@ -61,13 +61,6 @@ Use the relationship between logarithmic and exponential notation and state why 
 >
 > By definition $\log_b(b^{2k+3})=z$ if and only if $b^z=b^{2k+3}$. Since $b>0$ and $b\ne1$, the exponential is one-to-one, so $\boxed{z=2k+3}$. The argument $b^{2k+3}$ is positive for every real $k$.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 2, Practice Q12, p. 19. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF4.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF7.
-- No empirical dataset is claimed; the mathematical exercise and all numerical examples are independently authored.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Correcting a power of a power argument|Correcting a power of a power argument]]
 > - [[Math/Logarithmic Functions/Exact logarithms with integer and fractional bases|Exact logarithms with integer and fractional bases]]

@@ -86,15 +86,6 @@ Dissolved carbon dioxide alters seawater chemistry. For this simplified classroo
 >
 > A decrease in pH means an increase in hydrogen-ion concentration. In real ocean chemistry, pH is defined using activity or a specified seawater pH scale; this classroom formula is an approximation.
 
-## Sources
-
-- **Skill alignment:** Centre High Campus, *Mathematics 30-2: Logarithmic Functions Course Book*, revised January 2024, Topic 1, Practice Q10, p. 11. Independently authored replacement, with new numerical values and illustrations where applicable; not a reproduction.
-- [Alberta Education — Mathematics 30-2 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-2-assessment-standards-exemplars.pdf): RF4, RF5, RF6.
-- [Alberta Education — Mathematics 30-1 Assessment Standards & Exemplars](https://www.alberta.ca/system/files/custom_downloaded_images/edc-math30-1-assessment-standards-exemplars.pdf): RF10.
-- [Technical note: Interpreting pH changes (Biogeosciences, 2021)](https://bg.copernicus.org/articles/18/1407/2021/index.html) — peer-reviewed discussion of logarithmic pH and changes in hydrogen-ion concentration.
-- [NOAA — Ocean acidification](https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification) — background on carbonate chemistry and acidification.
-- Unless otherwise specified, the scenario, inputs and datasets are independently authored teaching examples; the contextual references support the model or subject, not the invented measurements.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
 > - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
