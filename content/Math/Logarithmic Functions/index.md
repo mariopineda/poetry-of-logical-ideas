@@ -7,7 +7,7 @@ type: qod-topic
 <div class="qod-topic-page-marker"></div>
 
 > [!info] Practice this topic
-> **89 Questions of the Day** · **Courses:** Not specified
+> **92 Questions of the Day** · **Courses:** Not specified
 >
 > [[Math/index|Browse all QODs]] · [[Math/QOD Map|View Learning Path]]
 
@@ -17,6 +17,7 @@ Practice questions for **Logarithmic Functions**.
 
 | Question | Course(s) |
 | --- | --- |
+| [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness\|Apparent magnitude and stellar brightness]] | Not specified |
 | [[Math/Logarithmic Functions/Applying logarithm power laws to roots\|Applying logarithm power laws to roots]] | Not specified |
 | [[Math/Logarithmic Functions/Arithmetic with exact logarithmic values\|Arithmetic with exact logarithmic values]] | Not specified |
 | [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge\|Calculating noise levels near a wildlife refuge]] | Not specified |
@@ -48,6 +49,7 @@ Practice questions for **Logarithmic Functions**.
 | [[Math/Logarithmic Functions/Diagnosing a quotient law misconception\|Diagnosing a quotient law misconception]] | Not specified |
 | [[Math/Logarithmic Functions/Distinguishing logarithmic curves from other functions\|Distinguishing logarithmic curves from other functions]] | Not specified |
 | [[Math/Logarithmic Functions/Doubling time of a conservation reserve\|Doubling time of a conservation reserve]] | Not specified |
+| [[Math/Logarithmic Functions/Earthquake magnitude from seismograph amplitude\|Earthquake magnitude from seismograph amplitude]] | Not specified |
 | [[Math/Logarithmic Functions/Estimating an absorbance score by logarithmic regression\|Estimating an absorbance score by logarithmic regression]] | Not specified |
 | [[Math/Logarithmic Functions/Estimating an input from logarithmic growth data\|Estimating an input from logarithmic growth data]] | Not specified |
 | [[Math/Logarithmic Functions/Estimating logarithms before checking with technology\|Estimating logarithms before checking with technology]] | Not specified |
@@ -78,6 +80,7 @@ Practice questions for **Logarithmic Functions**.
 | [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption\|Modelling the timing of electric vehicle adoption]] | Not specified |
 | [[Math/Logarithmic Functions/Moving between exponential and logarithmic notation\|Moving between exponential and logarithmic notation]] | Not specified |
 | [[Math/Logarithmic Functions/Multiple equivalent representations of a logarithm\|Multiple equivalent representations of a logarithm]] | Not specified |
+| [[Math/Logarithmic Functions/Musical pitch and semitone intervals\|Musical pitch and semitone intervals]] | Not specified |
 | [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets\|Orbital periods of hypothetical exoplanets]] | Not specified |
 | [[Math/Logarithmic Functions/Ordering logarithms with a shared base\|Ordering logarithms with a shared base]] | Not specified |
 | [[Math/Logarithmic Functions/Power and quotient rules for logarithms\|Power and quotient rules for logarithms]] | Not specified |

@@ -92,6 +92,9 @@ f) $\log_5(1/\sqrt{125})$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Logarithmic Functions/Musical pitch and semitone intervals|Musical pitch and semitone intervals]]
+> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
+> - [[Math/Logarithmic Functions/Earthquake magnitude from seismograph amplitude|Earthquake magnitude from seismograph amplitude]]
 > - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
 > - [[Math/Logarithmic Functions/Combining and calculating logarithms|Combining and calculating logarithms]]
 > - [[Math/Logarithmic Functions/Estimating an input from logarithmic growth data|Estimating an input from logarithmic growth data]]

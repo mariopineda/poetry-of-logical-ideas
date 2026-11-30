@@ -1,0 +1,111 @@
+---
+type: qod
+publish: true
+course:
+- Mathematics 30-2
+- Mathematics 30-1
+topic: Evaluating Logarithmic Expressions
+domain: Logarithmic Functions
+learning_order: 3611
+show_solution: false
+source: Original contextual logarithmic-scale exercise; model supported by scientific
+  references in note
+source_kind: original
+source_question: null
+source_topic: 'Topic 1: Evaluating Logarithmic Expressions'
+source_format: written-response
+source_equivalence: null
+source_percent_correct: null
+source_mean_score: null
+assessment_metadata_origin: author_estimated
+curriculum_alignment:
+- Mathematics 30-2 RF4
+- Mathematics 30-2 RF5.4
+- Mathematics 30-1 RF7
+- Mathematics 30-1 RF10
+curriculum_review_required: false
+calculator: required
+estimated_minutes: 7
+question_format: written-response
+cognitive_level:
+- Problem Solving
+performance_standard: []
+diploma_eligible: true
+diploma_ready: false
+review_status: author-reviewed-pending-teacher-validation
+review_date: '2026-11-30'
+tags:
+- qod
+- logarithmic-scales
+qod_id: QOD-5A3DD8CDE774591F96EEE822
+title: Earthquake magnitude from seismograph amplitude
+aliases: []
+used_in: []
+---
+
+A seismograph records vibrations caused by earthquakes. The height of the largest recorded wave above its centre line is called its **amplitude**. The original Richter local magnitude scale uses a logarithm of this amplitude so that earthquakes with very different amplitudes can be compared.
+
+Suppose a seismologist has adjusted the instrument readings to the standard reference distance of 100 km. For this model, the local magnitude $M_L$ is given by
+
+$$M_L=\log_{10}\left(\frac{A}{A_0}\right),$$
+
+where $A$ is the standardized seismograph trace amplitude in micrometres ($\mu\mathrm{m}$), and $A_0=1\,\mu\mathrm{m}$ is the reference amplitude. One micrometre is one millionth of a metre. Magnitude has no physical unit.
+
+The diagram shows the quantity called amplitude.
+
+![[Assets/logarithmic-scale-earthquake-diagram.png]]
+
+The following are hypothetical observations.
+
+1. Earthquake A has a standardized amplitude of $1800\,\mu\mathrm{m}$. Determine its local magnitude, to the nearest tenth.
+2. Earthquake B has a local magnitude of $4.1$. Determine its standardized amplitude, to the nearest micrometre.
+3. How many times as large is the standardized amplitude of Earthquake B as that of Earthquake A? Round to the nearest tenth.
+
+Use unrounded values in subsequent calculations.
+
+> [!info]- Hint 1
+> In part 2, the magnitude is known, but the value inside the logarithm is not. Recall how a logarithmic equation can be written as an exponential equation. Compare the amplitudes, not the magnitude readings.
+
+> [!info]- Scientific references
+> **Richter, C. F. (1935). An instrumental earthquake magnitude scale.** *Bulletin of the Seismological Society of America*, 25(1), 1–32.  
+> https://authors.library.caltech.edu/records/fvdwy-s2c74  
+> **Hutton, L. K., & Boore, D. M. (1987). The $M_L$ scale in Southern California.** *Bulletin of the Seismological Society of America*, 77(6), 2074–2094.  
+> https://authors.library.caltech.edu/records/hx6kc-r2n98  
+> The papers support the magnitude scale and reference-distance convention; the observations are illustrative.
+
+> [!abstract] Review First
+> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
+> - [[Math/Logarithmic Functions/Musical pitch and semitone intervals|Musical pitch and semitone intervals]]
+> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> **1. Determine the magnitude of Earthquake A.**
+>
+> $$M_L=\log_{10}\left(\frac{1800}{1}\right)\approx3.25527$$
+>
+> Therefore, $\boxed{M_L\approx3.3}$ (unitless).
+>
+> **2. Determine the amplitude of Earthquake B.**
+>
+> $$\begin{aligned}4.1&=\log_{10}\left(\frac{A}{1\,\mu\mathrm{m}}\right)\\10^{4.1}&=\frac{A}{1\,\mu\mathrm{m}}\\A&=10^{4.1}\,\mu\mathrm{m}\\&\approx12589.2541\,\mu\mathrm{m}.\end{aligned}$$
+>
+> Thus $\boxed{A\approx12\,589\,\mu\mathrm{m}}$.
+>
+> **3. Compare the amplitudes.**
+>
+> $$\frac{A_B}{A_A}=\frac{10^{4.1}}{1800}\approx6.99403\approx\boxed{7.0}.$$
+>
+> Earthquake B's standardized trace amplitude is about 7.0 times Earthquake A's. This is an instrument-amplitude ratio, not a ratio of released energy or local shaking intensity.

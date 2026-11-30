@@ -93,6 +93,7 @@ Dissolved carbon dioxide alters seawater chemistry. For this simplified classroo
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
 > - [[Math/Logarithmic Functions/Comparing earthquake intensities logarithmically|Comparing earthquake intensities logarithmically]]
 > - [[Math/Logarithmic Functions/Comparing sound pressure intensity levels|Comparing sound pressure intensity levels]]
 > - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
