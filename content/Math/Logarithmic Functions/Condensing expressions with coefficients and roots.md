@@ -81,6 +81,9 @@ d) $\frac13\log a-3\log b-2\log c$
 > - [[Math/Logarithmic Functions/Combining several logarithms into one|Combining several logarithms into one]]
 > - [[Math/Logarithmic Functions/Combining three logarithms into one|Combining three logarithms into one]]
 > - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 1 - Successive Subtraction|Quotient Law of Logarithms 1 - Successive Subtraction]]
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 2 - Grouped Subtrahend|Quotient Law of Logarithms 2 - Grouped Subtrahend]]
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 3 - Grouped Initial Difference|Quotient Law of Logarithms 3 - Grouped Initial Difference]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

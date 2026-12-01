@@ -7,7 +7,7 @@ type: qod-topic
 <div class="qod-topic-page-marker"></div>
 
 > [!info] Practice this topic
-> **92 Questions of the Day** · **Courses:** Not specified
+> **95 Questions of the Day** · **Courses:** Not specified
 >
 > [[Math/index|Browse all QODs]] · [[Math/QOD Map|View Learning Path]]
 
@@ -89,6 +89,9 @@ Practice questions for **Logarithmic Functions**.
 | [[Math/Logarithmic Functions/Predicting from a logarithmic regression table\|Predicting from a logarithmic regression table]] | Not specified |
 | [[Math/Logarithmic Functions/Predicting logarithmic characteristics from equations\|Predicting logarithmic characteristics from equations]] | Not specified |
 | [[Math/Logarithmic Functions/Predicting size with logarithmic regression\|Predicting size with logarithmic regression]] | Not specified |
+| [[Math/Logarithmic Functions/Quotient Law of Logarithms 1 - Successive Subtraction\|Quotient Law of Logarithms 1 - Successive Subtraction]] | Not specified |
+| [[Math/Logarithmic Functions/Quotient Law of Logarithms 2 - Grouped Subtrahend\|Quotient Law of Logarithms 2 - Grouped Subtrahend]] | Not specified |
+| [[Math/Logarithmic Functions/Quotient Law of Logarithms 3 - Grouped Initial Difference\|Quotient Law of Logarithms 3 - Grouped Initial Difference]] | Not specified |
 | [[Math/Logarithmic Functions/Radiocarbon regression for archaeological wood samples\|Radiocarbon regression for archaeological wood samples]] | Not specified |
 | [[Math/Logarithmic Functions/Ranking logarithmic sums across bases\|Ranking logarithmic sums across bases]] | Not specified |
 | [[Math/Logarithmic Functions/Reading the features of a logarithmic curve\|Reading the features of a logarithmic curve]] | Not specified |

@@ -71,6 +71,9 @@ c) $3\log_3 9+\log_3(27^2)$
 > - [[Math/Logarithmic Functions/Combining and calculating logarithms|Combining and calculating logarithms]]
 > - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
 > - [[Math/Logarithmic Functions/Creating sum difference and power representations|Creating sum difference and power representations]]
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 1 - Successive Subtraction|Quotient Law of Logarithms 1 - Successive Subtraction]]
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 2 - Grouped Subtrahend|Quotient Law of Logarithms 2 - Grouped Subtrahend]]
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 3 - Grouped Initial Difference|Quotient Law of Logarithms 3 - Grouped Initial Difference]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

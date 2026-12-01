@@ -2,48 +2,47 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3610
-show_solution: false
-source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice,
-  Question 10
+show_solution: true
+source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 1 Practice, Question 10
 source_kind: workbook-adaptation
 source_question: 10
-source_topic: 'Topic 1: Evaluating Logarithmic Expressions'
+source_topic: "Topic 1: Evaluating Logarithmic Expressions"
 source_format: written-response
 source_equivalence: skill-equivalent
-source_percent_correct: null
-source_mean_score: null
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF4
-- Mathematics 30-2 RF5
-- Mathematics 30-2 RF6
-- Mathematics 30-1 RF10
+  - Mathematics 30-2 RF4
+  - Mathematics 30-2 RF5
+  - Mathematics 30-2 RF6
+  - Mathematics 30-1 RF10
 curriculum_review_required: false
 calculator: required
 estimated_minutes: 7
 question_format: written-response
 cognitive_level:
-- Problem Solving
+  - Problem Solving
 performance_standard:
-- Acceptable
+  - Acceptable
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-11-30'
+review_date: 2026-11-30
 tags:
-- qod
-- workbook-practice
-- diploma-preparation
+  - qod
+  - workbook-practice
+  - diploma-preparation
 qod_id: QOD-2960BC50D95F4E55FC800C10
 title: Hydrogen-ion concentration and ocean acidification
 aliases: []
 used_in:
-  - "2026-12-01|B4"
+  - 2026-12-01|B4
 ---
 
 When carbon dioxide dissolves in seawater, it changes the water's chemistry, increasing its hydrogen-ion concentration and decreasing its pH. This process is known as **ocean acidification**.
@@ -74,23 +73,6 @@ Use unrounded values in subsequent calculations.
 > https://doi.org/10.1351/pac200274112169  
 > The first paper discusses the concentration-based total hydrogen-ion pH scale used in ocean science (mol/kg of seawater); the second describes the general activity-based definition. This exercise uses the marine concentration scale, not an activity calculation. Concentrations and the reference concentration are expressed in mol/g rather than the conventional mol/kg; both are divided by 1000, leaving their dimensionless ratio and pH unchanged. The scenario and numerical values are illustrative, not published observations.
 
-> [!abstract] Review First
-> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
-> - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
-> - [[Math/Logarithmic Functions/Comparing earthquake intensities logarithmically|Comparing earthquake intensities logarithmically]]
-> - [[Math/Logarithmic Functions/Comparing sound pressure intensity levels|Comparing sound pressure intensity levels]]
-> - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Logarithmic Functions/Predicting acidification trends from a logarithmic model|Predicting acidification trends from a logarithmic model]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -111,3 +93,20 @@ Use unrounded values in subsequent calculations.
 > $$\frac{H_B}{H_A}=\frac{10^{-7.8}(10^{-3})}{6.2\times10^{-12}}\approx2.556279\approx\boxed{2.6}.$$
 >
 > Sample B has about 2.6 times the hydrogen-ion concentration of Sample A. Its lower pH is consistent with increased acidity (acidification); the comparison alone does not establish the cause of the change. The ratio has no units and is not a ratio of pH values.
+
+> [!abstract] Review First
+> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
+> - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
+> - [[Math/Logarithmic Functions/Comparing earthquake intensities logarithmically|Comparing earthquake intensities logarithmically]]
+> - [[Math/Logarithmic Functions/Comparing sound pressure intensity levels|Comparing sound pressure intensity levels]]
+> - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Logarithmic Functions/Predicting acidification trends from a logarithmic model|Predicting acidification trends from a logarithmic model]]
