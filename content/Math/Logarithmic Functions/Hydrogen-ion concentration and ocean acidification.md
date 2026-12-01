@@ -42,7 +42,8 @@ tags:
 qod_id: QOD-2960BC50D95F4E55FC800C10
 title: Hydrogen-ion concentration and ocean acidification
 aliases: []
-used_in: []
+used_in:
+  - "2026-12-01|B4"
 ---
 
 When carbon dioxide dissolves in seawater, it changes the water's chemistry, increasing its hydrogen-ion concentration and decreasing its pH. This process is known as **ocean acidification**.

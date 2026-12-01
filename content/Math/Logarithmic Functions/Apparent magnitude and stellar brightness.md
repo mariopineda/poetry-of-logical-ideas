@@ -40,7 +40,8 @@ tags:
 qod_id: QOD-9AB104ECE8845DF28713FA38
 title: Apparent magnitude and stellar brightness
 aliases: []
-used_in: []
+used_in:
+  - "2026-12-01|B2"
 ---
 
 Astronomers use **apparent magnitude** to describe how bright a star appears from Earth. The brightness measured by a telescope depends on the amount of light reaching it, not simply on how much light the star produces. On the magnitude scale, smaller numbers indicate brighter stars.

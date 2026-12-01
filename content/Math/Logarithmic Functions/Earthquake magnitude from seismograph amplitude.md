@@ -2,45 +2,45 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3611
-show_solution: false
-source: Original contextual logarithmic-scale exercise; model supported by scientific
-  references in note
+show_solution: true
+source: Original contextual logarithmic-scale exercise; model supported by scientific references in note
 source_kind: original
-source_question: null
-source_topic: 'Topic 1: Evaluating Logarithmic Expressions'
+source_question:
+source_topic: "Topic 1: Evaluating Logarithmic Expressions"
 source_format: written-response
-source_equivalence: null
-source_percent_correct: null
-source_mean_score: null
+source_equivalence:
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF4
-- Mathematics 30-2 RF5.4
-- Mathematics 30-1 RF7
-- Mathematics 30-1 RF10
+  - Mathematics 30-2 RF4
+  - Mathematics 30-2 RF5.4
+  - Mathematics 30-1 RF7
+  - Mathematics 30-1 RF10
 curriculum_review_required: false
 calculator: required
 estimated_minutes: 7
 question_format: written-response
 cognitive_level:
-- Problem Solving
+  - Problem Solving
 performance_standard: []
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-11-30'
+review_date: 2026-11-30
 tags:
-- qod
-- logarithmic-scales
+  - qod
+  - logarithmic-scales
 qod_id: QOD-5A3DD8CDE774591F96EEE822
 title: Earthquake magnitude from seismograph amplitude
 aliases: []
-used_in: []
+used_in:
+  - "2026-12-01|B1"
 ---
 
 A seismograph records vibrations caused by earthquakes. The height of the largest recorded wave above its centre line is called its **amplitude**. The original Richter local magnitude scale uses a logarithm of this amplitude so that earthquakes with very different amplitudes can be compared.
@@ -69,22 +69,6 @@ Use unrounded values in subsequent calculations.
 > https://authors.library.caltech.edu/records/hx6kc-r2n98  
 > The papers support the magnitude scale and reference-distance convention; the observations are illustrative.
 
-> [!abstract] Review First
-> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
-> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
-> - [[Math/Logarithmic Functions/Musical pitch and semitone intervals|Musical pitch and semitone intervals]]
-> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
-
 ## Solution
 
 > [!example]- Show solution
@@ -105,3 +89,19 @@ Use unrounded values in subsequent calculations.
 > $$\frac{A_B}{A_A}=\frac{10^{4.1}(10^{-6}\,\mathrm{m})}{0.0018\,\mathrm{m}}\approx6.99403\approx\boxed{7.0}.$$
 >
 > Earthquake B's standardized trace amplitude is about 7.0 times Earthquake A's. This is an instrument-amplitude ratio, not a ratio of released energy or local shaking intensity.
+
+> [!abstract] Review First
+> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
+> - [[Math/Logarithmic Functions/Musical pitch and semitone intervals|Musical pitch and semitone intervals]]
+> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._
