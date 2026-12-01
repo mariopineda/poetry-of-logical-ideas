@@ -2,46 +2,45 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3612
-show_solution: false
-source: Original contextual logarithmic-scale exercise; model supported by scientific
-  references in note
+show_solution: true
+source: Original contextual logarithmic-scale exercise; model supported by scientific references in note
 source_kind: original
-source_question: null
-source_topic: 'Topic 1: Evaluating Logarithmic Expressions'
+source_question:
+source_topic: "Topic 1: Evaluating Logarithmic Expressions"
 source_format: written-response
-source_equivalence: null
-source_percent_correct: null
-source_mean_score: null
+source_equivalence:
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF4
-- Mathematics 30-2 RF5.4
-- Mathematics 30-1 RF7
-- Mathematics 30-1 RF10
+  - Mathematics 30-2 RF4
+  - Mathematics 30-2 RF5.4
+  - Mathematics 30-1 RF7
+  - Mathematics 30-1 RF10
 curriculum_review_required: false
 calculator: required
 estimated_minutes: 7
 question_format: written-response
 cognitive_level:
-- Problem Solving
+  - Problem Solving
 performance_standard: []
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-11-30'
+review_date: 2026-11-30
 tags:
-- qod
-- logarithmic-scales
+  - qod
+  - logarithmic-scales
 qod_id: QOD-9AB104ECE8845DF28713FA38
 title: Apparent magnitude and stellar brightness
 aliases: []
 used_in:
-  - "2026-12-01|B2"
+  - 2026-12-01|B2
 ---
 
 Astronomers use **apparent magnitude** to describe how bright a star appears from Earth. The brightness measured by a telescope depends on the amount of light reaching it, not simply on how much light the star produces. On the magnitude scale, smaller numbers indicate brighter stars.
@@ -70,22 +69,6 @@ Use unrounded values in subsequent calculations.
 > https://sdss2.org/dr7/algorithms/fluxcal.php  
 > The research article and calibration documentation support the conventional magnitude equation; the stars and flux values are illustrative.
 
-> [!abstract] Review First
-> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
-> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Earthquake magnitude from seismograph amplitude|Earthquake magnitude from seismograph amplitude]]
-> - [[Math/Logarithmic Functions/Musical pitch and semitone intervals|Musical pitch and semitone intervals]]
-> - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
-
 ## Solution
 
 > [!example]- Show solution
@@ -108,3 +91,19 @@ Use unrounded values in subsequent calculations.
 > $$\frac{F_A}{F_B}=\frac{0.18}{10^{-1.36}}\approx4.12356\approx\boxed{4.1}.$$
 >
 > Star A appears brighter and delivers about 4.1 times as much light per unit area in the chosen band. The comparison does not establish which star emits more total light.
+
+> [!abstract] Review First
+> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Earthquake magnitude from seismograph amplitude|Earthquake magnitude from seismograph amplitude]]
+> - [[Math/Logarithmic Functions/Musical pitch and semitone intervals|Musical pitch and semitone intervals]]
+> - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._
