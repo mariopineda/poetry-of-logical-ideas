@@ -54,12 +54,12 @@ For seawater, using the same marine pH scale for both samples, the relationship 
 
 $$\mathrm{pH}=-\log_{10}\left(\frac{H}{H_0}\right),$$
 
-where $H$ is the hydrogen-ion concentration in moles per kilogram of seawater ($\mathrm{mol/kg}$), $H_0=1\,\mathrm{mol/kg}$ is the reference concentration, and $\mathrm{pH}$ is a dimensionless measure of acidity. A lower pH indicates a greater hydrogen-ion concentration.
+where $H$ is the hydrogen-ion concentration in moles per gram of seawater ($\mathrm{mol/g}$), $H_0=10^{-3}\,\mathrm{mol/g}$ is the reference concentration, and $\mathrm{pH}$ is a dimensionless measure of acidity. A lower pH indicates a greater hydrogen-ion concentration.
 
 Scientists examine two hypothetical seawater samples collected from a coastal monitoring station at different times.
 
-1. Sample A has a hydrogen-ion concentration of $6.2\times10^{-9}\,\mathrm{mol/kg}$. Determine its pH to the nearest tenth.
-2. Sample B has a pH of $7.8$. Determine its hydrogen-ion concentration. Express your answer in scientific notation, rounding the coefficient to the nearest tenth.
+1. Sample A has a hydrogen-ion concentration of $6.2\times10^{-12}\,\mathrm{mol/g}$. Determine its pH to the nearest tenth.
+2. Sample B has a pH of $7.8$. Determine its hydrogen-ion concentration in $\mathrm{mol/g}$. Express your answer in scientific notation, rounding the coefficient to the nearest tenth.
 3. Calculate the ratio of the hydrogen-ion concentration of Sample B to that of Sample A. Round your answer to the nearest tenth and explain what it means in the context of ocean acidification.
 
 Use unrounded values in subsequent calculations.
@@ -72,7 +72,7 @@ Use unrounded values in subsequent calculations.
 > https://doi.org/10.5194/bg-18-1407-2021  
 > **Buck, R. P., et al. (2002). Measurement of pH: Definition, standards, and procedures (IUPAC Recommendations 2002).** *Pure and Applied Chemistry*, 74(11), 2169–2200.  
 > https://doi.org/10.1351/pac200274112169  
-> The first paper discusses the concentration-based total hydrogen-ion pH scale used in ocean science (mol/kg of seawater); the second describes the general activity-based definition. This exercise uses the marine concentration scale, not an activity calculation. The scenario and numerical values are illustrative, not published observations.
+> The first paper discusses the concentration-based total hydrogen-ion pH scale used in ocean science (mol/kg of seawater); the second describes the general activity-based definition. This exercise uses the marine concentration scale, not an activity calculation. Concentrations and the reference concentration are expressed in mol/g rather than the conventional mol/kg; both are divided by 1000, leaving their dimensionless ratio and pH unchanged. The scenario and numerical values are illustrative, not published observations.
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
@@ -96,18 +96,18 @@ Use unrounded values in subsequent calculations.
 > [!example]- Show solution
 > **1. Determine Sample A's pH.**
 >
-> $$\begin{aligned}\mathrm{pH}_A&=-\log_{10}\left(\frac{6.2\times10^{-9}}{1}\right)\\&\approx8.207608.\end{aligned}$$
+> $$\begin{aligned}\mathrm{pH}_A&=-\log_{10}\left(\frac{6.2\times10^{-12}}{10^{-3}}\right)\\&=-\log_{10}(6.2\times10^{-9})\\&\approx8.207608.\end{aligned}$$
 >
 > Therefore, $\boxed{\mathrm{pH}_A\approx8.2}$. The ratio inside the logarithm and the pH are dimensionless.
 >
 > **2. Determine Sample B's hydrogen-ion concentration.**
 >
-> $$\begin{aligned}7.8&=-\log_{10}\left(\frac{H_B}{H_0}\right)\\-7.8&=\log_{10}\left(\frac{H_B}{H_0}\right)\\10^{-7.8}&=\frac{H_B}{H_0}\\H_B&=10^{-7.8}(1\,\mathrm{mol/kg})\\&\approx1.584893\times10^{-8}\,\mathrm{mol/kg}.\end{aligned}$$
+> $$\begin{aligned}7.8&=-\log_{10}\left(\frac{H_B}{H_0}\right)\\-7.8&=\log_{10}\left(\frac{H_B}{H_0}\right)\\10^{-7.8}&=\frac{H_B}{H_0}\\H_B&=10^{-7.8}(10^{-3}\,\mathrm{mol/g})\\&\approx1.584893\times10^{-11}\,\mathrm{mol/g}.\end{aligned}$$
 >
-> Thus $\boxed{H_B\approx1.6\times10^{-8}\,\mathrm{mol/kg}}$.
+> Thus $\boxed{H_B\approx1.6\times10^{-11}\,\mathrm{mol/g}}$.
 >
 > **3. Compare the hydrogen-ion concentrations.**
 >
-> $$\frac{H_B}{H_A}=\frac{10^{-7.8}}{6.2\times10^{-9}}\approx2.556279\approx\boxed{2.6}.$$
+> $$\frac{H_B}{H_A}=\frac{10^{-7.8}(10^{-3})}{6.2\times10^{-12}}\approx2.556279\approx\boxed{2.6}.$$
 >
 > Sample B has about 2.6 times the hydrogen-ion concentration of Sample A. Its lower pH is consistent with increased acidity (acidification); the comparison alone does not establish the cause of the change. The ratio has no units and is not a ratio of pH values.
