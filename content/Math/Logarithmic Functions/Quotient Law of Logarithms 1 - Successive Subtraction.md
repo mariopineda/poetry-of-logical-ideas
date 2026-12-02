@@ -2,44 +2,43 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Laws of Logarithms
 domain: Logarithmic Functions
 learning_order: 3703
-show_solution: false
-source: Original classroom exercise inspired by CHC Mathematics 30-2 Logarithmic Functions, Topic 2, Example 3f (teacher-provided
-  reference).
+show_solution: true
+source: Original classroom exercise inspired by CHC Mathematics 30-2 Logarithmic Functions, Topic 2, Example 3f (teacher-provided reference).
 source_kind: workbook-adaptation
 source_question: Example 3f
-source_topic: 'Topic 2: Laws of Logarithms'
+source_topic: "Topic 2: Laws of Logarithms"
 source_format: written-response
 source_equivalence: skill-equivalent
-source_percent_correct: null
-source_mean_score: null
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF4
-- Mathematics 30-1 RF8
+  - Mathematics 30-2 RF4
+  - Mathematics 30-1 RF8
 curriculum_review_required: false
 calculator: not-required
 estimated_minutes: 5
 question_format: written-response
 cognitive_level:
-- Procedural
+  - Procedural
 performance_standard: []
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-12-01'
+review_date: 2026-12-01
 tags:
-- qod
-- workbook-practice
+  - qod
+  - workbook-practice
 qod_id: QOD-509EC6B97860500FBC050B5E
 title: Quotient Law of Logarithms 1 - Successive Subtraction
 aliases: []
 used_in:
-- 2026-12-02|B1
+  - 2026-12-02|B1
 ---
 
 Express the following as a single logarithm. Simplify the argument completely, using positive integer exponents and radicals where necessary.
@@ -52,21 +51,6 @@ $$
 
 > [!info]- Hint 1
 > Consider how the power law can be used to eliminate the coefficient of the second logarithm.
-
-> [!abstract] Review First
-> - [[Math/Logarithmic Functions/Condensing paired logarithms|Condensing paired logarithms]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 2 - Grouped Subtrahend|Quotient Law of Logarithms 2 - Grouped Subtrahend]]
-> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 3 - Grouped Initial Difference|Quotient Law of Logarithms 3 - Grouped Initial Difference]]
-> - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Logarithmic Functions/Evaluating logarithms using multiple laws|Evaluating logarithms using multiple laws]]
 
 ## Solution
 
@@ -127,3 +111,18 @@ $$
 > $$
 > \boxed{\log_3\left(\frac{x^2\sqrt y}{z^2}\right)}
 > $$
+
+> [!abstract] Review First
+> - [[Math/Logarithmic Functions/Condensing paired logarithms|Condensing paired logarithms]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 2 - Grouped Subtrahend|Quotient Law of Logarithms 2 - Grouped Subtrahend]]
+> - [[Math/Logarithmic Functions/Quotient Law of Logarithms 3 - Grouped Initial Difference|Quotient Law of Logarithms 3 - Grouped Initial Difference]]
+> - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Logarithmic Functions/Evaluating logarithms using multiple laws|Evaluating logarithms using multiple laws]]
