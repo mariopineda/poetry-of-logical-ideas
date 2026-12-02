@@ -19,7 +19,7 @@
 <button class="clock black" id="black" type="button" aria-disabled="true"><span class="player"><span class="piece" aria-hidden="true">♚</span> BLACK</span><span class="digits" id="black-time">10:00</span><span class="clock-note" id="black-note">Ready</span></button>
 </div>
 <div class="controls"><button class="control primary" id="start" type="button">Start game</button><button class="control" id="reset" type="button" disabled>Reset</button></div>
-<p class="help">Make your move on the chessboard. Then tap your own clock. The other player's clock starts.</p>
+<p class="help">Make your move. Press the spacebar or tap your own clock. The other player’s clock starts.</p>
 </main>
 <script>
 (()=>{'use strict';
@@ -30,7 +30,7 @@ const timeText=ms=>{const s=Math.ceil(Math.max(0,ms)/1000);return `${Math.floor(
 const displayed=(i,now=performance.now())=>phase==='running'&&active===i?Math.max(0,deadline-now):remaining[i];
 function text(el,value){if(el.textContent!==value)el.textContent=value;}
 function render(now=performance.now()){
- for(let i=0;i<2;i++){const p=players[i], el=$(p), left=displayed(i,now), running=phase==='running'&&active===i;let note=phase==='ready'?'Ready':phase==='paused'?(active===i?'Paused':'Wait'):phase==='ended'?(active===i?'Time is up':'Game stopped'):running?'YOUR TURN — TAP AFTER YOUR MOVE':'Wait';
+ for(let i=0;i<2;i++){const p=players[i], el=$(p), left=displayed(i,now), running=phase==='running'&&active===i;let note=phase==='ready'?'Ready':phase==='paused'?(active===i?'Paused':'Wait'):phase==='ended'?(active===i?'Time is up':'Game stopped'):running?'YOUR TURN — PRESS SPACE AFTER YOUR MOVE':'Wait';
  text($(p+'-time'),timeText(left));text($(p+'-note'),note);el.classList.toggle('active',running);el.classList.toggle('low',left<=30000);el.classList.toggle('expired',phase==='ended'&&active===i);el.setAttribute('aria-disabled',String(!running));
  }
  text($('status'),phase==='ready'?'Ready? White plays first.':phase==='running'?`${name(active)} to move`:phase==='paused'?`Paused — ${name(active)} to move`:`${name(active)} ran out of time.`);
@@ -49,6 +49,16 @@ async function requestWake(){if(wake||wakePending||phase!=='running'||document.h
 function releaseWake(){if(wake){const lock=wake;wake=null;lock.release().catch(()=>{});}}
 for(const b of presets)b.addEventListener('click',()=>{if(phase==='ready'){minutes=Number(b.dataset.min);reset();}});
 players.forEach((p,i)=>$(p).addEventListener('click',()=>handoff(i)));
+// Space is reserved for the chess clock, including when a control has focus.
+function spaceKey(event){
+ if(event.code!=='Space'&&event.key!==' ')return;
+ if(event.ctrlKey||event.altKey||event.metaKey||event.isComposing)return;
+ if(event.target instanceof Element&&event.target.closest('input,textarea,select,[contenteditable=true]'))return;
+ event.preventDefault();
+ if(event.type==='keydown'&&!event.repeat&&phase==='running')handoff(active);
+}
+document.addEventListener('keydown',spaceKey,true);
+document.addEventListener('keyup',spaceKey,true);
 $('start').addEventListener('click',()=>{if(phase==='running')pause();else if(phase==='ready'||phase==='paused')begin();});
 $('reset').addEventListener('click',()=>{if(phase==='ended'||(phase!=='ready'&&confirm('Reset both clocks?')))reset();});
 // A deadline, not a count of timer callbacks, keeps time accurate after a background tab resumes.
