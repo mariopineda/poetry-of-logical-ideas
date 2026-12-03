@@ -69,3 +69,6 @@ Without using logarithms, solve each equation. Explain your strategy.
 
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]

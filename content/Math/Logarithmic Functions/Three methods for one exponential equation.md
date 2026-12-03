@@ -71,6 +71,9 @@ in three ways: rewrite both sides using a common base, use graphing technology, 
 > - [[Math/Logarithmic Functions/Explaining a variable-base logarithmic identity|Explaining a variable-base logarithmic identity]]
 > - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
 > - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -94,3 +94,6 @@ e) $\log_k(r^s)$
 > - [[Math/Logarithmic Functions/Expanding logarithms of composite expressions|Expanding logarithms of composite expressions]]
 > - [[Math/Logarithmic Functions/Multiple equivalent representations of a logarithm|Multiple equivalent representations of a logarithm]]
 > - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]

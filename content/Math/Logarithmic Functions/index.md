@@ -7,7 +7,7 @@ type: qod-topic
 <div class="qod-topic-page-marker"></div>
 
 > [!info] Practice this topic
-> **95 Questions of the Day** · **Courses:** Not specified
+> **98 Questions of the Day** · **Courses:** Not specified
 >
 > [[Math/index|Browse all QODs]] · [[Math/QOD Map|View Learning Path]]
 
@@ -106,6 +106,9 @@ Practice questions for **Logarithmic Functions**.
 | [[Math/Logarithmic Functions/Solving a logarithmic difference equation with restrictions\|Solving a logarithmic difference equation with restrictions]] | Not specified |
 | [[Math/Logarithmic Functions/Solving a mixed exponential and logarithmic condition\|Solving a mixed exponential and logarithmic condition]] | Not specified |
 | [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms\|Solving basic exponential equations using logarithms]] | Not specified |
+| [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1\|Solving Exponential Equations Using Three Methods 1]] | Not specified |
+| [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2\|Solving Exponential Equations Using Three Methods 2]] | Not specified |
+| [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3\|Solving Exponential Equations Using Three Methods 3]] | Not specified |
 | [[Math/Logarithmic Functions/Solving exponential intersections graphically\|Solving exponential intersections graphically]] | Not specified |
 | [[Math/Logarithmic Functions/Sound level differences and intensity ratios\|Sound level differences and intensity ratios]] | Not specified |
 | [[Math/Logarithmic Functions/Stating the domain and base restrictions of logarithms\|Stating the domain and base restrictions of logarithms]] | Not specified |
