@@ -747,7 +747,7 @@ const html = `<!doctype html>
 >
 
 <title>
-Teacher QOD Control Panel
+The Ministry of Dubious Pedagogy
 </title>
 
 <style>
@@ -1378,29 +1378,44 @@ td:nth-child(9) {
 <main class="shell">
 
 <h1>
-Teacher QOD Control Panel
+The Ministry of Dubious Pedagogy
 </h1>
 
-<div class="stamp">
-Generated ${generated}
-</div>
-
-<p class="sub">
-Filter all QOD source files by course and topic,
-then review publication, solution, and relationship status.
-</p>
 
 
-<section aria-label="Classroom tools" data-osc-teacher-race-tool="true" data-classroom-tools-layout="v2" style="margin:0 0 18px;padding:14px 16px;border:1px solid var(--border);border-radius:11px;background:var(--panel);">
-  <strong style="display:block;margin-bottom:10px;">Classroom tools</strong>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:10px;align-items:stretch;">
-    <a href="../../mental-math-race" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Mental Math Race Generator</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Create and print race worksheets.</span></a>
-    <a id="qod-graph-view-link" href="../../qod-graph" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open QOD Graph View</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Explore QOD connections.</span></a>
-    <a data-osc-diploma-prep-button="true" href="../../static/diploma-preparation/" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Diploma Prep Centre</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Practise diploma-style questions.</span></a>
-    <a href="../../static/chess-teaching-board/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Teaching Board</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Demonstrate chess on the Smart Board.</span></a>
-    <a href="../../static/chess-clock/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Clock</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Time two-player chess games.</span></a>
+<p class="sub" style="font-style:italic;">We apologize for any learning that may occur.</p>
+
+
+<section aria-label="Teaching resources" data-osc-teacher-race-tool="true" data-classroom-tools-layout="ministry-v1" style="display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px;align-items:stretch;">
+  <div style="flex:3 1 520px;min-width:0;padding:14px;border:1px solid var(--border);border-radius:11px;background:var(--panel);">
+    <h2 style="font-size:1.05rem;line-height:1.3;margin:0 0 10px;">Classroom Tools</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:9px;align-items:stretch;">
+      <a href="../../mental-math-race" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Mental Math Race Generator</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Create and print race worksheets.</span></a>
+      <a href="../../static/chess-teaching-board/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Teaching Board</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Demonstrate chess on the Smart Board.</span></a>
+      <a href="../../static/chess-clock/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Clock</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Time two-player chess games.</span></a>
+    </div>
+  </div>
+  <div style="flex:2 1 350px;min-width:0;padding:14px;border:1px solid var(--border);border-radius:11px;background:var(--panel);">
+    <h2 style="font-size:1.05rem;line-height:1.3;margin:0 0 10px;">Instruction &amp; Assessment</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:9px;align-items:stretch;">
+      <a data-osc-diploma-prep-button="true" href="../../static/diploma-preparation/" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Diploma Prep Centre</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Practise diploma-style questions.</span></a>
+      <a id="qod-graph-view-link" href="../../qod-graph" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open QOD Graph View</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Explore QOD connections.</span></a>
+    </div>
   </div>
 </section>
+
+<div id="ministry-qod-management" style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:0 0 5px;">
+  <h2 style="font-size:1.25rem;margin:0;">QOD Management</h2>
+  <div class="stamp" style="float:none;margin:0;white-space:normal;">
+Generated ${generated}
+</div>
+</div>
+<p style="font-size:0.85rem;color:var(--muted);margin:0 0 8px;">Search and filter the question bank; review publication, solutions and relationships.</p>
+<div
+  id="summary"
+  class="summary"
+>
+</div>
 
 <section class="filters">
 
@@ -1515,11 +1530,7 @@ Reset
 
 </section>
 
-<div
-  id="summary"
-  class="summary"
->
-</div>
+
 
 <div class="tablewrap">
 
@@ -2286,14 +2297,14 @@ render()
 // ------------------------------------------------------------
 
 const wrapper = `---
-title: "Teacher QOD Control Panel"
+title: "The Ministry of Dubious Pedagogy"
 publish: true
 unlisted: true
 ---
 
 <iframe
   src="../static/teacher-control-panel/"
-  title="Teacher QOD Control Panel"
+  title="The Ministry of Dubious Pedagogy"
   scrolling="no"
   style="width:100%;height:900px;border:0;overflow:hidden;"
 ></iframe>

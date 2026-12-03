@@ -11,19 +11,53 @@ const root = process.cwd()
 const MARK = 'OSC-MENTAL-MATH-RACE-TEACHER-ONLY-V1'
 const PANEL_MARK = 'data-osc-teacher-race-tool="true"'
 const PANEL_SNIPPET = `
-<section aria-label="Classroom tools" data-osc-teacher-race-tool="true" data-classroom-tools-layout="v2" style="margin:0 0 18px;padding:14px 16px;border:1px solid var(--border);border-radius:11px;background:var(--panel);">
-  <strong style="display:block;margin-bottom:10px;">Classroom tools</strong>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:10px;align-items:stretch;">
-    <a href="../../mental-math-race" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Mental Math Race Generator</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Create and print race worksheets.</span></a>
-    <a id="qod-graph-view-link" href="../../qod-graph" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open QOD Graph View</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Explore QOD connections.</span></a>
-    <a data-osc-diploma-prep-button="true" href="../../static/diploma-preparation/" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Diploma Prep Centre</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Practise diploma-style questions.</span></a>
-    <a href="../../static/chess-teaching-board/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Teaching Board</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Demonstrate chess on the Smart Board.</span></a>
-    <a href="../../static/chess-clock/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Clock</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Time two-player chess games.</span></a>
+<section aria-label="Teaching resources" data-osc-teacher-race-tool="true" data-classroom-tools-layout="ministry-v1" style="display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px;align-items:stretch;">
+  <div style="flex:3 1 520px;min-width:0;padding:14px;border:1px solid var(--border);border-radius:11px;background:var(--panel);">
+    <h2 style="font-size:1.05rem;line-height:1.3;margin:0 0 10px;">Classroom Tools</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:9px;align-items:stretch;">
+      <a href="../../mental-math-race" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Mental Math Race Generator</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Create and print race worksheets.</span></a>
+      <a href="../../static/chess-teaching-board/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Teaching Board</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Demonstrate chess on the Smart Board.</span></a>
+      <a href="../../static/chess-clock/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Clock</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Time two-player chess games.</span></a>
+    </div>
+  </div>
+  <div style="flex:2 1 350px;min-width:0;padding:14px;border:1px solid var(--border);border-radius:11px;background:var(--panel);">
+    <h2 style="font-size:1.05rem;line-height:1.3;margin:0 0 10px;">Instruction &amp; Assessment</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:9px;align-items:stretch;">
+      <a data-osc-diploma-prep-button="true" href="../../static/diploma-preparation/" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Diploma Prep Centre</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Practise diploma-style questions.</span></a>
+      <a id="qod-graph-view-link" href="../../qod-graph" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:6px;padding:12px 13px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;line-height:1.25;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open QOD Graph View</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Explore QOD connections.</span></a>
+    </div>
   </div>
 </section>
 
 
 `
+// BEGIN MINISTRY PRESENTATION GUARD
+function ministryWrapper(source) {
+  return source.replace(/(title[:=]\s*")Teacher QOD Control Panel(")/g, '$1The Ministry of Dubious Pedagogy$2');
+}
+function ministryLayout(source) {
+  const name = 'The Ministry of Dubious Pedagogy';
+  // Restrict renaming to the page's actual title, h1 and wrapper title metadata.
+  source = source.replace(/(<(?:title|h1)>\s*)Teacher QOD Control Panel(\s*<\/(?:title|h1)>)/g, '$1'+name+'$2');
+  source = ministryWrapper(source);
+  // The title's old description belongs with QOD management, not the whole ministry.
+  source = source.replace(/<p class="sub">\s*Filter all QOD source files by course and topic,\s*then review publication, solution, and relationship status\.\s*<\/p>/, '<p class="sub" style="font-style:italic;">We apologize for any learning that may occur.</p>');
+  if (!source.includes('id="ministry-qod-management"')) {
+    const stampRx=/<div class="stamp">[\s\S]*?<\/div>/g;
+    const summaryRx=/<div\s+id="summary"\s+class="summary"\s*>\s*<\/div>/g;
+    const stamps=[...source.matchAll(stampRx)], summaries=[...source.matchAll(summaryRx)];
+    const anchor='<section class="filters">';
+    if(stamps.length!==1||summaries.length!==1||source.split(anchor).length!==2) throw new Error('Unexpected QOD header, summary or filters. Refusing to change layout.');
+    const stamp=stamps[0][0].replace('class="stamp"','class="stamp" style="float:none;margin:0;white-space:normal;"');
+    const summary=summaries[0][0];
+    source=source.replace(stampRx,'').replace(summaryRx,'');
+    const header='<div id="ministry-qod-management" style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:0 0 5px;">\n  <h2 style="font-size:1.25rem;margin:0;">QOD Management</h2>\n  '+stamp+'\n</div>\n<p style="font-size:0.85rem;color:var(--muted);margin:0 0 8px;">Search and filter the question bank; review publication, solutions and relationships.</p>\n';
+    source=source.replace(anchor,()=>header+summary+'\n\n'+anchor);
+  }
+  if(!source.includes(name)||!source.includes('We apologize for any learning that may occur.')||source.split('id="ministry-qod-management"').length!==2||source.split('id="summary"').length!==2) throw new Error('Ministry layout verification failed');
+  return source;
+}
+// END MINISTRY PRESENTATION GUARD
 function fail(message) { throw new Error(MARK + ': ' + message) }
 function read(name) {
   const file = path.join(root, name)
@@ -118,8 +152,11 @@ for (const name of ['scripts/generate-teacher-control-panel.mjs',
   }
   if (source.split(PANEL_MARK).length !== 2) fail('Teacher tools duplicated in ' + name)
   if (!source.includes('href="../../mental-math-race"')) fail('Missing relative generator URL in ' + name)
+  source = ministryLayout(source)
   write(name, source)
 }
+
+write('content/teacher-control-panel.md', ministryWrapper(read('content/teacher-control-panel.md')))
 
 // Independent assertions: no extra navigation or homepage link, intact plugin,
 // published/hidden generator, teacher panel has exactly one working link.
