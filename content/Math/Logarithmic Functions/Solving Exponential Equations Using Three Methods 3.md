@@ -56,15 +56,6 @@ b) Solve graphically using technology. State the two equations entered, an appro
 
 c) Solve algebraically using common logarithms. Show the logarithmic steps.
 
-> [!info]- Hint 1 (a)
-> Can the constant on the left be written as a power of the base on the right?
-
-> [!info]- Hint 2 (b)
-> The solution is the $x$-coordinate where the two sides have equal values. If the intersection is not visible, adjust both axes of the viewing window.
-
-> [!info]- Hint 3 (c)
-> When you take the logarithm of a power, the power law applies to the entire exponent, including the constant term.
-
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
 > - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
