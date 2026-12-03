@@ -1391,13 +1391,15 @@ then review publication, solution, and relationship status.
 </p>
 
 
-<section aria-label="Classroom worksheet tools" data-osc-teacher-race-tool="true" style="margin:0 0 18px;padding:14px 16px;border:1px solid var(--border);border-radius:11px;background:var(--panel);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;">
-  <div>
-    <strong style="display:block;margin-bottom:3px;">Classroom tools</strong>
-    <span style="font-size:0.85rem;color:var(--muted);">Create unique double-sided Mental Math Race worksheets (questions + STOP/name). No answer keys.</span>
+<section aria-label="Classroom tools" data-osc-teacher-race-tool="true" data-classroom-tools-layout="v2" style="margin:0 0 18px;padding:14px 16px;border:1px solid var(--border);border-radius:11px;background:var(--panel);">
+  <strong style="display:block;margin-bottom:10px;">Classroom tools</strong>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:10px;align-items:stretch;">
+    <a href="../../mental-math-race" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Mental Math Race Generator</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Create and print race worksheets.</span></a>
+    <a id="qod-graph-view-link" href="../../qod-graph" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open QOD Graph View</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Explore QOD connections.</span></a>
+    <a data-osc-diploma-prep-button="true" href="../../static/diploma-preparation/" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Diploma Prep Centre</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Practise diploma-style questions.</span></a>
+    <a href="../../static/chess-teaching-board/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Teaching Board</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Demonstrate chess on the Smart Board.</span></a>
+    <a href="../../static/chess-clock/index.html" target="_blank" rel="noopener noreferrer" style="display:flex;flex-direction:column;gap:5px;padding:12px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;min-width:0;box-sizing:border-box;"><span>Open Chess Clock</span><span style="font-size:0.78rem;font-weight:400;line-height:1.35;opacity:0.86;">Time two-player chess games.</span></a>
   </div>
-  <a href="../../mental-math-race" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;">Open Mental Math Race Generator</a>
-  <a data-osc-diploma-prep-button="true" href="../../static/diploma-preparation/" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 14px;border-radius:8px;background:var(--text);color:var(--bg);font-weight:700;text-decoration:none;white-space:normal;">Open Diploma Prep Centre</a>
 </section>
 
 <section class="filters">
