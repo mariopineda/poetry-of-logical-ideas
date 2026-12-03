@@ -41,7 +41,7 @@ function ministryLayout(source) {
   source = source.replace(/(<(?:title|h1)>\s*)Teacher QOD Control Panel(\s*<\/(?:title|h1)>)/g, '$1'+name+'$2');
   source = ministryWrapper(source);
   // The title's old description belongs with QOD management, not the whole ministry.
-  source = source.replace(/<p class="sub">\s*Filter all QOD source files by course and topic,\s*then review publication, solution, and relationship status\.\s*<\/p>/, '<p class="sub" style="font-style:italic;">We apologize for any learning that may occur.</p>');
+  source = source.replace(/<p class="sub">\s*Filter all QOD source files by course and topic,\s*then review publication, solution, and relationship status\.\s*<\/p>/, '<p class="sub" style="font-style:italic;">Officially unofficial since its inception.</p>');
   if (!source.includes('id="ministry-qod-management"')) {
     const stampRx=/<div class="stamp">[\s\S]*?<\/div>/g;
     const summaryRx=/<div\s+id="summary"\s+class="summary"\s*>\s*<\/div>/g;
@@ -51,10 +51,10 @@ function ministryLayout(source) {
     const stamp=stamps[0][0].replace('class="stamp"','class="stamp" style="float:none;margin:0;white-space:normal;"');
     const summary=summaries[0][0];
     source=source.replace(stampRx,'').replace(summaryRx,'');
-    const header='<div id="ministry-qod-management" style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:0 0 5px;">\n  <h2 style="font-size:1.25rem;margin:0;">QOD Management</h2>\n  '+stamp+'\n</div>\n<p style="font-size:0.85rem;color:var(--muted);margin:0 0 8px;">Search and filter the question bank; review publication, solutions and relationships.</p>\n';
+    const header='<div id="ministry-qod-management" style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin:0 0 5px;">\n  <h2 style="font-size:1.25rem;margin:0;">QOD Management</h2>\n  '+stamp+'\n</div>\n\n';
     source=source.replace(anchor,()=>header+summary+'\n\n'+anchor);
   }
-  if(!source.includes(name)||!source.includes('We apologize for any learning that may occur.')||source.split('id="ministry-qod-management"').length!==2||source.split('id="summary"').length!==2) throw new Error('Ministry layout verification failed');
+  if(!source.includes(name)||!source.includes('Officially unofficial since its inception.')||source.split('id="ministry-qod-management"').length!==2||source.split('id="summary"').length!==2) throw new Error('Ministry layout verification failed');
   return source;
 }
 // END MINISTRY PRESENTATION GUARD
@@ -178,3 +178,6 @@ console.log('Teacher-only Mental Math Race verified: student links removed, gene
 // Quartz builds, so the diploma catalogue updates on EVERY normal deployment.
 const { execFileSync: runDiplomaBuild } = require('node:child_process')
 runDiplomaBuild(process.execPath, [path.join(root, 'scripts', 'generate-diploma-preparation.mjs')], { stdio: 'inherit' })
+
+// Preserve QOD usage controls and refresh metadata on each deployment.
+require('./enforce-qod-usage.cjs').run(root)

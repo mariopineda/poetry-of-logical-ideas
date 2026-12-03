@@ -631,6 +631,7 @@ for (
     }
 
     const record = {
+      usedIn: arr(fm.used_in),
       title:
         String(
           fm.title ??
@@ -900,15 +901,7 @@ h1 {
   display:
     grid;
 
-  grid-template-columns:
-    repeat(
-      5,
-      minmax(
-        120px,
-        1fr
-      )
-    )
-    auto;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,145px),1fr));
 
   gap:
     9px;
@@ -1383,7 +1376,7 @@ The Ministry of Dubious Pedagogy
 
 
 
-<p class="sub" style="font-style:italic;">We apologize for any learning that may occur.</p>
+<p class="sub" style="font-style:italic;">Officially unofficial since its inception.</p>
 
 
 <section aria-label="Teaching resources" data-osc-teacher-race-tool="true" data-classroom-tools-layout="ministry-v1" style="display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px;align-items:stretch;">
@@ -1410,7 +1403,7 @@ The Ministry of Dubious Pedagogy
 Generated ${generated}
 </div>
 </div>
-<p style="font-size:0.85rem;color:var(--muted);margin:0 0 8px;">Search and filter the question bank; review publication, solutions and relationships.</p>
+
 <div
   id="summary"
   class="summary"
@@ -1521,6 +1514,15 @@ Search
 
 </div>
 
+<div class="field">
+<label for="usage-block">Block used</label>
+<select id="usage-block"><option value="">All blocks</option><option value="B1">Block 1</option><option value="B2">Block 2</option><option value="B3">Block 3</option><option value="B4">Block 4</option><option value="B5">Block 5</option><option value="unused">No recorded use</option></select>
+</div>
+<div class="field">
+<label for="usage-sort">Sort order</label>
+<select id="usage-sort"><option value="">Topic / unit</option><option value="date-desc">Date used — newest first</option><option value="date-asc">Date used — oldest first</option><option value="other" hidden>Column sort</option></select>
+</div>
+
 <button
   id="reset"
   type="button"
@@ -1551,6 +1553,8 @@ Course ↕
 <th data-sort="topic">
 Topic / unit ↕
 </th>
+
+<th data-sort="usageDate" title="Click to sort by date used">Last used ↕</th>
 
 <th data-sort="published">
 Published ↕
@@ -1645,6 +1649,49 @@ let sortKey =
 
 let sortDir =
   1
+
+// QOD-USAGE-FILTERS-V1
+const usageBlock = el("usage-block")
+const usageSort = el("usage-sort")
+function usageEntries(record) {
+  const raw = Array.isArray(record.usedIn) ? record.usedIn : [];
+  const entries = [];
+  const seen = new Set();
+  for (const item of raw) {
+    const m = String(item).trim().match(/^([0-9]{4}-[0-9]{2}-[0-9]{2})[ ]*[|][ ]*(B[1-9][0-9]*)$/i);
+    if (!m) continue;
+    const date = m[1], block = m[2].toUpperCase();
+    const parsed = new Date(date+'T00:00:00Z');
+    if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0,10)!==date) continue;
+    const key=date+'|'+block;
+    if (!seen.has(key)) { entries.push({date,block}); seen.add(key); }
+  }
+  return entries.sort((a,b)=>b.date.localeCompare(a.date)||Number(a.block.slice(1))-Number(b.block.slice(1)));
+}
+function relevantUsage(record) {
+  const all = usageEntries(record);
+  return usageBlock.value && usageBlock.value !== 'unused' ? all.filter(e=>e.block===usageBlock.value) : all;
+}
+function usageDate(record) { return relevantUsage(record)[0]?.date || ''; }
+function usageCell(record) {
+  const entries=relevantUsage(record), date=entries[0]?.date;
+  if (!date) return '<span class="path">Not recorded</span>';
+  const blocks=entries.filter(e=>e.date===date).map(e=>e.block);
+  const history=entries.map(e=>e.date+' | '+e.block).join('; ');
+  return '<span title="'+esc(history)+'" style="white-space:nowrap;">'+esc(date)+'</span><span class="path">'+esc(blocks.join(', '))+(entries.length>blocks.length?' · +'+(entries.length-blocks.length)+' earlier':'')+'</span>';
+}
+function fillUsageBlocks() {
+  const blocks = new Set(Array.from(usageBlock.options).map(o=>o.value));
+  const extras = [...new Set(records.flatMap(r=>usageEntries(r).map(e=>e.block)))].filter(b=>!blocks.has(b)).sort((a,b)=>Number(a.slice(1))-Number(b.slice(1)));
+  for (const b of extras) {
+    const option = document.createElement('option'); option.value=b; option.textContent='Block '+b.slice(1);
+    usageBlock.insertBefore(option,usageBlock.querySelector('option[value="unused"]'));
+  }
+}
+function syncUsageSort() {
+  usageSort.value = sortKey==='usageDate' ? (sortDir<0?'date-desc':'date-asc') : (sortKey==='topic'&&sortDir===1?'':'other');
+}
+
 
 const esc =
   (value) =>
@@ -1839,6 +1886,8 @@ function filtered() {
   return records.filter(
     (record) => {
 
+      if (usageBlock.value === "unused" ? usageEntries(record).length > 0 : usageBlock.value && !relevantUsage(record).length) return false;
+
       if (
         course.value &&
         !record.courses.includes(
@@ -1931,6 +1980,12 @@ function sorted(
   return [...items].sort(
     (a, b) => {
 
+      if (sortKey === "usageDate") {
+        const ad=usageDate(a), bd=usageDate(b);
+        if (!ad || !bd) return ad ? -1 : bd ? 1 : a.title.localeCompare(b.title);
+        return ad.localeCompare(bd)*sortDir || a.title.localeCompare(b.title);
+      }
+
       const A =
         sortValue(
           a,
@@ -1997,6 +2052,7 @@ const badges =
       : '<span class="no">—</span>'
 
 function render() {
+  syncUsageSort();
 
   const visible =
     sorted(
@@ -2053,6 +2109,8 @@ function render() {
                 : '<span class="no">Missing</span>'
             ) +
             "</td>" +
+
+            "<td>" + usageCell(record) + "</td>" +
 
             "<td>" +
             yesno(
@@ -2204,6 +2262,14 @@ search.addEventListener(
   render
 )
 
+fillUsageBlocks();
+usageBlock.addEventListener("change", render);
+usageSort.addEventListener("change", () => {
+  sortKey = usageSort.value.startsWith('date-') ? 'usageDate' : 'topic';
+  sortDir = usageSort.value === 'date-desc' ? -1 : 1;
+  render();
+});
+
 el("reset")
   .addEventListener(
     "click",
@@ -2225,6 +2291,8 @@ el("reset")
 
       search.value =
         ""
+      usageBlock.value = "";
+      usageSort.value = "";
 
       sortKey =
         "topic"
@@ -2261,7 +2329,7 @@ document
               key
 
             sortDir =
-              1
+              key === "usageDate" ? -1 : 1
           }
 
           render()
