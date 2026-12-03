@@ -7,15 +7,15 @@ course:
 topic: Solving Exponential Equations Using Logarithms
 domain: Logarithmic Functions
 learning_order: 3812
-show_solution: false
+show_solution: true
 source: Parallel teacher-authored question based on CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 3, Example 1
 source_kind: workbook-adaptation
 source_question: Example 1
-source_topic: 'Topic 3: Solving Exponential Equations Using Logarithms'
+source_topic: "Topic 3: Solving Exponential Equations Using Logarithms"
 source_format: written-response
 source_equivalence: skill-equivalent
-source_percent_correct: null
-source_mean_score: null
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
   - Mathematics 30-2 RF5
@@ -33,7 +33,7 @@ performance_standard:
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-12-03'
+review_date: 2026-12-03
 tags:
   - qod
   - workbook-adaptation
@@ -42,7 +42,7 @@ qod_id: QOD-FA46C7D28D3F4A3E9304E502
 title: Solving Exponential Equations Using Three Methods 2
 aliases: []
 used_in:
-  - '2026-12-03|B2|#1'
+  - 2026-12-03|B2|#1
 ---
 
 Solve the equation
@@ -56,26 +56,6 @@ in three ways:
 1. rewrite both sides using a common base
 2. use graphing technology
 3. use logarithms algebraically
-
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
-> - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
-> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]
-> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
-> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
-> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
-> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
 
 ## Solution
 
@@ -179,3 +159,23 @@ in three ways:
 > $$
 > \boxed{x=-3}
 > $$
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
+> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
+> - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]
+> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
+> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
+> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
