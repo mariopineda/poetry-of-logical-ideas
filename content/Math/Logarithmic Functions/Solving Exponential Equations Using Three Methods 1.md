@@ -2,126 +2,180 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Solving Exponential Equations Using Logarithms
 domain: Logarithmic Functions
-learning_order: 3800
-show_solution: false
-source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 3, Example
-  1, p. 23
+learning_order: 3811
+show_solution: true
+source: Parallel teacher-authored question based on CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 3, Example 1
 source_kind: workbook-adaptation
-source_question: Example 1 (p. 23)
-source_topic: 'Topic 3: Solving Exponential Equations Using Logarithms'
+source_question: Example 1
+source_topic: "Topic 3: Solving Exponential Equations Using Logarithms"
 source_format: written-response
 source_equivalence: skill-equivalent
-source_percent_correct: null
-source_mean_score: null
+source_percent_correct:
+source_mean_score:
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF5
-- Mathematics 30-1 RF10
+  - Mathematics 30-2 RF5
+  - Mathematics 30-1 RF10
 curriculum_review_required: false
 calculator: mixed
 estimated_minutes: 10
 question_format: written-response
 cognitive_level:
-- Procedural
-- Conceptual
+  - Procedural
+  - Conceptual
 performance_standard:
-- Acceptable
+  - Acceptable
+  - Excellence
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-12-02'
+review_date: 2026-12-03
 tags:
-- qod
-- workbook-practice
-qod_id: QOD-4FD97DEF1362501D8A144CD3
+  - qod
+  - workbook-adaptation
+  - parallel-form
+qod_id: QOD-3ABAF6F54EC148D3B6F05801
 title: Solving Exponential Equations Using Three Methods 1
 aliases: []
 used_in:
-  - "2026-12-03|B1|#1"
+  - 2026-12-03|B1|#1
 ---
 
-Solve the following exponential equation using each of the three methods listed below.
+Solve the equation
 
 $$
 64=4^{x+5}
 $$
 
-a) Rewrite both sides as powers of a common base and solve algebraically.
+in three ways:
 
-b) Solve graphically using technology. State the two equations entered, an appropriate viewing window, and the coordinates of the intersection.
+1. rewrite both sides using a common base
+2. use graphing technology
+3. use logarithms algebraically
 
-c) Solve algebraically using common logarithms. Show the logarithmic steps.
+## Solution
+
+> [!example]- Show solution
+>
+> **1. Using a common base**
+>
+> Rewrite $64$ as a power of $4$:
+>
+> $$
+> 64=4^3
+> $$
+>
+> Then
+>
+> $$
+> 4^3=4^{x+5}
+> $$
+>
+> so the exponents are equal:
+>
+> $$
+> 3=x+5
+> $$
+>
+> $$
+> x=-2
+> $$
+>
+> **2. Graphically**
+>
+> Graph the two sides as
+>
+> $$
+> y=64
+> \quad\text{and}\quad
+> y=4^{x+5}
+> $$
+>
+> A suitable viewing window is $-6\le x\le0.5$ and $0\le y\le100$.
+> The graphs intersect at $(-2,64)$, so the solution is
+>
+> $$
+> x=-2
+> $$
+>
+> ![[SEETM1-graph.png]]
+>
+> **3. Using logarithms (common logarithms)**
+>
+> Take the common logarithm of both sides:
+>
+> $$
+> \log 64=\log\left(4^{x+5}\right)
+> $$
+>
+> Apply the power law:
+>
+> $$
+> \log 64=(x+5)\log 4
+> $$
+>
+> Solve for $x$:
+>
+> $$
+> x+5=\frac{\log 64}{\log 4}
+> $$
+>
+> Since $\dfrac{\log 64}{\log 4}=3$,
+>
+> $$
+> x+5=3
+> $$
+>
+> $$
+> x=-2
+> $$
+>
+> **4. Using logarithms with base $4$**
+>
+> Take $\log_4$ of both sides:
+>
+> $$
+> \log_4 64=\log_4\left(4^{x+5}\right)
+> $$
+>
+> Evaluate each side:
+>
+> $$
+> 3=x+5
+> $$
+>
+> so
+>
+> $$
+> x=-2
+> $$
+>
+> Therefore, all three methods give
+>
+> $$
+> \boxed{x=-2}
+> $$
 
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
-> - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
+> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
+> - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
 > - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]
+> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
+> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
+> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
-
-## Solution
-
-> [!example]- Show solution
->
-> **a) Common base**
->
-> Since $64=4^3$,
->
-> $$
-> 4^3=4^{x+5}.
-> $$
->
-> The bases are equal and greater than 1, so equate the exponents:
->
-> $$
-> \begin{aligned}
-> 3&=x+5\\
-> x&=3-5\\
-> x&=\boxed{-2}.
-> \end{aligned}
-> $$
->
-> **b) Graphical solution**
->
-> Enter $Y_1=64$ and $Y_2=4^{x+5}$ in the graphing calculator.
->
-> One suitable window is $X:[-4,0,1]$ and $Y:[0,128,16]$.
->
-> Use the intersect command (TI-83/84: `2nd` → `TRACE` → `5:intersect`). Select both curves and confirm a guess near their intersection.
->
-> The intersection is $(-2,64)$. Therefore, $\boxed{x=-2}$.
->
-> **c) Common logarithms**
->
-> Take the common logarithm of both sides:
->
-> $$
-> \log 64=\log\left(4^{x+5}\right).
-> $$
->
-> Apply the power law to the entire exponent and isolate $x$:
->
-> $$
-> \begin{aligned}
-> \log 64&=(x+5)\log 4\\
-> \frac{\log 64}{\log 4}&=x+5\\
-> x&=\frac{\log 64}{\log 4}-5\\
-> x&=3-5\\
-> x&=\boxed{-2}.
-> \end{aligned}
-> $$
->
-> All three methods produce the same solution. Substituting $x=-2$ into the original equation gives $4^{-2+5}=4^3=64$, confirming the answer.
+> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]

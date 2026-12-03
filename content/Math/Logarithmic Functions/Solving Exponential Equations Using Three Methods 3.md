@@ -2,16 +2,15 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Solving Exponential Equations Using Logarithms
 domain: Logarithmic Functions
-learning_order: 3800
+learning_order: 3813
 show_solution: false
-source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 3, Example
-  1, p. 23
+source: Parallel teacher-authored question based on CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 3, Example 1
 source_kind: workbook-adaptation
-source_question: Example 1 (p. 23)
+source_question: Example 1
 source_topic: 'Topic 3: Solving Exponential Equations Using Logarithms'
 source_format: written-response
 source_equivalence: skill-equivalent
@@ -19,109 +18,164 @@ source_percent_correct: null
 source_mean_score: null
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF5
-- Mathematics 30-1 RF10
+  - Mathematics 30-2 RF5
+  - Mathematics 30-1 RF10
 curriculum_review_required: false
 calculator: mixed
 estimated_minutes: 10
 question_format: written-response
 cognitive_level:
-- Procedural
-- Conceptual
+  - Procedural
+  - Conceptual
 performance_standard:
-- Acceptable
+  - Acceptable
+  - Excellence
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-12-02'
+review_date: '2026-12-03'
 tags:
-- qod
-- workbook-practice
-qod_id: QOD-DD2A461AD0745BEE931CFE7A
+  - qod
+  - workbook-adaptation
+  - parallel-form
+qod_id: QOD-589A204B0A344890B235B603
 title: Solving Exponential Equations Using Three Methods 3
 aliases: []
 used_in:
-  - "2026-12-03|B4|#1"
+  - '2026-12-03|B4|#1'
 ---
 
-Solve the following exponential equation using each of the three methods listed below.
+Solve the equation
 
 $$
 216=6^{x+7}
 $$
 
-a) Rewrite both sides as powers of a common base and solve algebraically.
+in three ways:
 
-b) Solve graphically using technology. State the two equations entered, an appropriate viewing window, and the coordinates of the intersection.
-
-c) Solve algebraically using common logarithms. Show the logarithmic steps.
+1. rewrite both sides using a common base
+2. use graphing technology
+3. use logarithms algebraically
 
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
-> - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
+> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
+> - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
 > - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
+> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
+> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
+> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
+> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
 
 ## Solution
 
 > [!example]- Show solution
 >
-> **a) Common base**
+> **1. Using a common base**
 >
-> Since $216=6^3$,
->
-> $$
-> 6^3=6^{x+7}.
-> $$
->
-> The bases are equal and greater than 1, so equate the exponents:
+> Rewrite $216$ as a power of $6$:
 >
 > $$
-> \begin{aligned}
-> 3&=x+7\\
-> x&=3-7\\
-> x&=\boxed{-4}.
-> \end{aligned}
+> 216=6^3
 > $$
 >
-> **b) Graphical solution**
+> Then
 >
-> Enter $Y_1=216$ and $Y_2=6^{x+7}$ in the graphing calculator.
+> $$
+> 6^3=6^{x+7}
+> $$
 >
-> One suitable window is $X:[-6,-2,1]$ and $Y:[0,432,54]$.
+> so the exponents are equal:
 >
-> Use the intersect command (TI-83/84: `2nd` → `TRACE` → `5:intersect`). Select both curves and confirm a guess near their intersection.
+> $$
+> 3=x+7
+> $$
 >
-> The intersection is $(-4,216)$. Therefore, $\boxed{x=-4}$.
+> $$
+> x=-4
+> $$
 >
-> **c) Common logarithms**
+> **2. Graphically**
+>
+> Graph the two sides as
+>
+> $$
+> y=216
+> \quad\text{and}\quad
+> y=6^{x+7}
+> $$
+>
+> A suitable viewing window is $-8\le x\le0.5$ and $0\le y\le300$.
+> The graphs intersect at $(-4,216)$, so the solution is
+>
+> $$
+> x=-4
+> $$
+>
+> ![[SEETM3-graph.png]]
+>
+> **3. Using logarithms (common logarithms)**
 >
 > Take the common logarithm of both sides:
 >
 > $$
-> \log 216=\log\left(6^{x+7}\right).
+> \log 216=\log\left(6^{x+7}\right)
 > $$
 >
-> Apply the power law to the entire exponent and isolate $x$:
+> Apply the power law:
 >
 > $$
-> \begin{aligned}
-> \log 216&=(x+7)\log 6\\
-> \frac{\log 216}{\log 6}&=x+7\\
-> x&=\frac{\log 216}{\log 6}-7\\
-> x&=3-7\\
-> x&=\boxed{-4}.
-> \end{aligned}
+> \log 216=(x+7)\log 6
 > $$
 >
-> All three methods produce the same solution. Substituting $x=-4$ into the original equation gives $6^{-4+7}=6^3=216$, confirming the answer.
+> Solve for $x$:
+>
+> $$
+> x+7=\frac{\log 216}{\log 6}
+> $$
+>
+> Since $\dfrac{\log 216}{\log 6}=3$,
+>
+> $$
+> x+7=3
+> $$
+>
+> $$
+> x=-4
+> $$
+>
+> **4. Using logarithms with base $6$**
+>
+> Take $\log_6$ of both sides:
+>
+> $$
+> \log_6 216=\log_6\left(6^{x+7}\right)
+> $$
+>
+> Evaluate each side:
+>
+> $$
+> 3=x+7
+> $$
+>
+> so
+>
+> $$
+> x=-4
+> $$
+>
+> Therefore, all three methods give
+>
+> $$
+> \boxed{x=-4}
+> $$

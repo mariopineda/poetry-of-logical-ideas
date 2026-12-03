@@ -2,16 +2,15 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Solving Exponential Equations Using Logarithms
 domain: Logarithmic Functions
-learning_order: 3800
+learning_order: 3812
 show_solution: false
-source: Original skill-equivalent exercise for CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 3, Example
-  1, p. 23
+source: Parallel teacher-authored question based on CHC Mathematics 30-2 Logarithmic Functions (January 2024), Topic 3, Example 1
 source_kind: workbook-adaptation
-source_question: Example 1 (p. 23)
+source_question: Example 1
 source_topic: 'Topic 3: Solving Exponential Equations Using Logarithms'
 source_format: written-response
 source_equivalence: skill-equivalent
@@ -19,109 +18,164 @@ source_percent_correct: null
 source_mean_score: null
 assessment_metadata_origin: author_estimated
 curriculum_alignment:
-- Mathematics 30-2 RF5
-- Mathematics 30-1 RF10
+  - Mathematics 30-2 RF5
+  - Mathematics 30-1 RF10
 curriculum_review_required: false
 calculator: mixed
 estimated_minutes: 10
 question_format: written-response
 cognitive_level:
-- Procedural
-- Conceptual
+  - Procedural
+  - Conceptual
 performance_standard:
-- Acceptable
+  - Acceptable
+  - Excellence
 diploma_eligible: true
 diploma_ready: false
 review_status: author-reviewed-pending-teacher-validation
-review_date: '2026-12-02'
+review_date: '2026-12-03'
 tags:
-- qod
-- workbook-practice
-qod_id: QOD-C4FF3D1FD58D511CAC866C2E
+  - qod
+  - workbook-adaptation
+  - parallel-form
+qod_id: QOD-FA46C7D28D3F4A3E9304E502
 title: Solving Exponential Equations Using Three Methods 2
 aliases: []
 used_in:
-  - "2026-12-03|B2|#1"
+  - '2026-12-03|B2|#1'
 ---
 
-Solve the following exponential equation using each of the three methods listed below.
+Solve the equation
 
 $$
 125=5^{x+6}
 $$
 
-a) Rewrite both sides as powers of a common base and solve algebraically.
+in three ways:
 
-b) Solve graphically using technology. State the two equations entered, an appropriate viewing window, and the coordinates of the intersection.
-
-c) Solve algebraically using common logarithms. Show the logarithmic steps.
+1. rewrite both sides using a common base
+2. use graphing technology
+3. use logarithms algebraically
 
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-> - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
-> - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
+> - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
+> - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
 > - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
 > - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]
+> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
+> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
+> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
+> - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
 
 ## Solution
 
 > [!example]- Show solution
 >
-> **a) Common base**
+> **1. Using a common base**
 >
-> Since $125=5^3$,
->
-> $$
-> 5^3=5^{x+6}.
-> $$
->
-> The bases are equal and greater than 1, so equate the exponents:
+> Rewrite $125$ as a power of $5$:
 >
 > $$
-> \begin{aligned}
-> 3&=x+6\\
-> x&=3-6\\
-> x&=\boxed{-3}.
-> \end{aligned}
+> 125=5^3
 > $$
 >
-> **b) Graphical solution**
+> Then
 >
-> Enter $Y_1=125$ and $Y_2=5^{x+6}$ in the graphing calculator.
+> $$
+> 5^3=5^{x+6}
+> $$
 >
-> One suitable window is $X:[-5,-1,1]$ and $Y:[0,250,31]$.
+> so the exponents are equal:
 >
-> Use the intersect command (TI-83/84: `2nd` → `TRACE` → `5:intersect`). Select both curves and confirm a guess near their intersection.
+> $$
+> 3=x+6
+> $$
 >
-> The intersection is $(-3,125)$. Therefore, $\boxed{x=-3}$.
+> $$
+> x=-3
+> $$
 >
-> **c) Common logarithms**
+> **2. Graphically**
+>
+> Graph the two sides as
+>
+> $$
+> y=125
+> \quad\text{and}\quad
+> y=5^{x+6}
+> $$
+>
+> A suitable viewing window is $-7\le x\le0.5$ and $0\le y\le180$.
+> The graphs intersect at $(-3,125)$, so the solution is
+>
+> $$
+> x=-3
+> $$
+>
+> ![[SEETM2-graph.png]]
+>
+> **3. Using logarithms (common logarithms)**
 >
 > Take the common logarithm of both sides:
 >
 > $$
-> \log 125=\log\left(5^{x+6}\right).
+> \log 125=\log\left(5^{x+6}\right)
 > $$
 >
-> Apply the power law to the entire exponent and isolate $x$:
+> Apply the power law:
 >
 > $$
-> \begin{aligned}
-> \log 125&=(x+6)\log 5\\
-> \frac{\log 125}{\log 5}&=x+6\\
-> x&=\frac{\log 125}{\log 5}-6\\
-> x&=3-6\\
-> x&=\boxed{-3}.
-> \end{aligned}
+> \log 125=(x+6)\log 5
 > $$
 >
-> All three methods produce the same solution. Substituting $x=-3$ into the original equation gives $5^{-3+6}=5^3=125$, confirming the answer.
+> Solve for $x$:
+>
+> $$
+> x+6=\frac{\log 125}{\log 5}
+> $$
+>
+> Since $\dfrac{\log 125}{\log 5}=3$,
+>
+> $$
+> x+6=3
+> $$
+>
+> $$
+> x=-3
+> $$
+>
+> **4. Using logarithms with base $5$**
+>
+> Take $\log_5$ of both sides:
+>
+> $$
+> \log_5 125=\log_5\left(5^{x+6}\right)
+> $$
+>
+> Evaluate each side:
+>
+> $$
+> 3=x+6
+> $$
+>
+> so
+>
+> $$
+> x=-3
+> $$
+>
+> Therefore, all three methods give
+>
+> $$
+> \boxed{x=-3}
+> $$
