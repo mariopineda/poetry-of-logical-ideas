@@ -4,7 +4,8 @@ publish: true
 course:
 - Mathematics 30-2
 topic: Polynomial Functions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2021AUG-NR8
 diploma_eligible: true
 diploma_ready: true
@@ -47,11 +48,6 @@ used_in: []
 
 A small object is released from a height of 70 m. Its height after $t$ seconds is modelled by $h(t)=70-4.9t^2$. Find the time it reaches ground level to the nearest hundredth of a second.
 
-## Solution
-
-> [!example]- Show solution
-> Set $h(t)=0$: $70-4.9t^2=0$, so $t=\sqrt{70/4.9}\approx3.7796$. Time cannot be negative, so $\boxed{t=3.78\text{ s}}$.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -64,3 +60,8 @@ A small object is released from a height of 70 m. Its height after $t$ seconds i
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> Set $h(t)=0$: $70-4.9t^2=0$, so $t=\sqrt{70/4.9}\approx3.7796$. Time cannot be negative, so $\boxed{t=3.78\text{ s}}$.

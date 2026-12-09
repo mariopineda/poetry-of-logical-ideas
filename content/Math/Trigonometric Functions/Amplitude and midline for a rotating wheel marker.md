@@ -5,7 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Trigonometric Functions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2013-MC28
 diploma_eligible: true
 diploma_ready: true
@@ -48,15 +49,6 @@ A rotating metal art disk is mounted vertically on a fixed stand, with its centr
 
 Determine the sinusoid's **amplitude** and **midline height**. Explain how the dot's radial distance differs from the height of the disk centre.
 
-## Solution
-
-> [!example]- Show solution
-> The centre of the mounted disk remains $25$ cm above the floor, so the vertical midpoint of the dot's motion is $\boxed{25\text{ cm}}$.
->
-> The dot is mounted $7$ cm inward from the disk rim, so its distance from the centre is $25-7=\boxed{18\text{ cm}}$. This is the maximum vertical distance it can move above or below the disk centre, i.e. the **amplitude**.
->
-> The dot's lowest and highest heights are $25-18=7$ cm and $25+18=43$ cm, whose midpoint is $25$ cm and half-difference $18$ cm. Constant angular velocity makes the dot height sinusoidal as a function of time.
-
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 1|Sinusoidal Functions - Characteristics from an Equation 1]]
@@ -70,3 +62,12 @@ Determine the sinusoid's **amplitude** and **midline height**. Explain how the d
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> The centre of the mounted disk remains $25$ cm above the floor, so the vertical midpoint of the dot's motion is $\boxed{25\text{ cm}}$.
+>
+> The dot is mounted $7$ cm inward from the disk rim, so its distance from the centre is $25-7=\boxed{18\text{ cm}}$. This is the maximum vertical distance it can move above or below the disk centre, i.e. the **amplitude**.
+>
+> The dot's lowest and highest heights are $25-18=7$ cm and $25+18=43$ cm, whose midpoint is $25$ cm and half-difference $18$ cm. Constant angular velocity makes the dot height sinusoidal as a function of time.

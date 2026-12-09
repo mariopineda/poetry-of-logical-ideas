@@ -5,7 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Sinusoidal Functions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2016-MC27
 diploma_eligible: true
 diploma_ready: true
@@ -51,19 +52,6 @@ A rotating light installation is modelled by the following graph of the percenta
 
 Identify **which graphical feature** determines when the panel is completely dark. Estimate the first such time from the graph and explain what the corresponding point means in context. Verify your estimate using $I(t)=50+50\cos(\pi t/12)$.
 
-## Solution
-
-> [!example]- Show solution
-> Complete darkness means $I(t)=0$, so the relevant graph feature is an **$x$-intercept**.
->
-> The graph touches the horizontal axis at about $t=12$ hours. Algebraically,
->
-> $$0=50+50\cos\left(\frac{\pi t}{12}\right)\implies\cos\left(\frac{\pi t}{12}\right)=-1.$$
->
-> On $0\le t\le24$, this first occurs when $\pi t/12=\pi$, so $\boxed{t=12\text{ h}}$.
->
-> The point $(12,0)$ means that **0% of the panel is illuminated** 12 hours after the cycle begins; it is not the maximum or the midline.
-
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
 
@@ -76,3 +64,16 @@ Identify **which graphical feature** determines when the panel is completely dar
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> Complete darkness means $I(t)=0$, so the relevant graph feature is an **$x$-intercept**.
+>
+> The graph touches the horizontal axis at about $t=12$ hours. Algebraically,
+>
+> $$0=50+50\cos\left(\frac{\pi t}{12}\right)\implies\cos\left(\frac{\pi t}{12}\right)=-1.$$
+>
+> On $0\le t\le24$, this first occurs when $\pi t/12=\pi$, so $\boxed{t=12\text{ h}}$.
+>
+> The point $(12,0)$ means that **0% of the panel is illuminated** 12 hours after the cycle begins; it is not the maximum or the midline.

@@ -5,7 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Sinusoidal Functions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2016-NR12
 diploma_eligible: true
 diploma_ready: true
@@ -51,16 +52,6 @@ $$D(t)=11+4\sin\left(\frac{2\pi}{365}(t-80)\right),$$
 
 where $t$ is the day of the year and $D$ is measured in hours. Evaluate $D(172)$ to the nearest hundredth of an hour. Show the substitution and state the calculator angle mode.
 
-## Solution
-
-> [!example]- Show solution
-> Use **radian mode** because the sine argument is expressed using $\pi$:
->
-> $$D(172)=11+4\sin\left(\frac{2\pi}{365}(172-80)\right)$$
-> $$=11+4\sin\left(\frac{184\pi}{365}\right)\approx14.9996666.$$
->
-> To the nearest hundredth of an hour, $\boxed{D(172)=15.00\text{ h}}$.
-
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 1|Sinusoidal Functions - Characteristics from an Equation 1]]
 
@@ -73,3 +64,13 @@ where $t$ is the day of the year and $D$ is measured in hours. Evaluate $D(172)$
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> Use **radian mode** because the sine argument is expressed using $\pi$:
+>
+> $$D(172)=11+4\sin\left(\frac{2\pi}{365}(172-80)\right)$$
+> $$=11+4\sin\left(\frac{184\pi}{365}\right)\approx14.9996666.$$
+>
+> To the nearest hundredth of an hour, $\boxed{D(172)=15.00\text{ h}}$.

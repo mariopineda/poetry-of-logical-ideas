@@ -4,7 +4,8 @@ publish: true
 course:
 - Mathematics 30-2
 topic: Set Theory
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2016-MC4
 diploma_eligible: true
 diploma_ready: true
@@ -50,19 +51,6 @@ The Venn diagram shows two sets $P$ and $Q$ within the universal set $U$.
 
 Determine $P\cup Q$, $P\cap Q$, and whether $Q\subseteq P$. Justify each statement from the diagram rather than relying only on a symbolic rule.
 
-## Solution
-
-> [!example]- Show solution
-> Every point in $Q$ is also inside $P$, so $\boxed{Q\subseteq P}$. The union includes everything in either circle, which adds nothing to $P$ when $Q$ is inside it:
->
-> $$\boxed{P\cup Q=P}.$$
->
-> The intersection includes the points in both sets. Since all points of $Q$ are also in $P$,
->
-> $$\boxed{P\cap Q=Q}.$$
->
-> The circles do intersect: $P\cap Q\ne\varnothing$.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -76,3 +64,16 @@ Determine $P\cup Q$, $P\cap Q$, and whether $Q\subseteq P$. Justify each stateme
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> Every point in $Q$ is also inside $P$, so $\boxed{Q\subseteq P}$. The union includes everything in either circle, which adds nothing to $P$ when $Q$ is inside it:
+>
+> $$\boxed{P\cup Q=P}.$$
+>
+> The intersection includes the points in both sets. Since all points of $Q$ are also in $P$,
+>
+> $$\boxed{P\cap Q=Q}.$$
+>
+> The circles do intersect: $P\cap Q\ne\varnothing$.

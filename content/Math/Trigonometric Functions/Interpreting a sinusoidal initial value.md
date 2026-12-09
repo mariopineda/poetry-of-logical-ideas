@@ -5,7 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Trigonometric Functions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2013-MC26
 diploma_eligible: true
 diploma_ready: true
@@ -50,15 +51,6 @@ $$h(t)=18\sin\left(\frac{\pi}{20}t+\frac{\pi}{2}\right)+23,$$
 
 where $t$ is the number of seconds after the sculpture's motion is first recorded. Explain the physical meaning of the vertical intercept of the graph and determine its value.
 
-## Solution
-
-> [!example]- Show solution
-> The vertical intercept of a height-versus-time graph is the value at $t=0$; in context, it is the lamp's height when timing begins.
->
-> $$h(0)=18\sin\left(\frac\pi2\right)+23=18(1)+23=\boxed{41\text{ m}}.$$
->
-> It is **not** the time to complete a revolution. In this particular model the initial height happens to equal the maximum height, but the general meaning of the vertical intercept is the initial height.
-
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 1|Sinusoidal Functions - Characteristics from an Equation 1]]
@@ -72,3 +64,12 @@ where $t$ is the number of seconds after the sculpture's motion is first recorde
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> The vertical intercept of a height-versus-time graph is the value at $t=0$; in context, it is the lamp's height when timing begins.
+>
+> $$h(0)=18\sin\left(\frac\pi2\right)+23=18(1)+23=\boxed{41\text{ m}}.$$
+>
+> It is **not** the time to complete a revolution. In this particular model the initial height happens to equal the maximum height, but the general meaning of the vertical intercept is the initial height.

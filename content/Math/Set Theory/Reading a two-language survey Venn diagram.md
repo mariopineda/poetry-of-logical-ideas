@@ -4,7 +4,8 @@ publish: true
 course:
 - Mathematics 30-2
 topic: Set Theory
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2016-MC6
 diploma_eligible: true
 diploma_ready: true
@@ -57,19 +58,6 @@ Complete the three regions of the blank Venn diagram and find the total number s
 
 Explain why placing 52 in the Polish-only region would be incorrect.
 
-## Solution
-
-> [!example]- Show solution
-> Because the Polish total includes bilingual speakers,
->
-> $$P\text{-only}=52-11=\boxed{41}.$$
->
-> Place **18** in the Italian-only region, **11** in the overlap, and **41** in the Polish-only region of the diagram. The union includes all three disjoint regions:
->
-> $$n(I\cup P)=18+11+41=\boxed{70\text{ residents}}.$$
->
-> Placing 52 in the Polish-only region would count the 11 bilingual residents twice when computing the total.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -82,3 +70,16 @@ Explain why placing 52 in the Polish-only region would be incorrect.
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> Because the Polish total includes bilingual speakers,
+>
+> $$P\text{-only}=52-11=\boxed{41}.$$
+>
+> Place **18** in the Italian-only region, **11** in the overlap, and **41** in the Polish-only region of the diagram. The union includes all three disjoint regions:
+>
+> $$n(I\cup P)=18+11+41=\boxed{70\text{ residents}}.$$
+>
+> Placing 52 in the Polish-only region would count the 11 bilingual residents twice when computing the total.

@@ -6,7 +6,8 @@ course:
 - Mathematics 20-1
 - Mathematics 31
 topic: Rational Expressions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2021AUG-MC13
 diploma_eligible: true
 diploma_ready: true
@@ -49,11 +50,6 @@ used_in: []
 
 Simplify $\dfrac{12x^2+8x}{4x}$, and state the non-permissible value of the original expression.
 
-## Solution
-
-> [!example]- Show solution
-> Factor $4x$ from the numerator: $\frac{4x(3x+2)}{4x}=\boxed{3x+2}$, provided $x\ne0$. The original denominator is zero at $\boxed{x=0}$, which remains non-permissible even after cancellation.
-
 > [!abstract] Review First
 > - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
 
@@ -66,3 +62,8 @@ Simplify $\dfrac{12x^2+8x}{4x}$, and state the non-permissible value of the orig
 
 > [!success] Build Toward
 > - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
+
+## Solution
+
+> [!example]- Show solution
+> Factor $4x$ from the numerator: $\frac{4x(3x+2)}{4x}=\boxed{3x+2}$, provided $x\ne0$. The original denominator is zero at $\boxed{x=0}$, which remains non-permissible even after cancellation.

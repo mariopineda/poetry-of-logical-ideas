@@ -5,7 +5,8 @@ course:
   - "Mathematics 30-2"
   - Mathematics 30-1
 topic: Polynomial Functions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 diploma_eligible: true
 diploma_ready: false
 diploma_screening: strong-candidate-2026-11-22
@@ -46,6 +47,22 @@ The graph below shows the height of a ball during its flight.
 2. During what time interval is the ball **at least 12 m above the ground**?
 3. How long is the ball in the air altogether?
 
+> [!abstract] Review First
+> - [[Math/Polynomials/Polynomial Functions 13|Polynomial Functions 13]]
+> - [[Math/Relations and Functions/Domain and Range - Reading Graphs 2|Domain and Range - Reading Graphs 2]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Polynomials/Polynomial Functions 27 - Building a Graph|Polynomial Functions 27 - Building a Graph]]
+> - [[Math/Polynomials/Polynomial Functions 15|Polynomial Functions 15]]
+> - [[Math/Polynomials/Polynomial Functions 17|Polynomial Functions 17]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._
+
 ## Solution
 
 > [!example]- Show solution
@@ -77,19 +94,3 @@ The graph below shows the height of a ball during its flight.
 > From the graph, the x-intercepts are $(0,0)$ and $(8,0)$.
 >
 > Therefore, the ball is in the air for **8 s** altogether.
-
-> [!abstract] Review First
-> - [[Math/Polynomials/Polynomial Functions 13|Polynomial Functions 13]]
-> - [[Math/Relations and Functions/Domain and Range - Reading Graphs 2|Domain and Range - Reading Graphs 2]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Polynomials/Polynomial Functions 27 - Building a Graph|Polynomial Functions 27 - Building a Graph]]
-> - [[Math/Polynomials/Polynomial Functions 15|Polynomial Functions 15]]
-> - [[Math/Polynomials/Polynomial Functions 17|Polynomial Functions 17]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._

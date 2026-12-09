@@ -4,7 +4,8 @@ publish: true
 course:
 - Mathematics 30-2
 topic: Set Theory
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2016-MC3
 diploma_eligible: true
 diploma_ready: true
@@ -50,15 +51,6 @@ $$M=\{a,e,l,m,n,r,t\},\qquad N=\{a,c,e,l,n,o,t\}.$$
 
 Determine $M\cap N$. Then construct a meaningful **four-letter word** from distinct letters of this intersection, using no letter more than once. Justify your choice.
 
-## Solution
-
-> [!example]- Show solution
-> The common elements are exactly
->
-> $$M\cap N=\boxed{\{a,e,l,n,t\}}.$$
->
-> One valid four-letter word is **LATE**: its letters $l,a,t,e$ belong to the intersection and none repeats. Other valid words are acceptable if they satisfy both conditions.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -71,3 +63,12 @@ Determine $M\cap N$. Then construct a meaningful **four-letter word** from disti
 
 > [!success] Build Toward
 > - [[Math/Set Theory/Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges|Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges]]
+
+## Solution
+
+> [!example]- Show solution
+> The common elements are exactly
+>
+> $$M\cap N=\boxed{\{a,e,l,n,t\}}.$$
+>
+> One valid four-letter word is **LATE**: its letters $l,a,t,e$ belong to the intersection and none repeats. Other valid words are acceptable if they satisfy both conditions.

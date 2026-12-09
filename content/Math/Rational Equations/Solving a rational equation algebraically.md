@@ -5,7 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 20-1
 topic: Rational Equations
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2021AUG-MC16
 diploma_eligible: true
 diploma_ready: true
@@ -48,11 +49,6 @@ used_in: []
 
 Solve $\dfrac{x+2}{3x}=\dfrac54$ exactly. State the excluded value and verify the solution.
 
-## Solution
-
-> [!example]- Show solution
-> The denominator requires $x\ne0$. Cross multiply: $4(x+2)=15x$, so $4x+8=15x$, $11x=8$ and $\boxed{x=\frac8{11}}$. Substitution gives $\frac{8/11+2}{24/11}=\frac{30}{24}=\frac54$, confirming the answer.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -65,3 +61,8 @@ Solve $\dfrac{x+2}{3x}=\dfrac54$ exactly. State the excluded value and verify th
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> The denominator requires $x\ne0$. Cross multiply: $4(x+2)=15x$, so $4x+8=15x$, $11x=8$ and $\boxed{x=\frac8{11}}$. Substitution gives $\frac{8/11+2}{24/11}=\frac{30}{24}=\frac54$, confirming the answer.

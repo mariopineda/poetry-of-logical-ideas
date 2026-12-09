@@ -5,7 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Permutations and Combinations
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2013-MC23
 diploma_eligible: true
 diploma_ready: true
@@ -48,15 +49,6 @@ A tea shop offers **16 distinct flavour extracts** and makes blended drinks by c
 
 How many distinct two-extract combinations are possible if the order of mixing does not change the drink? Show an appropriate counting calculation.
 
-## Solution
-
-> [!example]- Show solution
-> The two chosen flavours must be different, and the order of naming them does not create a new mixture. Therefore count unordered pairs:
->
-> $$\binom{16}{2}=\frac{16\cdot15}{2}=\boxed{120}.$$
->
-> The division by $2$ accounts for counting each pair twice if the flavours had first been ordered.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -69,3 +61,12 @@ How many distinct two-extract combinations are possible if the order of mixing d
 
 > [!success] Build Toward
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
+
+## Solution
+
+> [!example]- Show solution
+> The two chosen flavours must be different, and the order of naming them does not create a new mixture. Therefore count unordered pairs:
+>
+> $$\binom{16}{2}=\frac{16\cdot15}{2}=\boxed{120}.$$
+>
+> The division by $2$ accounts for counting each pair twice if the flavours had first been ordered.

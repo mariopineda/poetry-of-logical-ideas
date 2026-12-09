@@ -5,7 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Permutations and Combinations
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-2013-NR11
 diploma_eligible: true
 diploma_ready: true
@@ -51,15 +52,6 @@ An electronic accessibility display has **eight distinct dot locations**, shown 
 
 How many different patterns have **exactly five** of the eight dots on? Justify why combinations, rather than permutations, are appropriate.
 
-## Solution
-
-> [!example]- Show solution
-> A pattern is the selection of a set of five locations from eight distinct locations. The order of activation does not change the final pattern, so
->
-> $$\binom85=\frac{8!}{5!3!}=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}=\boxed{56}.$$
->
-> Permutations would count multiple activation orders for the same five active dot positions.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -74,3 +66,12 @@ How many different patterns have **exactly five** of the eight dots on? Justify 
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> A pattern is the selection of a set of five locations from eight distinct locations. The order of activation does not change the final pattern, so
+>
+> $$\binom85=\frac{8!}{5!3!}=\frac{8\cdot7\cdot6}{3\cdot2\cdot1}=\boxed{56}.$$
+>
+> Permutations would count multiple activation orders for the same five active dot positions.

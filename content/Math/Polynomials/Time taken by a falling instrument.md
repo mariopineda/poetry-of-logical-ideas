@@ -6,7 +6,8 @@ course:
 - Mathematics 30-1
 - Mathematics 30-2
 topic: Polynomial Functions
-show_solution: true
+show_solution: false
+student_solution_hidden: true
 qod_id: DIP-30-2-NEW060
 diploma_eligible: true
 diploma_ready: true
@@ -54,6 +55,20 @@ where $t$ is measured in seconds.
 
 Determine when it reaches the ground, to the nearest hundredth of a second, and state the **contextual domain** of the model from release to impact.
 
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Relations and Functions/Domain and Range - Free-Fall Speed Model|Domain and Range - Free-Fall Speed Model]]
+> - [[Math/Polynomials/Polynomial Functions 19 — Soccer Ball|Polynomial Functions 19 — Soccer Ball]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._
+
 ## Solution
 
 > [!example]- Show solution
@@ -75,17 +90,3 @@ Determine when it reaches the ground, to the nearest hundredth of a second, and 
 > $$
 > \boxed{0\le t\le4}.
 > $$
-
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Relations and Functions/Domain and Range - Free-Fall Speed Model|Domain and Range - Free-Fall Speed Model]]
-> - [[Math/Polynomials/Polynomial Functions 19 — Soccer Ball|Polynomial Functions 19 — Soccer Ball]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
