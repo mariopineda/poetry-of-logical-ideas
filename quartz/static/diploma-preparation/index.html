@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="theme-color" content="#12273b">
-<title>Diploma Preparation Centre | The Osculatorium</title>
+<title>Diploma Preparation Centre</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <style>
 :root{color-scheme:light;--ink:#10283b;--navy:#142d43;--blue:#315775;--teal:#256d70;--line:#dce5e8;--paper:#fafbf9;--muted:#617583;--white:#fff;--soft:#f1f5f5;--gold:#cba96c;--radius:17px}
@@ -34,6 +34,20 @@ a{color:#175c7f}a:hover{text-decoration-thickness:2px}.shell{max-width:1130px;ma
 .preview-warning{font-size:12px;padding:12px 14px;border-top:1px solid var(--line);color:var(--muted)}details{border:1px solid var(--line);border-radius:11px;margin:14px 0;overflow:hidden;background:white}details summary{padding:12px 15px;cursor:pointer;font-weight:650;font-size:14px}details .details-body{padding:0 15px 14px;color:#3a5361;font-size:14px}details a{display:block;margin:8px 0}.side h3{margin:0 0 12px;font-size:14px;color:var(--ink)}.numbers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.number{aspect-ratio:1;display:grid;place-items:center;border-radius:7px;border:1px solid #d9e4e6;background:#f9fbfb;color:#334b58;font-weight:670;font-size:12px;cursor:pointer}.number.active{border-color:#155b6c;background:#dceff0;color:#144854}.number.done{background:#e3f5ea;color:#2e674a;border-color:#c1e1ca}.number.review{border-color:#efcf97;background:#fff2d8;color:#80561d}.side .legend{font-size:12px;color:#667d8c;margin:13px 0 0}.side .summary{font-size:14px;display:grid;grid-template-columns:1fr auto;gap:8px;margin:17px 0}.side .summary b{font-variant-numeric:tabular-nums}.side .summary label{margin:0}.side .summary hr{grid-column:1/-1;width:100%;border:none;border-top:1px solid var(--line)}.finished{border:1px solid #bcd7cd;background:#f3f9f6;padding:18px;border-radius:11px}.finished h3{margin:0 0 8px}.session-footer{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:18px}.hidden{display:none!important}.footer-note{font-size:13px;color:#687a84;margin-top:24px;max-width:850px}.error{color:#a54431}.loading{color:#3c6b78}.muted{color:#647984}.top-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.top-nav strong{font-size:14px;letter-spacing:.03em}.prompt-box{font-size:13px;color:#42596a;padding:13px 15px;background:#f2f7f7;border-left:3px solid #41868a;margin:15px 0}.footer-bottom{margin-top:34px;border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
 @media(max-width:830px){.form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.field.wide{grid-column:span 2}.session-grid{grid-template-columns:1fr}.side{order:-1}.side .panel{padding:17px}.numbers{grid-template-columns:repeat(10,minmax(0,1fr))}}
 @media(max-width:540px){.shell{padding:0 15px 40px}.hero{padding:33px 0 20px}.hero .shell{padding-bottom:0}.hero p{font-size:15px}.form-grid{grid-template-columns:1fr}.field.wide{grid-column:auto}.panel{padding:18px}.button-group{flex-wrap:wrap}.choice{min-width:40%}.numbers{grid-template-columns:repeat(5,minmax(0,1fr))}.control-footer .primary{width:100%}.question-actions>*{flex:1}.top-nav{gap:8px}}
+/* CHC-DIPLOMA-PREP-POLISH-V1.0 */
+.top-nav{justify-content:flex-end}
+.side{display:flex;flex-direction:column;gap:14px;align-self:start;min-width:0}
+.practice-actions{padding:18px}
+.practice-actions h3{margin-bottom:14px}
+.practice-action-group{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.practice-action-group+.practice-action-group{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.practice-actions button,.practice-actions a{width:100%;min-height:42px;padding:10px 8px;font-family:inherit;font-size:13px;line-height:1.25;white-space:normal;text-align:center}
+.practice-actions button:focus-visible,.practice-actions a:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.question-content .osc-diploma-countdown,.question-content [data-osc-countdown],.question-content .qod-present-trigger,.question-content [data-qod-presentation-trigger],.question-content .qod-page-meta{display:none!important}
+.question-content .katex{overflow-wrap:normal;word-break:normal}
+@media(min-width:831px) and (min-height:850px){.side{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto}}
+@media(max-width:830px){.side{order:0}.practice-action-group{grid-template-columns:repeat(2,minmax(0,1fr))}.side .panel{padding:17px}}
+@media(max-width:400px){.practice-action-group{grid-template-columns:1fr}}
 </style>
 <!-- BEGIN OSC-DIPLOMA-COUNTDOWN-ASSETS -->
 <link rel="stylesheet" href="../diploma-countdown.css"><script defer src="../diploma-countdown.js"></script>
@@ -41,7 +55,7 @@ a{color:#175c7f}a:hover{text-decoration-thickness:2px}.shell{max-width:1130px;ma
 </head>
 <body>
 <header class="hero"><div class="shell">
-  <div class="top-nav"><strong>THE OSCULATORIUM</strong><a class="toplink" href="../../Math/">Back to mathematics practice</a></div>
+  <div class="top-nav"><a class="toplink" href="../../">Back to mathematics</a></div>
   <p class="eyebrow" style="margin-top:35px">Alberta Mathematics 30-1 &amp; 30-2</p>
   <h1>Diploma Preparation Centre</h1>
   <p>Purposeful practice, one question at a time. Build a session from diploma-style written-response questions, practise your reasoning, and revisit the mathematical ideas that matter.</p>
@@ -64,12 +78,26 @@ a{color:#175c7f}a:hover{text-decoration-thickness:2px}.shell{max-width:1130px;ma
     <div class="panel" style="margin-bottom:17px"><div class="session-bar"><div><p class="eyebrow" style="color:var(--teal);margin-bottom:3px">YOUR PRACTICE SESSION</p><h2 id="session-heading" style="margin:0;font-size:21px">Question <span id="question-number">1</span> of <span id="question-total">10</span></h2></div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="secondary" id="resume-reset" type="button">Start a new session</button><span class="pill" id="session-course">30-2</span></div></div><div class="progress-track" aria-label="Progress through session"><div class="progress-fill" id="progress-fill"></div></div></div>
     <div class="session-grid"><div class="panel"><div class="question-meta"><span class="pill" id="question-topic">Topic</span><span class="pill" id="question-difficulty">Mixed</span></div><h2 class="q-title" id="question-title">Question title</h2>
       <div class="prompt-box">Work through the question on paper before revealing its solution. Your progress is stored only in this browser.</div>
-      <div class="question-actions"><a id="open-original" class="secondary" target="_blank" rel="noopener noreferrer">Open full question ↗</a><button class="secondary" id="try-another" type="button">Try another</button></div>
+      
       <div class="preview" id="preview"><div class="question-content" id="question-body" role="region" aria-label="Practice question"><p class="inline-status">Loading question…</p></div></div>
       <details id="hint"><summary>Need a starting point? Review prerequisites</summary><div class="details-body" id="hint-links"></div></details>
       <details id="related"><summary>Explore related ideas</summary><div class="details-body" id="related-links"></div></details>
-      <div class="session-footer"><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="secondary" id="mark-done" type="button">Mark completed</button><button class="secondary" id="mark-review" type="button">☆ Mark for review</button></div><div style="display:flex;gap:8px"><button class="ghost" id="previous" type="button">Previous</button><button class="primary" id="next" type="button">Next question →</button></div></div>
-    </div><aside class="side"><div class="panel"><h3>Questions in this session</h3><div id="question-numbers" class="numbers"></div><p class="legend">Blue = current · Green = completed · Gold = marked for review</p><div class="summary"><label>Completed</label><b id="done-count">0</b><label>Marked for review</label><b id="review-count">0</b><label>Remaining</label><b id="remaining-count">0</b></div><div class="finished hidden" id="completion-summary"><h3>Session summary</h3><p id="completion-text"></p><button type="button" id="restart" class="secondary">Start another</button></div></div></aside></div>
+      
+    </div><aside class="side"><div class="panel"><h3>Questions in this session</h3><div id="question-numbers" class="numbers"></div><p class="legend">Blue = current · Green = completed · Gold = marked for review</p><div class="summary"><label>Completed</label><b id="done-count">0</b><label>Marked for review</label><b id="review-count">0</b><label>Remaining</label><b id="remaining-count">0</b></div><div class="finished hidden" id="completion-summary"><h3>Session summary</h3><p id="completion-text"></p><button type="button" id="restart" class="secondary">Start another</button></div></div><section class="panel practice-actions" id="session-actions" aria-labelledby="actions-heading">
+  <h3 id="actions-heading">Question actions</h3>
+  <div class="practice-action-group" aria-label="Progress">
+    <button class="secondary" id="mark-done" type="button">Mark completed</button>
+    <button class="secondary" id="mark-review" type="button">☆ Mark for review</button>
+  </div>
+  <div class="practice-action-group" aria-label="Navigation">
+    <button class="primary" id="next" type="button">Next question →</button>
+    <button class="secondary" id="previous" type="button">← Previous</button>
+  </div>
+  <div class="practice-action-group" aria-label="Other options">
+    <a id="open-original" class="secondary" target="_blank" rel="noopener noreferrer">Open full question ↗</a>
+    <button class="secondary" id="try-another" type="button">Try another</button>
+  </div>
+</section></aside></div>
   </section>
   <p class="footer-note">These are not questions from actual diploma examinations. They have been developed independently to provide representative practice comparable in style and difficulty to questions that may appear on diploma examinations.</p>
 </main>
@@ -166,6 +194,8 @@ async function loadQuestionInline(q){
     if(!article)throw new Error('The published question content could not be located');
     const content=document.createElement('div');content.className='inline-question-article';
     content.innerHTML=article.innerHTML;
+    // Embedded practice questions must not inherit standalone-page controls.
+    for(const e of content.querySelectorAll('.osc-diploma-countdown,[data-osc-countdown],.qod-present-trigger,[data-qod-presentation-trigger],.qod-page-meta'))e.remove();
     const solution=solutionFromArticle(content);
     cleanQuestionArticle(content,q.title);
     rewriteInlineUrls(content,res.url);
@@ -194,14 +224,14 @@ async function loadQuestionInline(q){
   }
 }
 
-function renderQuestion(){const s=state.session;if(!s)return;const q=questionById(s.ids[s.index]);if(!q)return;const stat=s.statuses[q.id]||{};$('question-number').textContent=s.index+1;$('question-total').textContent=s.ids.length;$('session-course').textContent=s.course.replace('Mathematics ','Math ');$('question-topic').textContent=q.topic;$('question-difficulty').textContent=q.difficulty==='unclassified'?'Difficulty unclassified':q.difficulty;$('question-title').textContent=q.title;$('open-original').href=q.url;$('hint').open=false;$('related').open=false;linkList($('hint-links'),q.reviewFirst,'No direct prerequisite links are assigned for this question.');linkList($('related'),q.exploreAlso,'No related-question links are assigned.');$('mark-done').textContent=stat.done?'✓ Completed':'Mark completed';$('mark-review').textContent=stat.review?'★ Marked for review':'☆ Mark for review';$('previous').disabled=s.index===0;$('next').disabled=s.index===s.ids.length-1;$('next').textContent=s.index===s.ids.length-1?'End of session':'Next question →';loadQuestionInline(q);const nums=$('question-numbers');nums.innerHTML='';s.ids.forEach((id,i)=>{const b=document.createElement('button');b.type='button';b.className='number'+(i===s.index?' active':'')+(s.statuses[id]?.done?' done':'')+(s.statuses[id]?.review?' review':'');b.textContent=i+1;b.setAttribute('aria-label',`Question ${i+1}`);b.onclick=()=>{s.index=i;save();renderQuestion();};nums.append(b);});progress();}
-function toggleStatus(which){const s=state.session;if(!s)return;const id=s.ids[s.index];s.statuses[id]=s.statuses[id]||{};s.statuses[id][which]=!s.statuses[id][which];save();renderQuestion();}
+function renderQuestion(){const s=state.session;if(!s)return;const q=questionById(s.ids[s.index]);if(!q)return;const stat=s.statuses[q.id]||{};$('question-number').textContent=s.index+1;$('question-total').textContent=s.ids.length;$('session-course').textContent=s.course.replace('Mathematics ','Math ');$('question-topic').textContent=q.topic;$('question-difficulty').textContent=q.difficulty==='unclassified'?'Difficulty unclassified':q.difficulty;$('question-title').textContent=q.title;$('open-original').href=q.url;$('hint').open=false;$('related').open=false;linkList($('hint-links'),q.reviewFirst,'No direct prerequisite links are assigned for this question.');linkList($('related-links'),q.exploreAlso,'No related-question links are assigned.');$('mark-done').textContent=stat.done?'✓ Completed':'Mark completed';$('mark-review').textContent=stat.review?'★ Marked for review':'☆ Mark for review';$('previous').disabled=s.index===0;$('next').disabled=s.index===s.ids.length-1;$('next').textContent=s.index===s.ids.length-1?'End of session':'Next question →';loadQuestionInline(q);const nums=$('question-numbers');nums.innerHTML='';s.ids.forEach((id,i)=>{const b=document.createElement('button');b.type='button';b.className='number'+(i===s.index?' active':'')+(s.statuses[id]?.done?' done':'')+(s.statuses[id]?.review?' review':'');b.textContent=i+1;b.setAttribute('aria-label',`Question ${i+1}`);b.onclick=()=>{s.index=i;save();renderQuestion();};nums.append(b);});progress();}
+function toggleStatus(which){const s=state.session;if(!s)return;const id=s.ids[s.index];const stat=s.statuses[id]||(s.statuses[id]={});stat[which]=!stat[which];save();$('mark-done').textContent=stat.done?'✓ Completed':'Mark completed';$('mark-review').textContent=stat.review?'★ Marked for review':'☆ Mark for review';const active=$('question-numbers').children[s.index];if(active){active.classList.toggle('done',!!stat.done);active.classList.toggle('review',!!stat.review);}progress();}
 function another(){const s=state.session;if(!s)return;const current=questionById(s.ids[s.index]);const used=new Set(s.ids);let alternatives=available().filter(q=>!used.has(q.id)&&q.topic===current.topic);if(!alternatives.length)alternatives=available().filter(q=>!used.has(q.id));if(!alternatives.length){alert('No unused eligible questions remain for this selection.');return;}const chosen=shuffle(alternatives)[0];s.ids[s.index]=chosen.id;save();renderQuestion();}
 function reset(){if(!confirm('Start a new practice session? This replaces the session stored in this browser.'))return;state.session=null;try{localStorage.removeItem(storageKey);}catch(err){}$('session').classList.add('hidden');document.getElementById('setup-heading').scrollIntoView({behavior:'smooth'});}
 for(const b of document.querySelectorAll('[data-course]'))b.addEventListener('click',()=>{state.course=b.dataset.course;renderSetup();});
 for(const b of document.querySelectorAll('[data-mode]'))b.addEventListener('click',()=>{state.mode=b.dataset.mode;renderSetup();});
 $('generate').addEventListener('click',makeSession);$('mark-done').addEventListener('click',()=>toggleStatus('done'));$('mark-review').addEventListener('click',()=>toggleStatus('review'));$('try-another').addEventListener('click',another);$('previous').addEventListener('click',()=>{if(state.session.index>0){state.session.index--;save();renderQuestion();}});$('next').addEventListener('click',()=>{const s=state.session;if(s.index<s.ids.length-1){s.index++;save();renderQuestion();}else{progress();$('completion-summary').classList.remove('hidden');$('completion-summary').scrollIntoView({behavior:'smooth'});}});$('resume-reset').addEventListener('click',reset);$('restart').addEventListener('click',reset);
-fetch('questions.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalogue could not be loaded');return r.json();}).then(data=>{if(!Array.isArray(data.questions))throw Error('Invalid question catalogue');state.pool=data.questions;renderSetup();restore();}).catch(err=>{setMessage('The practice catalogue is unavailable. Please return later or use the main question browser.');$('availability').textContent='Practice catalogue unavailable';console.error(err);});
+fetch('questions.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Catalogue could not be loaded');return r.json();}).then(data=>{if(!Array.isArray(data.questions))throw Error('Invalid question catalogue');state.pool=data.questions;renderSetup();restore();}).catch(err=>{setMessage('The practice catalogue is unavailable. Please return later or use the Learning Path.');$('availability').textContent='Practice catalogue unavailable';console.error(err);});
 })();
 </script>
 </body>

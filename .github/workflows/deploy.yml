@@ -90,6 +90,35 @@ jobs:
       - name: Verify student navigation and retire legacy public routes
         run: node scripts/retire-qod-catalogue.mjs --finalize
 
+      - name: Report Diploma Preparation math rendering issues
+        continue-on-error: true
+        run: |
+          node --input-type=module <<'DIPLOMA_MATH_AUDIT'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          import {fromHtml} from 'hast-util-from-html';
+          const questions=JSON.parse(fs.readFileSync('public/static/diploma-preparation/questions.json','utf8')).questions;
+          const files=new Map();
+          function scan(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,e.name);if(e.isDirectory())scan(p);else if(e.isFile()&&p.endsWith('.html')){const key=p.toLowerCase();if(!files.has(key))files.set(key,[]);files.get(key).push(p);}}}
+          scan('public');
+          const findings=[];let checked=0,errors=0,missing=0;
+          function inspect(node,inside=false,acc={article:false,count:0}){if(node.tagName==='template')return acc;const active=inside||node.tagName==='article';if(node.tagName==='article')acc.article=true;const classes=node.properties?.className||[];if(active&&Array.isArray(classes)&&classes.includes('katex-error'))acc.count++;for(const c of node.children||[])inspect(c,active,acc);return acc;}
+          for(const q of questions){
+            try{
+              const route=decodeURIComponent(new URL(q.url).pathname).replace(/^\/poetry-of-logical-ideas\//,'').replace(/\/$/,'');
+              const names=['public/'+route+'.html','public/'+route+'/index.html'];
+              const candidates=[...new Set([...names.filter(p=>fs.existsSync(p)),...names.flatMap(p=>files.get(p.toLowerCase())||[])])];
+              let found=false;
+              for(const file of candidates){const result=inspect(fromHtml(fs.readFileSync(file,'utf8'),{fragment:false}));if(!result.article)continue;found=true;checked++;if(result.count){errors+=result.count;findings.push(q.title+' ('+result.count+' KaTeX error(s))');}break;}
+              if(!found){missing++;findings.push(q.title+' (published article not located)');}
+            }catch(e){missing++;findings.push(q.title+' (audit could not read article)');}
+          }
+          const summary='Diploma math audit: '+checked+'/'+questions.length+' articles checked; '+errors+' KaTeX error(s); '+missing+' unavailable.';
+          console.log(summary);for(const item of findings)console.log(item);
+          if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Diploma Preparation math audit\n\n'+summary+'\n\n'+findings.map(x=>'- '+x.replace(/[\r\n]/g,' ')).join('\n')+'\n');
+          if(findings.length)console.log('::warning::Diploma Preparation math audit found expressions or routes requiring review. See step summary.');
+          DIPLOMA_MATH_AUDIT
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

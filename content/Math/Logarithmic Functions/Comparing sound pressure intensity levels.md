@@ -59,13 +59,17 @@ where $I_0$ is a fixed reference intensity. One signal registers $L=7.3$. Anothe
 >
 > The second has intensity $I_2=I_1/80$. Subtract the logarithmic readings:
 >
-> $$\begin{aligned}
-> L_2&=\log_{10}\left(\frac{I_2}{I_0}\right)\\
-> &=\log_{10}\left(\frac{I_1}{80I_0}\right)\\
-> &=\log_{10}\left(\frac{I_1}{I_0}\right)-\log_{10}80\\
-> &=7.3-\log_{10}80\\
-> &\approx7.3-1.90309=5.39691.
-> \end{aligned}$$
+> $$
+> L_2=\log_{10}\left(\frac{I_2}{I_0}\right)=\log_{10}\left(\frac{I_1}{80I_0}\right).
+> $$
+>
+> $$
+> L_2=\log_{10}\left(\frac{I_1}{I_0}\right)-\log_{10}80=7.3-\log_{10}80.
+> $$
+>
+> $$
+> L_2\approx 7.3-1.90309=5.39691.
+> $$
 >
 > Rounded to the nearest tenth, the new reading is $\boxed{L_2=5.4}$. This correctly decreases when intensity decreases.
 
