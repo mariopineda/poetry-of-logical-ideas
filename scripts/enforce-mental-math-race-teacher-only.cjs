@@ -103,8 +103,18 @@ nav = nav.replace('node.children = [qod, learningPath, race].filter(Boolean)',
 nav = nav.replace('    if (race) race.displayName = "Mental Math Race"\n', '')
 nav = nav.replace('const preferredOrder = ["qod", "learning path", "mental math race"]',
   'const preferredOrder = ["qod", "learning path"]')
-if (nav.includes('mental-math-race') || nav.includes('race.displayName') ||
-    !nav.includes('node.children = [qod, learningPath].filter(Boolean)')) {
+// STUDENT-HOME-V1.1 NAVIGATION COMPATIBILITY
+function validStudentNavigation(block) {
+  // The new home has no Explorer at all. Accept this only when the
+  // actual Quartz configuration disables it and the block is exactly inert.
+  const minimal = [start, '// Explorer disabled in quartz.config.yaml; home links replace sidebar navigation.', end].join('\n');
+  const explorerDisabled = /^\s*- source: "@quartz-community\/explorer"\r?\n[ \t]+enabled: false[ \t]*$/m.test(read('quartz.config.yaml'));
+  if (block.replace(/\r\n/g, '\n') === minimal) return explorerDisabled;
+  // Retain the previous safeguard for legacy two-link navigation.
+  return block.includes('node.children = [qod, learningPath].filter(Boolean)') &&
+    !block.includes('mental-math-race') && !block.includes('race.displayName');
+}
+if (!validStudentNavigation(nav)) {
   fail('Unexpected student navigation; cannot safely remove the race link')
 }
 write('quartz.ts', builder.slice(0, i) + nav + builder.slice(j + end.length))
@@ -164,7 +174,7 @@ write('content/teacher-control-panel.md', ministryWrapper(read('content/teacher-
 const built = read('quartz.ts')
 const navNow = built.slice(built.indexOf(start), built.indexOf(end) + end.length)
 if (!built.includes('name: "MentalMathRaceGenerator"') ||
-    !navNow.includes('node.children = [qod, learningPath].filter(Boolean)') ||
+    !validStudentNavigation(navNow) ||
     navNow.includes('mental-math-race') ||
     !read('content/Mental Math Race.md').includes('unlisted: true') ||
     read('content/index.md').includes('[[Mental Math Race|') ||
