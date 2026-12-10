@@ -1362,6 +1362,22 @@ td:nth-child(9) {
 
 }
 
+/* QOD-PANEL-COMPACT-20261203 */
+.tablewrap { overflow-x: auto; overflow-y: hidden; }
+.tablewrap table { table-layout: fixed; width: 100%; min-width: 1080px; height: auto; }
+.tablewrap thead, .tablewrap thead tr, .tablewrap th { height: auto; min-height: 0; }
+.tablewrap th { padding: 8px 7px; line-height: 1.25; vertical-align: middle; overflow-wrap: normal; word-break: normal; }
+.tablewrap th:nth-child(1), .tablewrap td:nth-child(1) { width: 22%; }
+.tablewrap th:nth-child(2), .tablewrap td:nth-child(2) { width: 13%; }
+.tablewrap th:nth-child(3), .tablewrap td:nth-child(3) { width: 13%; }
+.tablewrap th:nth-child(4), .tablewrap td:nth-child(4) { width: 9%; }
+.tablewrap th:nth-child(5), .tablewrap td:nth-child(5) { width: 7%; }
+.tablewrap th:nth-child(6), .tablewrap td:nth-child(6) { width: 8%; }
+.tablewrap th:nth-child(7), .tablewrap td:nth-child(7) { width: 8%; }
+.tablewrap th:nth-child(8), .tablewrap td:nth-child(8) { width: 5%; }
+.tablewrap th:nth-child(9), .tablewrap td:nth-child(9) { width: 5%; }
+.tablewrap th:nth-child(10), .tablewrap td:nth-child(10) { width: 10%; }
+
 </style>
 
 </head>
@@ -1659,7 +1675,7 @@ function usageEntries(record) {
   const entries = [];
   const seen = new Set();
   for (const item of raw) {
-    const m = String(item).trim().match(/^([0-9]{4}-[0-9]{2}-[0-9]{2})[ ]*[|][ ]*(B[1-9][0-9]*)$/i);
+    const m = String(item).trim().match(/^([0-9]{4}-[0-9]{2}-[0-9]{2})[ ]*[|][ ]*(B[1-9][0-9]*)(?:[ ]*[|][ ]*#[1-9][0-9]*)?$/i);
     if (!m) continue;
     const date = m[1], block = m[2].toUpperCase();
     const parsed = new Date(date+'T00:00:00Z');
