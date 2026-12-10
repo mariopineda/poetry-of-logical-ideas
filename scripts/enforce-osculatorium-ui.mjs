@@ -1,61 +1,63 @@
-/**
- * Permanent build-time safeguard for the student-facing Osculatorium UI.
- * The local publisher can reintroduce stale quartz.ts or index.md files;
- * GitHub Pages executes this script before every Quartz build.
- * This changes no QOD data, relationships, or graph presentation.
- */
-import fs from "node:fs";
-import path from "node:path";
-const root = process.cwd();
-const quartzPath = path.join(root, "quartz.ts");
-const indexPath = path.join(root, "content", "index.md");
-const markerStart = "// BEGIN OSCULATORIUM PRIMARY NAVIGATION";
-const markerEnd = "// END OSCULATORIUM PRIMARY NAVIGATION";
-const navigation = "// BEGIN OSCULATORIUM PRIMARY NAVIGATION\ncomponentRegistry.setOptionOverrides(\"@quartz-community/explorer\", {\n  filterFn: (node: any) => {\n    const slug = String(node.slugSegment ?? \"\").toLowerCase()\n    return ![\"tags\", \"frequently-asked-questions\", \"about\"].includes(slug)\n  },\n\n  mapFn: (node: any) => {\n    if ((node.slugSegments?.length ?? 0) !== 0) return\n\n    const rootChildren = Array.isArray(node.children) ? node.children : []\n    const qod = rootChildren.find(\n      (child: any) =>\n        !child.isFolder &&\n        child.slugSegment?.toLowerCase() === \"qod\",\n    )\n    const math = rootChildren.find(\n      (child: any) =>\n        child.isFolder &&\n        child.slugSegment?.toLowerCase() === \"math\",\n    )\n    const learningPath = math?.children?.find(\n      (child: any) =>\n        !child.isFolder &&\n        child.slugSegment?.toLowerCase() === \"qod-map\",\n    )\n\n    // Never leave FAQ/About visible as a fallback.\n    node.children = [qod, learningPath].filter(Boolean)\n    if (qod) qod.displayName = \"QOD\"\n    if (learningPath) learningPath.displayName = \"Learning Path\"\n  },\n\n  sortFn: (\n    a: { displayName: string },\n    b: { displayName: string },\n  ) => {\n    const preferredOrder = [\"qod\", \"learning path\"]\n    const aName = a.displayName.toLowerCase()\n    const bName = b.displayName.toLowerCase()\n    const aPriority = preferredOrder.indexOf(aName)\n    const bPriority = preferredOrder.indexOf(bName)\n    if (aPriority !== -1 && bPriority !== -1) return aPriority - bPriority\n    if (aPriority !== -1) return -1\n    if (bPriority !== -1) return 1\n    return a.displayName.localeCompare(b.displayName, undefined, {\n      numeric: true,\n      sensitivity: \"base\",\n    })\n  },\n})\n// END OSCULATORIUM PRIMARY NAVIGATION";
-const landing = "---\ntitle: \"The Osculatorium\"\npublish: true\ntype: \"page\"\n---\n\nWelcome to **The Osculatorium**. Use this site to practise mathematics, review earlier ideas, and explore connections between mathematical topics.\n\n## Questions of the Day (QOD)\nQuestions of the Day are the heart of this site. Use them for practice, review, and preparation for future mathematics.\n\n**[[QOD|Explore Questions of the Day →]]**\n\n## Learning Path\nMathematical ideas build on one another. Explore how questions connect, what you may want to review first, related ideas worth exploring, and where each idea can lead next.\n\n**[[Math/QOD Map|Open the Learning Path →]]**\n";
+/** Preserve the minimal student home during every publication. */
+import fs from 'node:fs';
+const paths=['quartz.ts','quartz.config.yaml','content/index.md','quartz/styles/custom.scss'];
+const landing=`---
+title: "Mathematics"
+publish: true
+type: "page"
+---
 
-function writeIfDifferent(file, desired) {
-  const current = fs.readFileSync(file, "utf8");
-  if (current === desired) {
-    console.log("UI verified: " + path.relative(root, file));
-    return;
-  }
-  fs.writeFileSync(file, desired, "utf8");
-  console.log("Stale UI repaired: " + path.relative(root, file));
+- [[QOD|Questions of the Day (QOD) →]]
+- [[Math/QOD Map|Learning Path →]]
+`;
+const css=`/* BEGIN STUDENT HOME NAVIGATION */
+body[data-slug="index"] .page-header::before { content: none !important; display: none !important; }
+.sidebar .explorer { display: none !important; }
+body[data-slug="index"] article > ul {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem; list-style: none; padding: 0; margin: 1.25rem 0 0;
 }
-
-const currentQuartz = fs.readFileSync(quartzPath, "utf8");
-const start = currentQuartz.indexOf(markerStart);
-const end = currentQuartz.indexOf(markerEnd);
-if (start < 0 || end < start ||
-    currentQuartz.indexOf(markerStart, start + markerStart.length) !== -1 ||
-    currentQuartz.indexOf(markerEnd, end + markerEnd.length) !== -1) {
-  throw new Error("Expected exactly one primary-navigation block. Refusing deployment.");
+body[data-slug="index"] article > ul > li { margin: 0; padding: 0; min-width: 0; }
+body[data-slug="index"] article > ul > li > a,
+body[data-slug="index"] article > ul > li > p > a {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 5rem; box-sizing: border-box; padding: 1rem;
+  border: 1px solid var(--secondary); border-radius: 0.65rem;
+  background: var(--light); color: var(--secondary);
+  font-size: 1.2rem; font-weight: 700; line-height: 1.3;
+  text-align: center; text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease;
 }
-const updatedQuartz = currentQuartz.slice(0, start) + navigation +
-  currentQuartz.slice(end + markerEnd.length);
-writeIfDifferent(quartzPath, updatedQuartz);
-writeIfDifferent(indexPath, landing);
-
-// Independent post-write checks; fail the deployment if anything reappears.
-const q = fs.readFileSync(quartzPath, "utf8");
-const i = fs.readFileSync(indexPath, "utf8");
-const block = q.slice(q.indexOf(markerStart), q.indexOf(markerEnd) + markerEnd.length);
-if (!block.includes("node.children = [qod, learningPath].filter(Boolean)") ||
-    !block.includes('"frequently-asked-questions", "about"') ||
-    !block.includes('learningPath.displayName = "Learning Path"')) {
-  throw new Error("Primary navigation failed verification. Refusing deployment.");
+body[data-slug="index"] article > ul > li > a:hover,
+body[data-slug="index"] article > ul > li > p > a:hover { background: var(--secondary); color: var(--light); }
+body[data-slug="index"] article > ul a:focus-visible,
+.page-title > a:focus-visible { outline: 3px solid var(--tertiary); outline-offset: 4px; }
+@media (max-width: 600px) {
+  body[data-slug="index"] article > ul { grid-template-columns: minmax(0, 1fr); }
 }
-for (const forbidden of [
-  "## Frequently Asked Questions",
-  "Google Classroom is still important",
-  "find information about how our class works",
-  "[[Frequently Asked Questions",
-]) {
-  if (i.includes(forbidden)) throw new Error("Forbidden landing-page content: " + forbidden);
+/* END STUDENT HOME NAVIGATION */`;
+function transform(q,config,style) {
+  const begin='// BEGIN OSCULATORIUM PRIMARY NAVIGATION',end='// END OSCULATORIUM PRIMARY NAVIGATION';
+  const a=q.indexOf(begin),b=q.indexOf(end);
+  if(a<0||b<a||q.indexOf(begin,a+begin.length)!==-1||q.indexOf(end,b+end.length)!==-1)throw Error('Expected exactly one primary-navigation block');
+  q=q.slice(0,a)+begin+'\n// Explorer disabled in quartz.config.yaml; home links replace sidebar navigation.\n'+end+q.slice(b+end.length);
+  // Keep the import if other code needs the registry.
+  const importLine=/^import \{ componentRegistry \} from "\.\/quartz\/components\/registry"\r?\n/m;
+  if(!/\bcomponentRegistry\b/.test(q.replace(importLine,'')))q=q.replace(importLine,'');
+  const title=/^([ \t]+pageTitle:)[^\r\n]*$/m, explorer=/^([ \t]*- source: "@quartz-community\/explorer"\r?\n[ \t]+enabled:)[ \t]*(?:true|false)[ \t]*$/m;
+  if(!title.test(config)||!explorer.test(config))throw Error('Expected page title and Explorer configuration');
+  config=config.replace(title,'$1 Mathematics').replace(explorer,'$1 false');
+  style=style.replace(/\/\* Osculatorium top-of-page branding \*\/[\s\S]*?(?=\/\* Match light-mode page background)/,'');
+  style=style.replace(/\/\* BEGIN OSCULATORIUM PRIMARY NAVIGATION \*\/[\s\S]*?\/\* END OSCULATORIUM PRIMARY NAVIGATION \*\//,'');
+  style=style.replace(/\/\* BEGIN STUDENT HOME NAVIGATION \*\/[\s\S]*?\/\* END STUDENT HOME NAVIGATION \*\//,'').trimEnd()+'\n\n'+css+'\n';
+  if(!style.includes('osculatorium-sidebar-light.png')||!style.includes('osculatorium-sidebar-dark.png')||!style.includes('.page-title > a'))throw Error('Missing graphical home logo');
+  if(/osculatorium-header-(?:light|dark)\.png/i.test(style))throw Error('Legacy header image still configured');
+  if(!config.includes('pageTitle: Mathematics')||!/source: "@quartz-community\/explorer"\r?\n\s+enabled: false/.test(config))throw Error('Navigation config verification failed');
+  return [q,config,landing,style];
 }
-if (!i.includes("## Questions of the Day (QOD)") ||
-    !i.includes("## Learning Path")) {
-  throw new Error("Required landing-page sections missing. Refusing deployment.");
-}
-console.log("Osculatorium UI: QOD and Learning Path only. Guard passed.");
+for(const p of ['content/QOD.md','content/Math/QOD Map.md','quartz/static/diploma-countdown.json'])if(!fs.existsSync(p))throw Error('Missing prerequisite: '+p);
+const input=paths.map(p=>fs.readFileSync(p,'utf8'));
+const output=transform(input[0],input[1],input[3]);
+if(JSON.stringify(output)!==JSON.stringify(transform(output[0],output[1],output[3])))throw Error('Home patch is not idempotent');
+for(let i=0;i<paths.length;i++)if(input[i]!==output[i])fs.writeFileSync(paths[i],output[i],'utf8');
+console.log('Student home verified: graphical home link, search, theme and two main links.');

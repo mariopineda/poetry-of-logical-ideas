@@ -359,32 +359,6 @@ html[saved-theme="dark"] .page-title > a {
   }
 }
 
-/* Osculatorium top-of-page branding */
-body[data-slug="index"] .page-header::before {
-  content: "";
-  display: block;
-  width: 70%;
-  aspect-ratio: 805 / 245;
-  margin: 0 auto 1.5rem auto;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-}
-
-html[saved-theme="light"] body[data-slug="index"] .page-header::before {
-  background-image: url("./static/branding/osculatorium-header-light.png");
-}
-
-html[saved-theme="dark"] body[data-slug="index"] .page-header::before {
-  background-image: url("./static/branding/osculatorium-header-dark.png");
-}
-
-@media all and (max-width: 800px) {
-  body[data-slug="index"] .page-header::before {
-    margin-bottom: 1rem;
-  }
-}
-
 /* Match light-mode page background to Osculatorium branding */
 html[saved-theme="light"] body {
   background-color: rgb(244, 243, 240);
@@ -860,63 +834,7 @@ html[saved-theme="light"] body:has(.about-page-marker) .callout[data-callout="ab
 }
 
 /* QOD LEGACY VIDEO EMBED:END */
-/* BEGIN OSCULATORIUM PRIMARY NAVIGATION */
-.explorer .explorer-content {
-  margin-top: 0.7rem;
-}
 
-.explorer .explorer-ul {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-
-.explorer .explorer-ul > li {
-  margin: 0;
-}
-
-.explorer .explorer-ul > li.overflow-end {
-  display: none;
-}
-
-.explorer .explorer-ul > li > a.nav-file-title {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  padding: 0.55rem 0.75rem;
-  border: 1px solid var(--lightgray);
-  border-radius: 0.45rem;
-  background: var(--highlight);
-  color: var(--secondary);
-  opacity: 1;
-  font-family: var(--headerFont);
-  font-weight: 600;
-  line-height: 1.25;
-  text-decoration: none;
-  transition:
-    border-color 120ms ease,
-    background-color 120ms ease,
-    transform 120ms ease;
-}
-
-.explorer .explorer-ul > li > a.nav-file-title:hover {
-  border-color: var(--gray);
-  transform: translateX(2px);
-}
-
-.explorer .explorer-ul > li > a.nav-file-title.active {
-  border-color: var(--tertiary);
-  color: var(--dark);
-  opacity: 1;
-}
-
-@media all and (max-width: 800px) {
-  .explorer .explorer-content .explorer-ul {
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
-}
-/* END OSCULATORIUM PRIMARY NAVIGATION */
 
 /* QOD PRINTABLE LEARNING PATH:START */
 
@@ -1118,3 +1036,30 @@ html[saved-theme="light"] body:has(.about-page-marker) .callout[data-callout="ab
   .qod-relationships > .qod-relationship-grid { grid-template-columns: minmax(0, 1fr) !important; }
 }
 /* END OSC-QOD-RESPONSIVE-RELATIONSHIPS-V1 */
+
+/* BEGIN STUDENT HOME NAVIGATION */
+body[data-slug="index"] .page-header::before { content: none !important; display: none !important; }
+.sidebar .explorer { display: none !important; }
+body[data-slug="index"] article > ul {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem; list-style: none; padding: 0; margin: 1.25rem 0 0;
+}
+body[data-slug="index"] article > ul > li { margin: 0; padding: 0; min-width: 0; }
+body[data-slug="index"] article > ul > li > a,
+body[data-slug="index"] article > ul > li > p > a {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 5rem; box-sizing: border-box; padding: 1rem;
+  border: 1px solid var(--secondary); border-radius: 0.65rem;
+  background: var(--light); color: var(--secondary);
+  font-size: 1.2rem; font-weight: 700; line-height: 1.3;
+  text-align: center; text-decoration: none;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+body[data-slug="index"] article > ul > li > a:hover,
+body[data-slug="index"] article > ul > li > p > a:hover { background: var(--secondary); color: var(--light); }
+body[data-slug="index"] article > ul a:focus-visible,
+.page-title > a:focus-visible { outline: 3px solid var(--tertiary); outline-offset: 4px; }
+@media (max-width: 600px) {
+  body[data-slug="index"] article > ul { grid-template-columns: minmax(0, 1fr); }
+}
+/* END STUDENT HOME NAVIGATION */

@@ -1,6 +1,6 @@
 ﻿# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: The Osculatorium
+  pageTitle: Mathematics
   pageTitleSuffix: ""
   enableSPA: false
   enablePopovers: true
@@ -190,7 +190,7 @@ plugins:
     enabled: true
 
   - source: "@quartz-community/explorer"
-    enabled: true
+    enabled: false
     options:
       title: Course Resources
       folderClickBehavior: link

@@ -3,7 +3,6 @@ import path from "node:path"
 import { parse as parseYaml } from "yaml"
 
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
-import { componentRegistry } from "./quartz/components/registry"
 import { pathToRoot, slugifyFilePath } from "@quartz-community/utils"
 
 type QodEntry = {
@@ -216,97 +215,7 @@ for (const entry of qodBySlug.values()) {
 }
 
 // BEGIN OSCULATORIUM PRIMARY NAVIGATION
-componentRegistry.setOptionOverrides("@quartz-community/explorer", {
-  filterFn: (node: any) => node.slugSegment !== "tags",
-
-  mapFn: (node: any) => {
-    if ((node.slugSegments?.length ?? 0) !== 0) return
-
-    const rootChildren = Array.isArray(node.children)
-      ? node.children
-      : []
-
-    const qod = rootChildren.find(
-      (child: any) =>
-        !child.isFolder &&
-        child.slugSegment?.toLowerCase() === "qod",
-    )
-
-    const math = rootChildren.find(
-      (child: any) =>
-        child.isFolder &&
-        child.slugSegment?.toLowerCase() === "math",
-    )
-
-    const learningPath = math?.children?.find(
-      (child: any) =>
-        !child.isFolder &&
-        child.slugSegment?.toLowerCase() === "qod-map",
-    )
-
-    const faq = rootChildren.find(
-      (child: any) =>
-        !child.isFolder &&
-        child.slugSegment?.toLowerCase() ===
-          "frequently-asked-questions",
-    )
-
-    const about = rootChildren.find(
-      (child: any) =>
-        !child.isFolder &&
-        child.slugSegment?.toLowerCase() === "about",
-    )
-
-    if (!qod || !learningPath || !faq || !about) {
-      return
-    }
-
-    qod.displayName = "QOD"
-    learningPath.displayName = "Learning Path"
-    faq.displayName = "FAQ"
-    about.displayName = "About"
-
-    node.children = [
-      qod,
-      learningPath,
-      faq,
-      about,
-    ]
-  },
-
-  sortFn: (
-    a: { displayName: string },
-    b: { displayName: string },
-  ) => {
-    const preferredOrder = [
-      "qod",
-      "learning path",
-      "faq",
-      "about",
-    ]
-
-    const aName = a.displayName.toLowerCase()
-    const bName = b.displayName.toLowerCase()
-
-    const aPriority = preferredOrder.indexOf(aName)
-    const bPriority = preferredOrder.indexOf(bName)
-
-    if (aPriority !== -1 && bPriority !== -1) {
-      return aPriority - bPriority
-    }
-    if (aPriority !== -1) return -1
-    if (bPriority !== -1) return 1
-
-    return a.displayName.localeCompare(
-      b.displayName,
-      undefined,
-      {
-        numeric: true,
-        sensitivity: "base",
-      },
-    )
-  },
-})
+// Explorer disabled in quartz.config.yaml; home links replace sidebar navigation.
 // END OSCULATORIUM PRIMARY NAVIGATION
 
 const config = await loadQuartzConfig()
