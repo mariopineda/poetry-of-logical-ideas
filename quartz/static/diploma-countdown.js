@@ -7,9 +7,18 @@
   let config, target;
   const courseName = c => 'Math ' + c;
   const stages = [[30,'green','Build your confidence, one question at a time.'],[14,'blue','Consistency is the key to success.'],[6,'gold','Make every practice session count.'],[1,'orange','Stay focused. You\'re almost there.'],[-1,'red','Today is the day. Trust your preparation.']];
-  function timeParts(ms) {
-    const m = Math.max(0,Math.ceil(ms / 60000));
-    return [Math.floor(m / 1440), Math.floor(m / 60) % 24, m % 60];
+  function formatRemaining(ms) {
+    const m = Math.max(0, Math.floor(ms / 60000));
+    const days = Math.floor(m / 1440);
+    const hours = Math.floor(m / 60) % 24;
+    const minutes = m % 60;
+    const parts = [];
+    if (days) parts.push(`${days} ${days === 1 ? 'day' : 'days'}`);
+    if (hours) parts.push(`${hours} ${hours === 1 ? 'hour' : 'hours'}`);
+    if (minutes) parts.push(`${minutes} min`);
+    if (!parts.length) return 'Less than 1 min';
+    if (parts.length === 1) return parts[0];
+    return parts.slice(0, -1).join(', ') + ' and ' + parts.at(-1);
   }
   function eligible(el) {
     const kind = el.dataset.oscCountdown;
@@ -23,7 +32,6 @@
     if (!eligible(el) || !Number.isFinite(left) || left <= 0) {el.hidden=true; return;}
     const kind = el.dataset.oscCountdown;
     const courses = kind==='qod'||kind==='projection' ? config.courses.filter(c=>(el.dataset.courses||'').split('|').includes(c)) : config.courses;
-    const [days,hours,minutes] = timeParts(left);
     const stage = stages.find(s => left / 86400000 >= (s[0] < 0 ? 0 : s[0]+1)) || stages.at(-1);
     el.dataset.stage=stage[1];
     if (!el.firstChild) {
@@ -35,7 +43,7 @@
       if(kind==='home'){const link=document.createElement('a');link.href=base+'diploma-preparation/';link.textContent='Practise for your diploma →';el.append(link);}
     }
     el.querySelector('.osc-countdown-title').textContent=courses.map(courseName).join(' & ')+' Diploma Countdown';
-    el.querySelector('.osc-countdown-clock').textContent=`${days}d : ${String(hours).padStart(2,'0')}h : ${String(minutes).padStart(2,'0')}m`;
+    el.querySelector('.osc-countdown-clock').textContent=formatRemaining(left);
     el.querySelector('.osc-countdown-message').textContent=config.messages?stage[2]:'';
     el.querySelector('.osc-countdown-date').textContent=new Intl.DateTimeFormat('en-CA',{dateStyle:'long',timeStyle:'short',timeZone:'UTC'}).format(target-6*3600000)+' · Alberta Time (ABT)';
     el.hidden=false;
