@@ -2,10 +2,10 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 30-1
+  - Mathematics 30-2
+  - Mathematics 30-1
 topic: Sinusoidal Functions
-show_solution: false
+show_solution: true
 student_solution_hidden: true
 qod_id: DIP-30-2-2016-MC27
 diploma_eligible: true
@@ -14,37 +14,39 @@ review_status: reviewed-batch09
 question_format: written-response
 diploma_cognitive_level: Conceptual
 diploma_performance_standard: Acceptable
-diploma_outcomes: '8'
+diploma_outcomes: "8"
 tags:
-- qod
-- diploma-preparation
-- written-response
+  - qod
+  - diploma-preparation
+  - written-response
 diploma_original_item_format: multiple-choice
 diploma_original_percent_correct: 68.1
 diploma_original_topic: RF
 certified_batch: 9
-title: "Interpreting a zero in a cyclical illumination model"
+title: Interpreting a zero in a cyclical illumination model
 aliases: []
-domain: null
-learning_order: null
-estimated_minutes: null
-calculator: null
+domain:
+learning_order:
+estimated_minutes:
+calculator:
 curriculum_alignment: []
-cognitive_level: ["Conceptual"]
-performance_standard: ["Acceptable"]
-source: null
-source_kind: null
-source_question: null
-source_topic: "RF"
-source_format: "multiple-choice"
-source_equivalence: null
+cognitive_level:
+  - Conceptual
+performance_standard:
+  - Acceptable
+source:
+source_kind:
+source_question:
+source_topic: RF
+source_format: multiple-choice
+source_equivalence:
 source_percent_correct: 68.1
-source_mean_score: null
-assessment_metadata_origin: null
-review_date: null
-curriculum_review_required: null
+source_mean_score:
+assessment_metadata_origin:
+review_date:
+curriculum_review_required:
 used_in:
-  - "2026-12-10|B4"
+  - 2026-12-10|B4
 ---
 
 A rotating light installation is modelled by the following graph of the percentage of its panel that is illuminated over a 24-hour cycle.
@@ -52,20 +54,6 @@ A rotating light installation is modelled by the following graph of the percenta
 ![Graph of illuminated area percentage over a 24-hour cycle](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/81a2b132ed2850cd6219eaf4041b9cff3badae63/content/Assets/batch09-illumination-graph.svg)
 
 Identify **which graphical feature** determines when the panel is completely dark. Estimate the first such time from the graph and explain what the corresponding point means in context. Verify your estimate using $I(t)=50+50\cos(\pi t/12)$.
-
-> [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
-> - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Trigonometric Functions/Finding an earliest minimum from a sinusoidal model|Finding an earliest minimum from a sinusoidal model]]
 
 ## Solution
 
@@ -110,3 +98,17 @@ Identify **which graphical feature** determines when the panel is completely dar
 > **Answer:** The first time the panel is completely dark is **12 hours after the cycle begins**. The point $(12,0)$ is an **$x$-intercept**, and it is also a **minimum**.
 >
 > **Calculator tip:** Use `3:minimum` here rather than `2:zero`, because the graph **touches** the horizontal axis without crossing it. Some calculators may fail to find a zero when the curve does not change sign.
+
+> [!abstract] Review First
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
+> - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Trigonometric Functions/Finding an earliest minimum from a sinusoidal model|Finding an earliest minimum from a sinusoidal model]]

@@ -81,8 +81,14 @@ jobs:
       - name: Enforce Diploma Countdown
         run: node scripts/enforce-diploma-countdown.mjs
 
+      - name: Retire legacy QOD catalogue
+        run: node scripts/retire-qod-catalogue.mjs --prepare
+
       - name: Build Quartz
         run: npx quartz build
+
+      - name: Verify student navigation and retire legacy public routes
+        run: node scripts/retire-qod-catalogue.mjs --finalize
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

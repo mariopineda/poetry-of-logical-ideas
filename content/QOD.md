@@ -1,9 +1,8 @@
 ---
-title: "QOD Practice Questions"
+title: "Practice catalogue retired"
 publish: true
+unlisted: true
 type: "page"
 ---
 
-Select your mathematics course below to view its Questions of the Day. No questions are loaded until you choose a course. Questions are organized by topic, and new questions will be added throughout the year.
-
-![[Math/QOD Browser.base]]
+The practice catalogue has been retired. Use the [[Math/QOD Map|Learning Path]] to find questions by course, topic and recommended progression.

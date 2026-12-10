@@ -1,8 +1,8 @@
-﻿---
-title: "QOD Practice Questions"
+---
+title: "Practice catalogue retired"
 publish: true
+unlisted: true
+type: "page"
 ---
 
-Use the course tabs below to find practice questions for your mathematics course. Questions are organized by topic, and new questions will be added throughout the year.
-
-![[QOD Browser.base]]
+The practice catalogue has been retired. Use the [[Math/QOD Map|Learning Path]] to find questions by course, topic and recommended progression.

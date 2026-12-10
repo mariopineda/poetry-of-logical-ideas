@@ -7,7 +7,7 @@ publish: true
 type: "page"
 ---
 
-- [**Questions of the Day** *Strengthen your mathematical skills, review key concepts and build confidence through focused practice.* **Explore QODs →**](./QOD.md)
+- [**Diploma Preparation** *Prepare for the Math 30-1 or Math 30-2 diploma exam with focused, diploma-style practice by course and topic.* **Practise for your diploma →**](https://mariopineda.github.io/poetry-of-logical-ideas/static/diploma-preparation/)
 - [**Learning Path** *Discover how mathematical ideas connect, identify what to review and find your next steps in learning.* **Explore the Learning Path →**](<./Math/QOD Map.md>)
 `;
 const css=`/* BEGIN STUDENT HOME NAVIGATION */
@@ -26,7 +26,7 @@ body[data-slug="index"] article ul:has(> li > p > a > strong) {
 body[data-slug="index"] article ul:has(> li > a > strong) > li,
 body[data-slug="index"] article ul:has(> li > p > a > strong) > li {
   --home-accent: #284b63;
-  --home-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6c-2.5-2-6-2.8-10-2v15c4-.8 7.5 0 10 2 2.5-2 6-2.8 10-2V4c-4-.8-7.5 0-10 2v15'/%3E%3Cpath d='m15 11 2 2 3-4'/%3E%3C/svg%3E");
+  --home-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.65' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2 9 10-5 10 5-10 5-10-5Z'/%3E%3Cpath d='M6 11v6c3 3 9 3 12 0v-6M22 9v7'/%3E%3C/svg%3E");
   min-width: 0;
   margin: 0;
   padding: 0;
@@ -83,7 +83,7 @@ body[data-slug="index"] article ul > li a:has(> strong + em)::after {
   -webkit-mask: var(--home-icon) center / contain no-repeat;
   pointer-events: none;
 }
-body[data-slug="index"] article ul > li a:has(> strong + em) > strong:first-child {
+body[data-slug="index"] article ul > li a:has(> strong + em) > strong:first-of-type {
   font-family: var(--headerFont);
   color: var(--home-accent);
   font-size: clamp(1.25rem, 2.2vw, 1.65rem);
@@ -97,7 +97,7 @@ body[data-slug="index"] article ul > li a:has(> strong + em) > em {
   font-size: 1rem;
   line-height: 1.55;
 }
-body[data-slug="index"] article ul > li a:has(> strong + em) > strong:last-child {
+body[data-slug="index"] article ul > li a:has(> strong + em) > strong:last-of-type {
   display: block;
   margin-top: auto;
   padding-top: 0.75rem;
@@ -113,7 +113,7 @@ body[data-slug="index"] article ul > li a:has(> strong + em):hover {
   border-color: var(--home-accent);
   text-decoration: none;
 }
-body[data-slug="index"] article ul > li a:has(> strong + em):hover > strong:last-child { transform: translateX(4px); }
+body[data-slug="index"] article ul > li a:has(> strong + em):hover > strong:last-of-type { transform: translateX(4px); }
 body[data-slug="index"] article ul > li a:has(> strong + em):focus-visible,
 .page-title > a:focus-visible { outline: 3px solid var(--tertiary); outline-offset: 4px; }
 @media (max-width: 650px) {
@@ -123,8 +123,10 @@ body[data-slug="index"] article ul > li a:has(> strong + em):focus-visible,
 }
 @media (prefers-reduced-motion: reduce) {
   body[data-slug="index"] article ul > li a:has(> strong + em),
-  body[data-slug="index"] article ul > li a:has(> strong + em) > strong:last-child { transition: none; transform: none !important; }
+  body[data-slug="index"] article ul > li a:has(> strong + em) > strong:last-of-type { transition: none; transform: none !important; }
 }
+/* CHC-STUDENT-HOME-V1.4 */
+body[data-slug="index"] article ul > li a:has(> strong + em) .external-icon { display: none !important; }
 /* END STUDENT HOME NAVIGATION */`;
 function transform(q,config,style) {
   const begin='// BEGIN OSCULATORIUM PRIMARY NAVIGATION',end='// END OSCULATORIUM PRIMARY NAVIGATION';

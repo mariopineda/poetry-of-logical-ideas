@@ -42,7 +42,7 @@
       const message=document.createElement('span');message.className='osc-countdown-message';
       const date=document.createElement('span');date.className='osc-countdown-date';
       el.append(title,clock,message,date);
-      if(kind==='home'){const link=document.createElement('a');link.href=base+'diploma-preparation/';link.textContent='Practise for your diploma →';el.append(link);}
+      // CHC-STUDENT-HOME-V1.4: Diploma preparation has its own permanent card.
     }
     const updateText = (selector, value) => {
       const node = el.querySelector(selector);
