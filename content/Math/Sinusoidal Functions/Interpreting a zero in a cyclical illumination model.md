@@ -48,7 +48,7 @@ used_in: []
 
 A rotating light installation is modelled by the following graph of the percentage of its panel that is illuminated over a 24-hour cycle.
 
-![[batch09-illumination-graph.svg]]
+![Graph of illuminated area percentage over a 24-hour cycle](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/81a2b132ed2850cd6219eaf4041b9cff3badae63/content/Assets/batch09-illumination-graph.svg)
 
 Identify **which graphical feature** determines when the panel is completely dark. Estimate the first such time from the graph and explain what the corresponding point means in context. Verify your estimate using $I(t)=50+50\cos(\pi t/12)$.
 

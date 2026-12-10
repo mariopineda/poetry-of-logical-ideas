@@ -47,7 +47,7 @@ used_in: []
 
 Two experimental pendulums begin $10^\circ$ to the right of vertical. Their angular displacements were measured over time and plotted below.
 
-![[batch09-pendulum-periods.svg]]
+![Graph comparing angular displacements of two pendulums](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/81a2b132ed2850cd6219eaf4041b9cff3badae63/content/Assets/batch09-pendulum-periods.svg)
 
 Estimate the period of each pendulum **from the graphs**, and explain which pendulum swings more slowly. Describe how the equal heights and differing horizontal spacing of peaks relate to amplitude and period.
 
