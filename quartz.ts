@@ -2072,6 +2072,32 @@ config.plugins.transformers.push({
 } as any)
 // END OSC-QOD-RESPONSIVE-RELATIONSHIPS-V1
 
+// BEGIN OSC-DIPLOMA-COUNTDOWN-V1
+config.plugins.transformers.push({
+  name: "OscDiplomaCountdown",
+  htmlPlugins() {
+    return [() => (tree: any, file: any) => {
+      const fm = file.data.frontmatter ?? {};
+      const slug = String(file.data.slug ?? "").toLowerCase();
+      const isHome = slug === "index";
+      if (!isHome && fm.type !== "qod") return;
+      const courses = stringList(fm.course ?? fm.courses).flatMap(c => {
+        const m = c.normalize("NFKC").replace(/[\u2010-\u2015\u2212]/g, "-").match(/(?:^|\s)(30-[12])$/);
+        return m ? [m[1]] : [];
+      });
+      if (!isHome && !courses.length) return;
+      const children = tree.children ?? (tree.children = []);
+      children.unshift({type:"element",tagName:"aside",properties:{className:["osc-diploma-countdown"],hidden:true,"data-osc-countdown":isHome?"home":"qod","data-courses":courses.join("|")},children:[]});
+    }];
+  },
+  externalResources() {
+    return {
+      js: [{script:fs.readFileSync(path.resolve("quartz/static/diploma-countdown.js"),"utf8"),loadTime:"afterDOMReady",contentType:"inline"}],
+      css: [{content:fs.readFileSync(path.resolve("quartz/static/diploma-countdown.css"),"utf8"),inline:true}],
+    };
+  },
+} as any);
+// END OSC-DIPLOMA-COUNTDOWN-V1
 export default config
 
 export const layout = await loadQuartzLayout()
