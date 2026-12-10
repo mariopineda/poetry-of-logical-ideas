@@ -45,7 +45,7 @@ assessment_metadata_origin:
 review_date:
 curriculum_review_required:
 used_in:
-  - 2026-12-10 | B1
+  - 2026-12-10|B1
 ---
 
 Two experimental pendulums begin $10^\circ$ to the right of vertical. Their angular displacements were measured over time and plotted below.

@@ -38,7 +38,7 @@ review_status:
 review_date:
 curriculum_review_required:
 used_in:
-  - "2026-12-09 | B2"
+  - "2026-12-09|B2"
 ---
 
 The graph below shows the monthly profit of a small business.

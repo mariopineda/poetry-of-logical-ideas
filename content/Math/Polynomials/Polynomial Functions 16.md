@@ -37,7 +37,7 @@ review_status:
 review_date:
 curriculum_review_required:
 used_in:
-  - "2026-12-09 | B4"
+  - "2026-12-09|B4"
 ---
 
 The graph below shows the height of a ball during its flight.
