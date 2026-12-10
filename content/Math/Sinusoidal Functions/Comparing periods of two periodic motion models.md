@@ -42,7 +42,8 @@ source_mean_score: null
 assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
-used_in: []
+used_in:
+  - "2026-12-10 | B1"
 ---
 
 Two experimental pendulums begin $10^\circ$ to the right of vertical. Their angular displacements were measured over time and plotted below.
@@ -57,12 +58,13 @@ Estimate the period of each pendulum **from the graphs**, and explain which pend
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Sinusoidal Functions/Interpreting a zero in a cyclical illumination model|Interpreting a zero in a cyclical illumination model]]
+> - [[Math/Sinusoidal Functions/Recognizing a sinusoid with shortened period|Recognizing a sinusoid with shortened period]]
+> - [[Math/Sinusoidal Functions/Amplitude and frequency from wildlife counts|Amplitude and frequency from wildlife counts]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometry/Sinusoidal Functions/Comparing two rotating observation wheels|Comparing two rotating observation wheels]]
 
 ## Solution
 

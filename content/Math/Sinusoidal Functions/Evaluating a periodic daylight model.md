@@ -43,7 +43,8 @@ source_mean_score: null
 assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
-used_in: []
+used_in:
+  - "2026-12-10 | B2"
 ---
 
 The daylight duration at a research station is approximated by
@@ -53,17 +54,17 @@ $$D(t)=11+4\sin\left(\frac{2\pi}{365}(t-80)\right),$$
 where $t$ is the day of the year and $D$ is measured in hours. Evaluate $D(172)$ to the nearest hundredth of an hour. Show the substitution and state the calculator angle mode.
 
 > [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 1|Sinusoidal Functions - Characteristics from an Equation 1]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 2|Sinusoidal Functions - Characteristics from an Equation 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometry/Sinusoidal Functions/First safe arrival time from a water-level function|First safe arrival time from a water-level function]]
 
 ## Solution
 
