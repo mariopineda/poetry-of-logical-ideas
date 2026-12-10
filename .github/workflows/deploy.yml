@@ -90,34 +90,68 @@ jobs:
       - name: Verify student navigation and retire legacy public routes
         run: node scripts/retire-qod-catalogue.mjs --finalize
 
-      - name: Report Diploma Preparation math rendering issues
-        continue-on-error: true
+      - name: Enforce full-bank QOD LaTeX quality and reviewed student catalogue
         run: |
-          node --input-type=module <<'DIPLOMA_MATH_AUDIT'
-          import fs from 'node:fs';
-          import path from 'node:path';
-          import {fromHtml} from 'hast-util-from-html';
-          const questions=JSON.parse(fs.readFileSync('public/static/diploma-preparation/questions.json','utf8')).questions;
-          const files=new Map();
-          function scan(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,e.name);if(e.isDirectory())scan(p);else if(e.isFile()&&p.endsWith('.html')){const key=p.toLowerCase();if(!files.has(key))files.set(key,[]);files.get(key).push(p);}}}
-          scan('public');
-          const findings=[];let checked=0,errors=0,missing=0;
-          function inspect(node,inside=false,acc={article:false,count:0}){if(node.tagName==='template')return acc;const active=inside||node.tagName==='article';if(node.tagName==='article')acc.article=true;const classes=node.properties?.className||[];if(active&&Array.isArray(classes)&&classes.includes('katex-error'))acc.count++;for(const c of node.children||[])inspect(c,active,acc);return acc;}
-          for(const q of questions){
-            try{
-              const route=decodeURIComponent(new URL(q.url).pathname).replace(/^\/poetry-of-logical-ideas\//,'').replace(/\/$/,'');
-              const names=['public/'+route+'.html','public/'+route+'/index.html'];
-              const candidates=[...new Set([...names.filter(p=>fs.existsSync(p)),...names.flatMap(p=>files.get(p.toLowerCase())||[])])];
-              let found=false;
-              for(const file of candidates){const result=inspect(fromHtml(fs.readFileSync(file,'utf8'),{fragment:false}));if(!result.article)continue;found=true;checked++;if(result.count){errors+=result.count;findings.push(q.title+' ('+result.count+' KaTeX error(s))');}break;}
-              if(!found){missing++;findings.push(q.title+' (published article not located)');}
-            }catch(e){missing++;findings.push(q.title+' (audit could not read article)');}
-          }
-          const summary='Diploma math audit: '+checked+'/'+questions.length+' articles checked; '+errors+' KaTeX error(s); '+missing+' unavailable.';
-          console.log(summary);for(const item of findings)console.log(item);
-          if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Diploma Preparation math audit\n\n'+summary+'\n\n'+findings.map(x=>'- '+x.replace(/[\r\n]/g,' ')).join('\n')+'\n');
-          if(findings.length)console.log('::warning::Diploma Preparation math audit found expressions or routes requiring review. See step summary.');
-          DIPLOMA_MATH_AUDIT
+          node --input-type=commonjs <<'CHC_QOD_STUDENT_RELEASE_GATE'
+          'use strict';
+          const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+          const {execFileSync}=require('node:child_process');
+          const site='https://mariopineda.github.io/poetry-of-logical-ideas/';
+          const prefix=new URL(site).pathname;
+          const slash=s=>s.split(path.sep).join('/');
+          const read=p=>fs.readFileSync(p,'utf8').replace(/^\uFEFF/,'');
+          function walk(d){return fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>{const p=path.join(d,e.name);return e.isSymbolicLink()?[]:e.isDirectory()?walk(p):e.isFile()&&/\.md$/i.test(e.name)?[p]:[]})}
+          function parseNote(file,root){const text=read(file),m=text.match(/^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/);if(!m)return null;const fm=m[1];const field=k=>{const v=fm.match(new RegExp('^'+k+':[ \\t]*([^\\r\\n]*)','m'))?.[1]?.trim()||'';return v.replace(/^(["'])(.*)\1$/,'$2')};if(field('type')!=='qod')return null;return {file,rel:slash(path.relative(root,file)),title:field('title')||path.basename(file,'.md'),id:field('qod_id'),published:field('publish')==='true',hidden:field('show_solution')==='false',body:text.slice(m[0].length),lineBase:m[0].split('\n').length-1}}
+          function slug(s){return s.normalize('NFC').replace(/\s/g,'-').replace(/&/g,'-and-').replace(/%/g,'-percent').replace(/\?/g,'').replace(/#/g,'').replace(/[<>:"|*]/g,'').toLowerCase()}
+          function route(n){return 'math/'+n.rel.replace(/\.md$/i,'').split('/').map(slug).join('/')}
+          function decode(s){return String(s??'').replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(m,k)=>{if(k[0]==='#'){let n=k[1].toLowerCase()==='x'?parseInt(k.slice(2),16):parseInt(k.slice(1),10);try{return String.fromCodePoint(n)}catch{return m}}return ({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' '})[k.toLowerCase()]??m})}
+          function attrs(s){const o={};for(const m of s.matchAll(/([^\s=<>/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+)))?/g))o[m[1].toLowerCase()]=decode(m[2]??m[3]??m[4]??'');return o}
+          const voids=new Set('area base br col embed hr img input link meta param source track wbr'.split(' '));
+          function auditHtml(html){const stack=[],errors=[],raw=[];let articles=0,math=0,hiddenTemplates=0,bodySlug='';const cleaned=html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,'');const re=/<!--[\s\S]*?-->|<![^>]*>|<\/?[a-zA-Z][\w:-]*(?:\s+(?:"[^"]*"|'[^']*'|[^'">])*)?\s*\/?>|[^<]+|</g;let m;
+           while((m=re.exec(cleaned))){const t=m[0];if(t.startsWith('<!'))continue;const close=t.match(/^<\/([\w:-]+)/);if(close){let i=stack.length-1;while(i>=0&&stack[i].tag!==close[1].toLowerCase())i--;if(i>=0)stack.length=i;continue}
+           const tagMatch=t.match(/^<([\w:-]+)([\s\S]*?)\s*\/?\s*>$/);
+           if(tagMatch){const tag=tagMatch[1].toLowerCase(),a=attrs(tagMatch[2]),classes=(a.class||'').split(/\s+/),parent=stack.at(-1);const inArticle=tag==='article'||!!parent?.inArticle;const hidden=!!parent?.hidden||(tag==='template'&&classes.includes('qod-hidden-solution-source'));const skip=!!parent?.skip||['code','pre','math','annotation','svg','textarea'].includes(tag)||classes.includes('katex')||classes.includes('katex-display');let error=parent?.error??null;if(tag==='body')bodySlug=a['data-slug']||'';if(tag==='article')articles++;if(inArticle&&tag==='template'&&classes.includes('qod-hidden-solution-source'))hiddenTemplates++;if(inArticle&&classes.includes('katex'))math++;if(inArticle&&classes.includes('katex-error')){error={kind:'KaTeX error',hidden,title:a.title||'',expression:''};errors.push(error)}if(!voids.has(tag)&&!t.endsWith('/>'))stack.push({tag,inArticle,hidden,skip,error});continue}
+           const ctx=stack.at(-1);if(!ctx?.inArticle)continue;const value=decode(t);if(ctx.error){ctx.error.expression+=value;continue}if(ctx.skip)continue;if(/\\(?:begin|end|frac|dfrac|sqrt|boxed|log|tan|sin|cos|approx|Rightarrow|left|right|binom|text|cdot|times|qquad|displaystyle)\b|\$\$/.test(value)){const v=value.trim();if(v)raw.push({kind:'Possible raw LaTeX',hidden:ctx.hidden,expression:v.slice(0,2000)})}
+           }
+           return {articles,math,hiddenTemplates,bodySlug,errors,raw};}
+          function sourceFindings(n){const result=[];let fence=null,block=null;const lines=n.body.split(/\r?\n/);for(let i=0;i<lines.length;i++){const line=lines[i].replace(/^\s*(?:>\s?)+/,'');const f=line.match(/^\s*(`{3,}|~{3,})/);if(f){if(!fence)fence=f[1][0];else if(fence===f[1][0])fence=null;continue}if(fence)continue;const l=line.replace(/`[^`\r\n]*`/g,'');const lineNo=n.lineBase+i+1;const add=(kind,expression,number=lineNo)=>result.push({kind,line:number,expression:expression.trim().slice(0,2000)});
+           if(/\\\$(?=\d)/.test(l)&&/(?<!\\)\$/.test(l))add('Escaped currency inside math or near math delimiter',l);
+           if(/\(\$\)/.test(l))add('Literal dollar sign in parentheses',l);
+           const marks=[...l.matchAll(/(?<!\\)\$\$/g)];if(!block&&marks.length===1){block={line:lineNo,opening:l,attached:l.trim()!=='$$'};continue}if(block&&marks.length){if(block.attached||l.trim()!=='$$')add('Multiline display math with attached delimiter',block.opening+' … '+l,block.line);block=null;continue}
+           if(!block&&marks.length===0){const single=[...l.matchAll(/(?<!\\)\$/g)];if(single.length%2===1)add('Possible unmatched inline dollar delimiter',l)}
+           }
+           if(block)result.push({kind:'Possible unclosed display math',line:block.line,expression:block.opening});
+           // Only simple array column specifications are checked; complex preambles and
+           // nested environments require the real renderer and are not guessed at.
+           const stripped=lines.map(l=>l.replace(/^\s*(?:>\s?)+/,'')).join('\n');
+           for(const m of stripped.matchAll(/\\begin\{array\}\{([lcr| ]+)\}([\s\S]*?)\\end\{array\}/g)){
+             if(/\\(?:begin|multicolumn)\b/.test(m[2]))continue;
+             const cols=(m[1].match(/[lcr]/g)||[]).length;
+             if(!cols)continue;
+             const rows=m[2].split(/\\\\(?:\[[^\]]*\])?/).filter(r=>r.replace(/\\hline|\\cline\{[^}]*\}/g,'').trim());
+             if(rows.some(r=>(r.match(/(?<!\\)&/g)||[]).length+1>cols))result.push({kind:'Possible array with too few declared columns',line:n.lineBase+stripped.slice(0,m.index).split('\n').length,expression:m[0].slice(0,2000)});
+           }return result;}
+          // Release groups are instructional units, not exam weightings. Original topic labels remain unchanged.
+          function unitFor(topic,course){const t=String(topic).toLowerCase();if(/binomial/.test(t))return 'Binomial Theorem';if(/combinator|combination|permutation|counting|factorial|pathway/.test(t))return 'Counting Methods';if(/probability/.test(t))return 'Probability';if(/set theory|sets and logic|logical reasoning/.test(t))return 'Sets and Logic';if(/exponential|logarith|growth and decay/.test(t))return 'Exponential and Logarithmic Functions';if(/polynomial/.test(t))return 'Polynomial Functions';if(/rational|radical/.test(t))return 'Rational and Radical Expressions and Functions';if(/sinusoidal|trigonomet/.test(t))return course==='Mathematics 30-1'?'Trigonometry and Sinusoidal Functions':'Sinusoidal and Trigonometric Functions';if(/transformation|relations and functions|composition|function properties|functions and operations|domain and range|patterns and sequences/.test(t))return 'Relations and Functions';return 'Other reviewed topics'}
+          // One shared grouping for questions belonging to both courses. Course grouping is intentionally not a certification of individual outcomes.
+          function commonUnit(topic){const u=unitFor(topic,'Mathematics 30-1');return u==='Trigonometry and Sinusoidal Functions'?'Trigonometric and Sinusoidal Functions':u}
+          function noteField(n,key){const m=read(n.file).match(/^---[ \t]*\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/);return m?.[1].match(new RegExp('^'+key+':[ \\t]*([^\\r\\n]*)','m'))?.[1]?.trim().replace(/^("|')(.*)\1$/,'$2')||''}
+          function routeOfUrl(url){const u=new URL(url);if(u.origin!==new URL(site).origin||!u.pathname.startsWith(prefix))throw Error('Wrong question URL origin or base: '+url);return decodeURIComponent(u.pathname.slice(prefix.length)).replace(/\.html$/i,'').replace(/\/index$/i,'').replace(/\/$/,'').toLowerCase()}
+          function fileIndex(dir){const map=new Map();function scan(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){const p=path.join(d,e.name);if(e.isDirectory())scan(p);else if(e.isFile()&&/\.html$/i.test(e.name)){const k=slash(path.relative(dir,p)).toLowerCase();if(!map.has(k))map.set(k,[]);map.get(k).push(p)}}}scan(dir);return map}
+          function children(node){return node?.children||[]}
+          function classHas(node,c){return Array.isArray(node?.properties?.className)&&node.properties.className.includes(c)}
+          function textOf(node){return node?.type==='text'?String(node.value||''):children(node).map(textOf).join('')}
+          function descendants(node,predicate,skipTemplate=true){const out=[];function walkNode(n){if(skipTemplate&&n.tagName==='template')return;if(predicate(n))out.push(n);for(const c of children(n))walkNode(c)}walkNode(node);return out}
+          function titleOfCallout(n){const title=descendants(n,c=>classHas(c,'callout-title-inner'))[0]||descendants(n,c=>classHas(c,'callout-title'))[0];return textOf(title).trim().toLowerCase()}
+          function solutionExists(article){const callouts=descendants(article,n=>classHas(n,'callout'));const visible=callouts.filter(c=>titleOfCallout(c)==='show solution'||(classHas(c,'qod-solution-source')&&titleOfCallout(c)==='solution'));return visible.some(c=>{const inner=descendants(c,n=>classHas(n,'callout-content'))[0];return inner&&(textOf(inner).trim()||descendants(inner,n=>['img','svg','table','math'].includes(n.tagName)||classHas(n,'katex')).length)})}
+          function gateTests(){const h='<html><body data-slug="math/x"><article><span class="katex-error" title="bad">x</span><template class="qod-hidden-solution-source"><span class="katex-error">y</span><p>\\frac{x}{y}</p></template></article></body></html>';const r=auditHtml(h);assert.equal(r.errors.length,2);assert.equal(r.errors[1].hidden,true);assert.equal(r.hiddenTemplates,1);assert.equal(r.raw.length,1);assert.equal(commonUnit('Permutations and Combinations'),'Counting Methods');assert.equal(commonUnit('Solving Exponential Equations Using Logarithms'),'Exponential and Logarithmic Functions');assert.equal(commonUnit('Set Theory and Probability'),'Probability');assert.equal(routeOfUrl(site+'math/a-b'),'math/a-b');assert.throws(()=>routeOfUrl('https://example.org/math/a-b'));console.log('PASS: full-bank audit regression checks and topic grouping.')}
+          async function gate(){gateTests();if(process.argv.includes('--test'))return;const {fromHtml}=await import('hast-util-from-html');const base=path.resolve('content/Math'),pub=path.resolve('public');const notes=walk(base).map(f=>parseNote(f,base)).filter(n=>n?.published);assert(notes.length>=1000,'Unexpectedly small published QOD inventory');const routes=notes.map(route),byRoute=new Map(notes.map((n,i)=>[routes[i],n]));assert.equal(byRoute.size,notes.length,'Duplicate source routes');const files=fileIndex(pub);const results=new Map(),errors=[],warnings=[];let checked=0,hidden=0,raw=0,parseErrors=0,missing=0,missingHidden=0;const sourceWarnings=notes.reduce((sum,n)=>sum+sourceFindings(n).length,0);
+           for(const n of notes){const r=route(n),choices=[...new Set([...(files.get(r+'.html')||[]),...(files.get(r+'/index.html')||[])])];let found=null;for(const file of choices){const html=read(file),a=auditHtml(html);if(a.articles&&String(a.bodySlug).toLowerCase().replace(/\/index$/,'')===r){found={a,html,file};break}}if(!found){missing++;errors.push(`${r}: built question article missing or wrong identity`);continue}checked++;const {a,html}=found;hidden+=a.hiddenTemplates;parseErrors+=a.errors.length;raw+=a.raw.length;if(n.hidden&&!a.hiddenTemplates){missingHidden++;errors.push(`${r}: expected hidden solution template missing`)}for(const e of a.errors)errors.push(`${r}${e.hidden?' (hidden solution)':''}: ${e.title||e.expression}`);for(const e of a.raw)errors.push(`${r}${e.hidden?' (hidden solution)':''}: possible unrendered TeX: ${e.expression.slice(0,200)}`);results.set(r,{file:found.file,hiddenTemplates:a.hiddenTemplates});}
+           const mathSummary=`QOD LaTeX gate: ${checked}/${notes.length} articles; ${parseErrors} KaTeX errors; ${raw} raw-TeX findings; ${missing} unavailable; ${hidden} hidden templates checked; ${missingHidden} missing hidden templates; ${sourceWarnings} heuristic source warnings (report only).`;console.log(mathSummary);if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Full-bank LaTeX quality gate\n\n'+mathSummary+'\n\n'+errors.map(x=>'- '+x.replace(/[\r\n]/g,' ')).join('\n')+'\n');if(errors.length)throw Error('Full-bank LaTeX quality gate failed:\n'+errors.slice(0,80).join('\n'));
+           const catalogPath=path.join(pub,'static','diploma-preparation','questions.json');const data=JSON.parse(read(catalogPath));assert(data.schemaVersion===4&&Array.isArray(data.questions),'Unexpected generated diploma catalogue');const ids=new Set(),urls=new Set(),ready=[],excluded={notReady:0,hidden:0,noVisibleSolution:0};for(const q of data.questions){assert(!ids.has(q.id)&&!urls.has(q.url),'Duplicate catalogue ID or URL');ids.add(q.id);urls.add(q.url);const r=routeOfUrl(q.url),n=byRoute.get(r);assert(n&&results.has(r),'Catalogue route has no published QOD: '+q.title);assert.equal(noteField(n,'diploma_eligible'),'true','Catalogue includes ineligible source: '+q.title);if(noteField(n,'diploma_ready')!=='true'){excluded.notReady++;warnings.push(`${q.title}: not marked diploma_ready`);continue}if(n.hidden||results.get(r).hiddenTemplates){excluded.hidden++;warnings.push(`${q.title}: classroom solution hidden`);continue}const tree=fromHtml(read(results.get(r).file),{fragment:false});const article=descendants(tree,n=>n.tagName==='article')[0];if(!article||!solutionExists(article)){excluded.noVisibleSolution++;warnings.push(`${q.title}: no nonempty visible Show solution callout`);continue}assert(q.courses.some(c=>['Mathematics 30-1','Mathematics 30-2'].includes(c)),'No valid course for '+q.title);const unit=commonUnit(q.topic);if(unit==='Other reviewed topics')warnings.push(`${q.title}: unclassified curriculum unit (${q.topic})`);const cleanLinks=links=>Array.isArray(links)?links.filter(l=>{try{const ok=byRoute.has(routeOfUrl(l.url));if(!ok)warnings.push(`${q.title}: removed broken relationship link ${l.title}`);return ok}catch{return false}}):[];ready.push({...q,unit,reviewFirst:cleanLinks(q.reviewFirst),exploreAlso:cleanLinks(q.exploreAlso),buildToward:cleanLinks(q.buildToward)})}
+           const counts={};for(const c of ['Mathematics 30-1','Mathematics 30-2']){counts[c]=ready.filter(q=>q.courses.includes(c)).length;assert(counts[c]>=25,'Fewer than 25 reviewed practice questions for '+c)}const info=`Student-release catalogue: ${ready.length}/${data.questions.length} eligible questions accepted; Math 30-1: ${counts['Mathematics 30-1']}; Math 30-2: ${counts['Mathematics 30-2']}; exclusions: ${JSON.stringify(excluded)}.`;console.log(info);for(const w of warnings)console.log(w);if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'\n## Diploma Preparation student-release catalogue\n\n'+info+'\n\n'+warnings.map(x=>'- '+x.replace(/[\r\n]/g,' ')).join('\n')+'\n');fs.writeFileSync(catalogPath,JSON.stringify({schemaVersion:5,releaseVerified:true,questions:ready}), 'utf8');console.log('PASS: full-bank LaTeX gate and reviewed student catalogue.');}
+          gate().catch(e=>{console.error(e.stack||e);process.exitCode=1});
+          CHC_QOD_STUDENT_RELEASE_GATE
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
