@@ -4,3 +4,6 @@
 .osc-diploma-countdown[data-stage=blue]{--count-accent:#497ca8}.osc-diploma-countdown[data-stage=gold]{--count-accent:#b38a40}.osc-diploma-countdown[data-stage=orange]{--count-accent:#bd713d}.osc-diploma-countdown[data-stage=red]{--count-accent:#b94c48}
 .osc-countdown-title{font-size:.85rem}.osc-countdown-clock{font-size:1.3rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:normal;max-width:100%;overflow-wrap:break-word}.osc-countdown-date,.osc-countdown-message{font-size:.8rem;opacity:.85}.osc-countdown-message:empty{display:none}.osc-countdown-date{flex-basis:100%}.osc-diploma-countdown[data-osc-countdown=home],.osc-diploma-countdown[data-osc-countdown=prep]{display:flex;flex-direction:column;align-items:center;text-align:center;padding:1.2rem;gap:.6rem}.osc-diploma-countdown[data-osc-countdown=home] .osc-countdown-clock,.osc-diploma-countdown[data-osc-countdown=prep] .osc-countdown-clock{font-size:clamp(1.6rem,5vw,2.7rem)}.osc-diploma-countdown[data-osc-countdown=projection]{font-size:1rem}.osc-diploma-countdown a{color:var(--secondary,#175c7f)}
 @media print{.osc-diploma-countdown{display:none!important}}
+
+/* Keep the relocated QOD banner full-width in the Quartz header. */
+.osc-diploma-countdown[data-osc-countdown=qod]{width:100%;margin:0 0 .9rem;flex-basis:100%}

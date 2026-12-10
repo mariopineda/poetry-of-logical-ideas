@@ -8,15 +8,17 @@
   const courseName = c => 'Math ' + c;
   const stages = [[30,'green','Build your confidence, one question at a time.'],[14,'blue','Consistency is the key to success.'],[6,'gold','Make every practice session count.'],[1,'orange','Stay focused. You\'re almost there.'],[-1,'red','Today is the day. Trust your preparation.']];
   function formatRemaining(ms) {
-    const m = Math.max(0, Math.floor(ms / 60000));
-    const days = Math.floor(m / 1440);
-    const hours = Math.floor(m / 60) % 24;
-    const minutes = m % 60;
+    const total = Math.max(0, Math.ceil(ms / 1000));
+    const days = Math.floor(total / 86400);
+    const hours = Math.floor(total / 3600) % 24;
+    const minutes = Math.floor(total / 60) % 60;
+    const seconds = total % 60;
     const parts = [];
     if (days) parts.push(`${days} ${days === 1 ? 'day' : 'days'}`);
     if (hours) parts.push(`${hours} ${hours === 1 ? 'hour' : 'hours'}`);
     if (minutes) parts.push(`${minutes} min`);
-    if (!parts.length) return 'Less than 1 min';
+    // Keep seconds visible even at zero so every tick is apparent.
+    parts.push(`${seconds} sec`);
     if (parts.length === 1) return parts[0];
     return parts.slice(0, -1).join(', ') + ' and ' + parts.at(-1);
   }
@@ -42,15 +44,29 @@
       el.append(title,clock,message,date);
       if(kind==='home'){const link=document.createElement('a');link.href=base+'diploma-preparation/';link.textContent='Practise for your diploma →';el.append(link);}
     }
-    el.querySelector('.osc-countdown-title').textContent=courses.map(courseName).join(' & ')+' Diploma Countdown';
-    el.querySelector('.osc-countdown-clock').textContent=formatRemaining(left);
-    el.querySelector('.osc-countdown-message').textContent=config.messages?stage[2]:'';
-    el.querySelector('.osc-countdown-date').textContent=new Intl.DateTimeFormat('en-CA',{dateStyle:'long',timeStyle:'short',timeZone:'UTC'}).format(target-6*3600000)+' · Alberta Time (ABT)';
+    const updateText = (selector, value) => {
+      const node = el.querySelector(selector);
+      if (node.textContent !== value) node.textContent = value;
+    };
+    updateText('.osc-countdown-title', courses.map(courseName).join(' & ')+' Diploma Countdown');
+    updateText('.osc-countdown-clock', formatRemaining(left));
+    updateText('.osc-countdown-message', config.messages?stage[2]:'');
+    if (!el.querySelector('.osc-countdown-date').textContent) {
+      updateText('.osc-countdown-date', new Intl.DateTimeFormat('en-CA',{dateStyle:'long',timeStyle:'short',timeZone:'UTC'}).format(target-6*3600000)+' · Alberta Time (ABT)');
+    }
     el.hidden=false;
   }
   function sync() {
     if(!config)return;
-    const original=document.querySelector('article [data-osc-countdown="qod"]') || document.querySelector('[data-osc-countdown="qod"]');
+    // Quartz renders the article title outside the Markdown body. Move the
+    // existing mount, not a clone, immediately before the actual page title.
+    const original = [...document.querySelectorAll('[data-osc-countdown="qod"]')]
+      .find(el => !el.closest('dialog.qod-present-dialog'));
+    const heading = [...document.querySelectorAll('h1.article-title, .article-title')]
+      .find(el => !el.closest('dialog, .popover'));
+    if (original && heading && original.nextElementSibling !== heading) {
+      heading.before(original);
+    }
     const sheet=document.querySelector('dialog.qod-present-dialog[open] .qod-present-sheet');
     if(sheet && original && !sheet.querySelector('[data-osc-countdown="projection"]')) {
       const el=document.createElement('aside');el.className='osc-diploma-countdown';el.dataset.oscCountdown='projection';el.dataset.courses=original.dataset.courses;el.hidden=true;sheet.prepend(el);
