@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url';
 const site='https://mariopineda.github.io/poetry-of-logical-ideas/';
 const sitePath=new URL(site).pathname;
 const retired=['content/QOD.md','content/Math/index.md'];
-const legacy=new Set(['qod','math','math/index','math/qod browser','qod browser']);
+const legacy=new Set(['qod','qod/index','math','math/index','math/qod browser','math/qod browser/index','qod browser','qod browser/index']);
 const normalize=s=>{try{return decodeURIComponent(s).replace(/\\/g,'/').replace(/^\/+|\/+$/g,'').replace(/\.(md|html|base)$/i,'').replace(/-/g,' ').toLowerCase()}catch{return ''}};
 const isWiki=s=>legacy.has(normalize(s.split('#')[0].trim().replace(/^\.\//,'')))||normalize(s)==='qod practice questions';
 function siteUrl(href,source){try{const u=new URL(href,new URL(source,site));return u.origin===new URL(site).origin&&u.pathname.startsWith(sitePath)?u:null}catch{return null}}
@@ -43,13 +43,83 @@ function test(){
   assert(!isOldHref('./Math/QOD-Map','index.html'));assert(!isOldHref('../Math/Combinatorics/QOD-1','index.html'));
   assert.equal(replaceMarkdown('[[Math/index|Browse all QODs]] · [[Math/QOD Map|View Learning Path]]','Math/Combinatorics/index.md'),'[[Math/QOD Map|View Learning Path]]');
   assert.equal(replaceMarkdown('[[QOD|Old]] and [[Math/Algebra/QOD 1]]','index.md'),wiki+' and [[Math/Algebra/QOD 1]]');
-  console.log('PASS: exact-route and Markdown regression tests.');
+  assert(isOldHref('/poetry-of-logical-ideas/QOD/index.html','index.html'));
+  const a={route:'Math/QOD-Map.html',interactive:true},b={route:'Math/QOD-Map/index.html',interactive:false};
+  assert.equal(selectMap('./Math/QOD-Map',[a,b]).route,a.route);
+  assert.equal(selectMap('./Math/QOD-Map',[b,a]).href,sitePath+'Math/QOD-Map.html');
+  assert.equal(selectMap('./Math/QOD-Map',[a]).repair,false);
+  assert.equal(selectMap('./Math/QOD-Map/',[a,b]).repair,true);
+  assert.equal(selectMap('./Math/QOD-Map/',[a,{...b,interactive:true}]).route,b.route);
+  assert.equal(selectMap('./math/qod-map',[a,b]).href,sitePath+'Math/QOD-Map.html');
+  assert.throws(()=>selectMap('./Math/QOD-Map',[{...a,interactive:false},b]));
+  assert.throws(()=>selectMap('./Math/QOD-Map/Extra',[a,b]));
+  assert(mapMarkup('<select id="qod-map-course-filter"></select><select id="qod-map-topic-filter"></select>'));
+  assert(!mapMarkup('<meta http-equiv="refresh" content="0; url=QOD-Map.html">'));
+  const fakeCard={tagName:'a',children:[{tagName:'strong',children:[{type:'text',value:'Learning Path'}]}]};
+  assert(isCard(fakeCard,'Learning Path'));assert(!isCard(fakeCard,'Diploma Preparation'));
+  const fixture='<a class="internal" href="./Math/QOD-Map/">card</a>';
+  assert.equal(updateCardHref(fixture,{position:{start:{offset:0},end:{offset:fixture.length}}},sitePath+'Math/QOD-Map.html'),'<a class="internal" href="'+sitePath+'Math/QOD-Map.html">card</a>');
+  console.log('PASS: exact-route, duplicate-output, interactive-page, card-link and Markdown regression tests.');
 }
 const escapeAttr=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 function walkNodes(node,fn){fn(node);for(const child of node.children??[])walkNodes(child,fn);}
 function isPage(p){return /\.html$/i.test(p)}
 function rel(p){return slash(path.relative('public',p))}
-function pageRoute(p){return p.replace(/index\.html$/i,'').replace(/\.html$/i,'');}
+// CHC-STUDENT-HOME-V1.4.1: resolve the actual rendered card, not a file count.
+function mapRoute(p){return /^math\/qod-map(?:\.html|\/index\.html)$/i.test(p)}
+function publicRoute(href,source='index.html'){
+  const u=siteUrl(href,source);if(!u)return null;
+  try{return decodeURIComponent(u.pathname.slice(sitePath.length))}catch{return null}
+}
+function routeFiles(route){
+  if(route===null)return [];
+  if(route.endsWith('/'))return [route+'index.html'];
+  if(/\.html$/i.test(route))return [route];
+  return [route+'.html',route+'/index.html'];
+}
+function mapMarkup(s){return /\bid\s*=\s*(["'])qod-map-course-filter\1/i.test(s)&&/\bid\s*=\s*(["'])qod-map-topic-filter\1/i.test(s)}
+function selectMap(href,candidates){
+  const route=publicRoute(href);
+  assert(route!==null&&/^math\/qod-map(?:\.html|\/index\.html|\/)?$/i.test(route),'Unexpected Learning Path card URL: '+href);
+  const files=routeFiles(route);
+  // Prefer exactly the URL's spelling and file shape. Quartz may emit both a
+  // content page and an index/alias. Never choose a redirect or case-fold blindly.
+  const matches=files.flatMap(f=>candidates.filter(c=>c.route===f&&c.interactive));
+  if(matches.length){
+    const chosen=matches[0];
+    // If both clean-URL spellings exist, use an explicit file URL so Pages
+    // cannot choose a competing directory index or alias.
+    if(files.filter(f=>candidates.some(c=>c.route===f)).length>1)return {route:chosen.route,href:sitePath+chosen.route.split('/').map(encodeURIComponent).join('/'),repair:true};
+    return {route:chosen.route,href:siteUrl(href,'index.html').pathname,repair:false};
+  }
+  const actual=candidates.filter(c=>c.interactive);
+  // If the card points at an alias or obsolete casing, use a proven interactive
+  // page. Prefer the canonical source spelling when multiple copies exist.
+  const canonical=actual.find(c=>c.route==='Math/QOD-Map.html')||actual.find(c=>c.route==='Math/QOD-Map/index.html');
+  const selected=canonical||(actual.length===1?actual[0]:null);
+  assert(selected,'Cannot identify interactive Learning Path for '+href+'; emitted: '+JSON.stringify(candidates));
+  return {route:selected.route,href:sitePath+selected.route.split('/').map(encodeURIComponent).join('/'),repair:true};
+}
+function nodeText(n){return n.type==='text'?(n.value??''):(n.children??[]).map(nodeText).join('')}
+function homeLinks(tree){const links=[];walkNodes(tree,n=>{if(n.tagName==='a')links.push(n)});return links}
+function isCard(n,title){return (n.children??[]).some(c=>c.tagName==='strong'&&nodeText(c).trim()===title)}
+function verifyCards(tree){
+  const links=homeLinks(tree), diploma=links.filter(n=>isCard(n,'Diploma Preparation')), map=links.filter(n=>isCard(n,'Learning Path'));
+  assert.equal(diploma.length,1,'Expected exactly one Diploma Preparation card');
+  assert.equal(map.length,1,'Expected exactly one Learning Path card');
+  assert.equal(siteUrl(String(diploma[0].properties?.href??''),'index.html')?.pathname,sitePath+'static/diploma-preparation/','Diploma card does not resolve to application');
+  return map[0];
+}
+function updateCardHref(s,n,dest){
+  const start=n.position?.start?.offset,end=n.position?.end?.offset;
+  assert(Number.isInteger(start)&&Number.isInteger(end)&&end>start,'Missing Learning Path card source position');
+  const raw=s.slice(start,end),opening=raw.match(/^<a\b[^>]*>/i)?.[0];
+  assert(opening,'Unexpected Learning Path card markup');
+  const rx=/\bhref\s*=\s*(["'])(.*?)\1/i;
+  assert(rx.test(opening),'Learning Path card href missing');
+  const next=opening.replace(rx,()=> 'href="'+escapeAttr(dest)+'"');
+  return s.slice(0,start)+next+raw.slice(opening.length)+s.slice(end);
+}
 function redirect(dest){return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0; url='+escapeAttr(dest)+'"><title>Learning Path</title></head><body><p>This practice catalogue has been retired. <a href="'+escapeAttr(dest)+'">Continue to the Learning Path</a>.</p></body></html>\n'}
 async function finalize(){
   // The actual installed Quartz HTML parser supplies exact source offsets. Do not
@@ -57,13 +127,17 @@ async function finalize(){
   const {fromHtml}=await import('hast-util-from-html');
   assert(fs.existsSync('public/index.html'),'Quartz output missing');
   const all=walk('public');const html=all.filter(isPage);assert(html.length>100,'Incomplete production build');
-  const map=html.filter(f=>/^math\/qod-map(?:\.html|\/index\.html)$/i.test(rel(f)));assert.equal(map.length,1,'Expected one built Learning Path');
-  const destination=sitePath+pageRoute(rel(map[0]));
+  const candidates=html.filter(f=>mapRoute(rel(f))).map(f=>({route:rel(f),interactive:mapMarkup(read(f))}));
+  assert(candidates.length,'No Learning Path output found');
   assert(fs.existsSync('public/static/diploma-preparation/index.html'),'Built Diploma Preparation missing');
-  const home=read('public/index.html');let links=[];walkNodes(fromHtml(home,{fragment:false}),n=>{if(n.tagName==='a')links.push(n.properties?.href??'')});
+  let home=read('public/index.html');
   assert(home.includes('Diploma Preparation')&&home.includes('Learning Path')&&!home.includes('Strengthen your mathematical skills'),'Wrong homepage');
-  assert(links.some(h=>siteUrl(h,'index.html')?.pathname===sitePath+'static/diploma-preparation/'),'Diploma card does not resolve to application');
-  assert(links.some(h=>{const u=siteUrl(h,'index.html');return u&&normalize(u.pathname.slice(sitePath.length))===normalize(pageRoute(rel(map[0])))}),'Learning Path card missing');
+  let card=verifyCards(fromHtml(home,{fragment:false}));
+  const selected=selectMap(String(card.properties?.href??''),candidates);
+  const destination=selected.href;
+  if(selected.repair){home=updateCardHref(home,card,destination);write('public/index.html',home);card=verifyCards(fromHtml(home,{fragment:false}));}
+  assert(routeFiles(publicRoute(String(card.properties?.href??''))).includes(selected.route),'Learning Path card does not resolve to verified interactive page');
+  console.log('Learning Path outputs: '+JSON.stringify(candidates)+'; verified destination: '+destination);
   // Keep old bookmarks working without exposing the old catalogue. Replace the actual
   // emitted files, then add compatibility spellings only where not already present.
   let redirects=0;for(const f of html){if(legacy.has(normalize(rel(f)))){write(f,redirect(destination));redirects++;}}
