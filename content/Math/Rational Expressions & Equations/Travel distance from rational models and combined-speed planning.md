@@ -71,10 +71,13 @@ Determine **all non-permissible values** of $x$ in these original expressions. E
 > No excluded value becomes valid after cancellation, because the **original** expression would still involve division by zero.
 >
 > **(b)** Factor before cancelling:
-> $$\begin{aligned}
+>
+> $$
+> \begin{aligned}
 > d(x)&=\frac{3x(x+5)}{x}\cdot\frac{4(x-3)}{(x+5)(x-3)}\\
 > &=\boxed{12\text{ km}},\qquad x\ne0,-5,3.
-> \end{aligned}$$
+> \end{aligned}
+> $$
 >
 > **(c)** Since $x$ is a physical speed, $x>0$. The time equation is
 > $$\frac6x+\frac{30}{x+10}=2.$$

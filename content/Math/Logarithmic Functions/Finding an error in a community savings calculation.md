@@ -44,7 +44,7 @@ aliases: []
 used_in: []
 ---
 
-A community garden has $\$4800$ in a reserve account earning $3.1\%$ annually, compounded once per year. The goal is $\$7500$, with no further deposits. A volunteer writes:
+A community garden has $4800\text{ dollars}$ in a reserve account earning $3.1\%$ annually, compounded once per year. The goal is $7500\text{ dollars}$, with no further deposits. A volunteer writes:
 
 $$7500=4800(1.031)^n$$
 $$7500/4800=(1.031)^n$$

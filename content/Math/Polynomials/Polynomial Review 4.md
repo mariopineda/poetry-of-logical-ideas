@@ -49,40 +49,42 @@ used_in: []
 >
 > ### 1A.
 >
-> \[
+> $$
 > \begin{array}{cl}
 > & (9a+4)+(2a+2)+(a-4) \\
 > = & 9a+4+2a+2+a-4 \\
 > = & 12a + 2
 > \end{array}
-> \]
+> $$
 >
 > ### 1B.
 >
-> \[
+> $$
 > \begin{array}{rcl}
 > 12a+2 & = & 38 \\
 > 12a & = & 36 \\
 > a & = & 36 \div 12 \\
 > a & = & 3
 > \end{array}
-> \]
+> $$
 >
 > ### 2.
 >
 > The length of the third side is the perimeter minus the length of the two other sides of the triangle.
-> \[
+>
+> $$
 > \begin{array}{cl}
 > & 13b^2+3b+2-(2b+1)-(3b-1) \\
 > = & 13b^2+3b+2-2b-1-3b+1 \\
 > = & 13b^2-2b+2
 > \end{array}
-> \]
+> $$
 >
 > ### 3.
 >
 > If $x = AB = AC$, then $x+x+b+1=3b+5$. Solve for $x$.
-> \[
+>
+> $$
 > \begin{array}{rcl}
 > x+x+b+1 & = & 3b+5 \\
 > 2x+b+1 & = & 3b+5 \\
@@ -91,7 +93,8 @@ used_in: []
 > x & = & \frac{2b+4}{2} \\
 > x & = & b+2
 > \end{array}
-> \]
+> $$
+>
 > Hence $AB = b+2$.
 >
 

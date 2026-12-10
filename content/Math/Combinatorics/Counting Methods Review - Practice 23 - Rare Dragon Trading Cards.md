@@ -54,10 +54,12 @@ How many hands contain **at least two dragon cards**?
 >
 > A valid hand has either exactly two dragon cards or all three. The cases are disjoint:
 >
-> $$\begin{aligned}
+> $$
+> \begin{aligned}
 > \text{Exactly 2 dragons: }&\binom32\binom93=252,\\
 > \text{Exactly 3 dragons: }&\binom33\binom92=36.
-> \end{aligned}$$
+> \end{aligned}
+> $$
 >
 > Therefore,
 >

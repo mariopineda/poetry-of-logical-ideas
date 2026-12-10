@@ -52,9 +52,11 @@ How many different ensembles can be chosen? The two positions for the same instr
 >
 > Use combinations for interchangeable instrument roles and multiply across categories:
 >
-> $$\binom31\binom72\binom41\binom62
+> $$
+> \binom31\binom72\binom41\binom62
 > =3\cdot21\cdot4\cdot15
-> =\boxed{3\,780}.$$
+> =\boxed{3\,780}.
+> $$
 
 > [!abstract] Review First
 > - [[Math/Combinatorics/Combinations - Practice 8 - Trail Mix Ingredients|Combinations - Practice 8 - Trail Mix Ingredients]]

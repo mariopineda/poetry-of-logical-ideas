@@ -53,8 +53,10 @@ $$
 4.
 
 $$
-\int_0^1 \frac{1}{x^2+1} \, dx$ where $\displaystyle \int \frac{1}{x^2+1} \, dx = \tan^{-1} x + C
+\int_0^1 \frac{1}{x^2+1} \, dx
 $$
+
+where $\displaystyle \int \frac{1}{x^2+1} \, dx = \tan^{-1} x + C$.
 
 ![[Page Break]]
 

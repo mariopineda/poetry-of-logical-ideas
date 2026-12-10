@@ -77,14 +77,14 @@ D. If the balance is paid in full at the end of year 5, calculate total interest
 > 
 > **Step 2 — Recover the principal.** The year-one amount is $P(1.08)=2160$, so
 > 
-> $$P=\frac{2160}{1.08}=\boxed{\$2000}.$$
+> $$P=\frac{2160}{1.08}=\boxed{2000\text{ dollars}}.$$
 > 
 > **Step 3 — Write the model and evaluate year five.**
 > 
-> $$A(t)=2000(1.08)^t,\qquad A(5)=2000(1.08)^5\approx\$2938.66.$$
+> $$A(t)=2000(1.08)^t,\qquad A(5)=2000(1.08)^5\approx2938.66\text{ dollars}.$$
 > 
 > **Step 4 — Find interest paid.** Interest is the final balance **minus** the amount originally borrowed:
 > 
-> $$I=A(5)-P=2938.66-2000=\boxed{\$938.66}.$$
+> $$I=A(5)-P=2938.66-2000=\boxed{938.66\text{ dollars}}.$$
 > 
 > **Reasoning:** Each year's interest is added to the amount already owed, which is why the increase gets larger each year.

@@ -72,10 +72,10 @@ B. How much interest accumulates after two years?
 > 
 > **Step 2 — Find the balance after two years.**
 > 
-> $$A(2)=425(1.048)^2=425(1.098304)=\$466.7792\approx\$466.78.$$
+> $$A(2)=425(1.048)^2=425(1.098304)=466.7792\text{ dollars}\approx466.78\text{ dollars}.$$
 > 
 > **Step 3 — Separate balance from interest.** The account contains the original deposit **plus** interest. Subtract the deposit:
 > 
-> $$I=466.78-425=\boxed{\$41.78}.$$
+> $$I=466.78-425=\boxed{41.78\text{ dollars}}.$$
 > 
-> **Check by year:** The first year's interest is $425(0.048)=\$20.40$. In the second year interest is earned on $\$445.40$, so the second year's interest is slightly greater.
+> **Check by year:** The first year's interest is $425(0.048)=20.40\text{ dollars}$. In the second year interest is earned on $445.40\text{ dollars}$, so the second year's interest is slightly greater.

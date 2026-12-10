@@ -56,12 +56,14 @@ Fill the entire grid, determine the values of **X** and **Y**, and show how the 
 > [!example]- Show solution
 > From row 1 and its region restrictions, $X=3$. Column and region elimination then gives row 2 as $(3,4,1,2)$ and row 3 as $(4,1,2,3)$, so $Y=1$. The completed grid is
 >
-> $$\begin{pmatrix}
+> $$
+> \begin{pmatrix}
 > 1&2&3&4\\
 > 3&4&1&2\\
 > 4&1&2&3\\
 > 2&3&4&1
-> \end{pmatrix}.$$
+> \end{pmatrix}.
+> $$
 >
 > Thus $\boxed{X=3}$ (row 1, column 3) and $\boxed{Y=1}$ (row 3, column 2). Every row, column and outlined four-cell region contains exactly the four required digits. An exhaustive check of all row permutations satisfying the given clues and the region constraints yields exactly one completion.
 

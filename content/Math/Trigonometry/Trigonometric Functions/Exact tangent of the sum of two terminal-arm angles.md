@@ -53,13 +53,15 @@ A line from the origin through $(-3,-2)$ forms angle $\alpha$ in standard positi
 >
 > Angle $\alpha$ lies in quadrant III and $\beta$ in quadrant IV, so these signs are consistent. Use the **tangent sum identity**:
 >
-> $$\begin{aligned}
+> $$
+> \begin{aligned}
 > \tan(\alpha+\beta)
 > &=\frac{\tan\alpha+\tan\beta}{1-\tan\alpha\tan\beta}\\
 > &=\frac{\frac23-\frac14}{1-\left(\frac23\right)\left(-\frac14\right)}\\
 > &=\frac{\frac5{12}}{1+\frac16}\\
 > &=\frac{\frac5{12}}{\frac76}=\boxed{\frac5{14}}.
-> \end{aligned}$$
+> \end{aligned}
+> $$
 >
 > The denominator is nonzero, so the identity is permissible.
 

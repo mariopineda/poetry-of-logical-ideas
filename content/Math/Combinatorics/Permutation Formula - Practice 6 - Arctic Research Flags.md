@@ -70,11 +70,13 @@ How many signals use **at most three flags**, but at least one?
 >
 > Use 5, 6 or 7 flags and **add the disjoint cases**:
 >
-> $$\begin{aligned}
+> $$
+> \begin{aligned}
 > {}_7P_5+{}_7P_6+{}_7P_7
 > &=2520+5040+5040\\
 > &=\boxed{12\,600}.
-> \end{aligned}$$
+> \end{aligned}
+> $$
 >
 > ### C.
 >

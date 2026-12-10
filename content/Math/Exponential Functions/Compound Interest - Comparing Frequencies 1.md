@@ -69,14 +69,14 @@ A student receives a \$1600 achievement award and plans to leave it untouched fo
 > 
 > **Step 2 — Evaluate Plan A (annual compounding).** Here $P=1600$, $r=0.065$, $m=1$, $t=2$:
 > 
-> $$A_A=1600(1.065)^2=\$1814.76.$$
+> $$A_A=1600(1.065)^2=1814.76\text{ dollars}.$$
 > 
 > **Step 3 — Evaluate Plan B (monthly compounding).** Here $r=0.062$, $m=12$, and there are $24$ monthly periods:
 > 
-> $$A_B=1600\left(1+\frac{0.062}{12}\right)^{24}\approx\$1810.65.$$
+> $$A_B=1600\left(1+\frac{0.062}{12}\right)^{24}\approx1810.65\text{ dollars}.$$
 > 
 > **Step 4 — Compare the final amounts.**
 > 
-> $$A_A-A_B=1814.76-1810.65=\boxed{\$4.11}.$$
+> $$A_A-A_B=1814.76-1810.65=\boxed{4.11\text{ dollars}}.$$
 > 
-> **Conclusion:** Plan A gives approximately $\$4.11$ more. Monthly compounding is more frequent, but Plan B has a sufficiently lower quoted annual interest rate to make its final balance smaller.
+> **Conclusion:** Plan A gives approximately $4.11\text{ dollars}$ more. Monthly compounding is more frequent, but Plan B has a sufficiently lower quoted annual interest rate to make its final balance smaller.

@@ -44,7 +44,7 @@ aliases: []
 used_in: []
 ---
 
-A borrower has an unpaid balance of $\$2750$. Assume an illustrative annual nominal rate of $21.6\%$ compounded monthly, no fees, payments or new purchases. The model is
+A borrower has an unpaid balance of $2750\text{ dollars}$. Assume an illustrative annual nominal rate of $21.6\%$ compounded monthly, no fees, payments or new purchases. The model is
 
 $$A=2750\left(1+\frac{0.216}{12}\right)^n,$$
 

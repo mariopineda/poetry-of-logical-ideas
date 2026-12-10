@@ -40,13 +40,17 @@ Given the y-value, algebraically determine the corresponding x-value for the fol
 1.
 
 $$
-3x+1=4y$ for $y=4
+3x+1=4y
 $$
+
+for $y=4$.
 2.
 
 $$
--\frac{3}{5}x+2y-1=0$ for $y=5
+-\frac{3}{5}x+2y-1=0
 $$
+
+for $y=5$.
 
 ## Solution
 

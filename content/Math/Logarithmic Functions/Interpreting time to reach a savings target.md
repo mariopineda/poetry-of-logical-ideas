@@ -43,7 +43,7 @@ aliases: []
 used_in: []
 ---
 
-A neighbourhood solar-energy cooperative sets aside $\$4200$ in a reserve. Assume its balance grows by $4.5\%$ annually without contributions or withdrawals. The real-valued model for time $t$ in years needed to reach balance $A$ is
+A neighbourhood solar-energy cooperative sets aside $4200\text{ dollars}$ in a reserve. Assume its balance grows by $4.5\%$ annually without contributions or withdrawals. The real-valued model for time $t$ in years needed to reach balance $A$ is
 
 $$t=\frac{\log(A/4200)}{\log1.045}.$$
 
@@ -53,7 +53,7 @@ The contextual part of its graph appears below.
 
 (a) State the intercepts, contextual domain and range, and whether the function increases or decreases.
 
-(b) Find the modelled time to reach $\$13000$, to the nearest year.
+(b) Find the modelled time to reach $13000\text{ dollars}$, to the nearest year.
 
 (c) Find the modelled doubling time, to the nearest tenth of a year.
 

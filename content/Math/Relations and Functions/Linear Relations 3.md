@@ -40,13 +40,17 @@ Given the x-value, algebraically determine the corresponding y-value for the fol
 1.
 
 $$
-y=3x-\frac{1}{2}$ for $x=2
+y=3x-\frac{1}{2}
 $$
+
+for $x=2$.
 2.
 
 $$
-8x+2y-10=0$ for $x=-\frac{3}{4}
+8x+2y-10=0
 $$
+
+for $x=-\frac{3}{4}$.
 
 ## Solution
 

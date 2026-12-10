@@ -41,8 +41,7 @@ Solve $\frac{2x-1}{x} - \frac{x+1}{x+4} = \frac{5x+8}{x^2+4x}$
 
 > [!example]- Show solution
 >
-> The original denominators require $x
-e0,-4$. Multiply every term by the LCD $x(x+4)$:
+> The original denominators require $x\ne0,-4$. Multiply every term by the LCD $x(x+4)$:
 >
 > $$
 > \begin{aligned}

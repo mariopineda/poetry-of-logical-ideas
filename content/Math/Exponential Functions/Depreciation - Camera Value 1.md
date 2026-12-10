@@ -68,7 +68,7 @@ C. Identify the calendar year.
 >
 > **A. Interpret the annual factor.** The base $0.88$ represents $88\%$ of value retained each year, which is $\boxed{12\%}$ annual depreciation.
 > 
-> **B. Find when the value reaches $\$1800$.**
+> **B. Find when the value reaches $1800\text{ dollars}$.**
 > 
 > $$1800=3600(0.88)^t\implies0.5=(0.88)^t.$$
 > 

@@ -79,7 +79,7 @@ C. Determine percentage loss per year, to nearest whole percent.
 > 
 > **B. Estimate the price when new.** The fitted $y$-intercept is the prediction for $t=0$:
 > 
-> $$P(0)=a\,b^0=a\approx\boxed{\$3,644}.$$
+> $$P(0)=a\,b^0=a\approx\boxed{3\,644\text{ dollars}}.$$
 > 
 > **C. Estimate annual depreciation.** The remaining fraction each year is $b$, so the annual percentage lost is
 > 

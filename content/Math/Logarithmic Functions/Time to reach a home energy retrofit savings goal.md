@@ -44,7 +44,7 @@ aliases: []
 used_in: []
 ---
 
-A household places $\$18500$ in an account paying $4.2\%$ per year, compounded annually. The family wants $\$32000$ for an energy-efficiency retrofit and makes no further deposits.
+A household places $18500\text{ dollars}$ in an account paying $4.2\%$ per year, compounded annually. The family wants $32000\text{ dollars}$ for an energy-efficiency retrofit and makes no further deposits.
 
 Using $A=P(1+i)^n$, solve algebraically for the modelled time to reach the target, to the nearest year. Also identify the first whole annual crediting period that meets the target.
 

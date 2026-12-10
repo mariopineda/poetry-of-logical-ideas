@@ -55,7 +55,7 @@ A community art fund deposits $2\,400$ into an account that earns $3.5\%$ intere
 >
 > For six years:
 >
-> $$A(6)=2400(1.035)^6\approx2950.212783\ldots\approx\boxed{\$2\,950.21}.$$
+> $$A(6)=2400(1.035)^6\approx2950.212783\ldots\approx\boxed{2\,950.21\text{ dollars}}.$$
 >
 > The factor $1.035$ includes the original balance plus $3.5\%$ interest each year; using $0.035$ alone would not model the account balance.
 

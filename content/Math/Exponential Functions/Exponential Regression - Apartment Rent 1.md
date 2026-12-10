@@ -93,6 +93,6 @@ C. Forecast year 10 rent, nearest dollar.
 > 
 > - **a)** The exponential regression is approximately $R(t)=10799.98(1.04002)^t$. When entering this in the calculator, use stored coefficients rather than the displayed rounded values.
 > - **b)** The annual increase is $(1.040018-1)\times100\%\approx4.00\%$, or **4%** to the nearest percent.
-> - **c)** Evaluate $R(10)=a\,b^{10}\approx\boxed{\$15,989}$.
+> - **c)** Evaluate $R(10)=a\,b^{10}\approx\boxed{15\,989\text{ dollars}}$.
 > 
 > **Interpretation:** The observations and fitted curve almost overlap, suggesting a strong exponential trend across the four years shown. Year 10 is **extrapolation**, outside the measured years 0–3; the predicted rent assumes the growth pattern continues.

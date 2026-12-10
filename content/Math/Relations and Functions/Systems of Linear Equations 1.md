@@ -36,13 +36,18 @@ used_in: []
 
 Solve by graphing and check your answer algebraically
 
-1. $$
+1.
+
+   $$
    \begin{array}{rcl}
    x+y & = & 5 \\
    3x-y & = & 3
    \end{array}
    $$
-2. $$
+
+2.
+
+   $$
    \begin{array}{rcl}
    x+y & = & 7 \\
    3x+4y & = & 24

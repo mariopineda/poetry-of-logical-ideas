@@ -43,7 +43,7 @@ curriculum_review_required: null
 used_in: []
 ---
 
-A community fund grows from $\$7\,200$ to $\$14\,400$ over 9 years with a constant annual rate compounded once per year. Find the annual percentage rate to the nearest hundredth of a percent.
+A community fund grows from $7\,200\text{ dollars}$ to $14\,400\text{ dollars}$ over 9 years with a constant annual rate compounded once per year. Find the annual percentage rate to the nearest hundredth of a percent.
 
 ## Solution
 

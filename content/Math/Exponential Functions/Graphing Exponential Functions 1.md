@@ -37,23 +37,27 @@ used_in: []
 
 Sketch each function, label the $y$-intercept, and give its $x$-intercepts, end behaviour, domain, and range.
 
-A. $$
+A.
 
+$$
 y=8(3)^x
 $$
 
-B. $$
+B.
 
+$$
 y=5(2)^x
 $$
 
-C. $$
+C.
 
+$$
 y=18\left(\frac13\right)^x
 $$
 
-D. $$
+D.
 
+$$
 y=7\left(\frac12\right)^x
 $$
 

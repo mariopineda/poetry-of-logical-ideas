@@ -70,17 +70,17 @@ D. the time to reach $3600$, to the nearest tenth of a year.
 >
 > **Step 1 — Interpret $A(t)=a(1+r)^t$.** The initial amount is $a$, and the annual rate is $r=b-1$.
 > 
-> - Investment A: principal $\$1800$ and annual growth $1.06-1=6\%$.
-> - Investment B: principal $\$2400$ and annual growth $1.04-1=4\%$.
+> - Investment A: principal $1800\text{ dollars}$ and annual growth $1.06-1=6\%$.
+> - Investment B: principal $2400\text{ dollars}$ and annual growth $1.04-1=4\%$.
 > 
 > **Step 2 — Find both five-year balances.** Substitute $t=5$ into each function:
 > 
-> $$A(5)=1800(1.06)^5\approx\$2\,408.81,$$
-> $$B(5)=2400(1.04)^5\approx\$2\,919.97.$$
+> $$A(5)=1800(1.06)^5\approx2\,408.81\text{ dollars},$$
+> $$B(5)=2400(1.04)^5\approx2\,919.97\text{ dollars}.$$
 > 
-> **Step 3 — Solve each time-to-target equation.** Set the balance equal to $\$3600$, divide by the principal, and use logarithms to bring down the exponent:
+> **Step 3 — Solve each time-to-target equation.** Set the balance equal to $3600\text{ dollars}$, divide by the principal, and use logarithms to bring down the exponent:
 > 
 > $$1800(1.06)^t=3600\implies (1.06)^t=2\implies t=\frac{\ln2}{\ln1.06}\approx11.9\text{ years}.$$
 > $$2400(1.04)^t=3600\implies (1.04)^t=1.5\implies t=\frac{\ln1.5}{\ln1.04}\approx10.3\text{ years}.$$
 > 
-> **Interpretation:** Investment B reaches $\$3600$ first because it begins with more money, even though A grows faster as a percentage.
+> **Interpretation:** Investment B reaches $3600\text{ dollars}$ first because it begins with more money, even though A grows faster as a percentage.

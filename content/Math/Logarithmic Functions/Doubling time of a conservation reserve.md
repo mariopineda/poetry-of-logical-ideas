@@ -44,7 +44,7 @@ aliases: []
 used_in: []
 ---
 
-A conservation group puts $\$2600$ into a reserve earning $4.4\%$ annually, compounded once per year. No withdrawals or additional deposits occur. Using the exponential model $A=2600(1.044)^t$ for real $t$, estimate the doubling time to the nearest month. Explain how this estimate differs from actual annual interest-crediting dates.
+A conservation group puts $2600\text{ dollars}$ into a reserve earning $4.4\%$ annually, compounded once per year. No withdrawals or additional deposits occur. Using the exponential model $A=2600(1.044)^t$ for real $t$, estimate the doubling time to the nearest month. Explain how this estimate differs from actual annual interest-crediting dates.
 
 ## Hint
 

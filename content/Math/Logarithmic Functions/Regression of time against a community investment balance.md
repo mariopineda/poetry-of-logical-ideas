@@ -41,7 +41,7 @@ aliases: []
 used_in: []
 ---
 
-A nonprofit places $\$22000$ in an investment that earns $3.8\%$ per year, compounded annually. It hopes to use $\$34000$ to improve an accessible community space. Its illustrative annual balances, rounded to the nearest dollar, are shown below.
+A nonprofit places $22000\text{ dollars}$ in an investment that earns $3.8\%$ per year, compounded annually. It hopes to use $34000\text{ dollars}$ to improve an accessible community space. Its illustrative annual balances, rounded to the nearest dollar, are shown below.
 
 | Balance $A$ (CAD) | Time $t$ (years) |
 | ---: | ---: |
@@ -54,7 +54,7 @@ A nonprofit places $\$22000$ in an investment that earns $3.8\%$ per year, compo
 
 (a) Use logarithmic regression to model time as a function of balance: $t=a+b\ln A$. Round coefficients to the nearest hundredth.
 
-(b) Estimate when the balance reaches $\$34000$, to the nearest tenth of a year. Use unrounded regression coefficients.
+(b) Estimate when the balance reaches $34000\text{ dollars}$, to the nearest tenth of a year. Use unrounded regression coefficients.
 
 ## Hint
 

@@ -72,8 +72,8 @@ D. Determine total interest earned.
 > 
 > **Step 4 — Find the balance and interest after 10 years.**
 > 
-> $$A(10)=1800(1.05)^{10}\approx\$2932.01.$$
-> $$I=2932.01-1800=\boxed{\$1132.01}.$$
+> $$A(10)=1800(1.05)^{10}\approx2932.01\text{ dollars}.$$
+> $$I=2932.01-1800=\boxed{1132.01\text{ dollars}}.$$
 > 
 > **Why no regression is needed:** A nearly constant successive ratio already determines the exponential rule; regression would be needed when measurements contain noticeable variation.
 

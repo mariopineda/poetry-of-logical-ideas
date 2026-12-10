@@ -54,7 +54,7 @@ Calculate the **total earnings over all seven days**, not just the payment on Da
 > [!example]- Show solution
 > The seven daily payments are $3,6,12,24,48,96,192$. They form a geometric sequence with first term $a=3$ and common ratio $r=2$.
 >
-> $$S_7=a\frac{r^7-1}{r-1}=3\frac{2^7-1}{2-1}=3(127)=\boxed{\$381}.$$
+> $$S_7=a\frac{r^7-1}{r-1}=3\frac{2^7-1}{2-1}=3(127)=\boxed{381\text{ dollars}}.$$
 >
 > Checking by direct addition gives the same total.
 

@@ -54,11 +54,14 @@ Differentiate $\cos x$ using first principles.
 > \end{align*}
 > $$
 > Now we use the limits:
-> $$ \begin{align*}
+>
+> $$
+> \begin{align*}
 > \lim_{{h \to 0}} \frac{{\cos(x)(\cos(h) - 1)}}{h} &= \cos(x) \lim_{{h \to 0}} \frac{{\cos(h) - 1}}{h} \\
 > &= \cos(x) \cdot 0 = 0
 > \end{align*}
 > $$
+>
 > $$
 > \begin{align*}
 > \lim_{{h \to 0}} \frac{{\sin(x)\sin(h)}}{h} &= \sin(x) \lim_{{h \to 0}} \frac{{\sin(h)}}{h} \\

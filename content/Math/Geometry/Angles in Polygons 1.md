@@ -49,14 +49,16 @@ used_in: []
 > ### B.
 >
 > $(n-2) \times 180 = 4140^\circ$. Solve for the number of sides, $n$.
-> \[
+>
+> $$
 > \begin{array}{lcl}
 > (n-2) \times 180 & = & 4140 \\
 > n-2 & = & \frac{4140}{180} \\
 > n-2 & = & 23 \\
 > n & = & 25
 > \end{array}
-> \]
+> $$
+>
 > The is a 25-gon (aka icosikaipentagon or pentacosagon), i.e. is has 25 sides.
 >
 > ### C.

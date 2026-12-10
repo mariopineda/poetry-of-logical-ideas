@@ -50,7 +50,7 @@ A product's value after $t$ years is modelled by $V(t)=1250(0.84)^t$. Determine 
 ## Solution
 
 > [!example]- Show solution
-> $V(0)=\boxed{\$1250}$. Since $0<0.84<1$, it decreases. Each year $84\%$ of the previous value remains, so the annual loss is $\boxed{16\%}$.
+> $V(0)=\boxed{1250\text{ dollars}}$. Since $0<0.84<1$, it decreases. Each year $84\%$ of the previous value remains, so the annual loss is $\boxed{16\%}$.
 
 > [!abstract] Review First
 > _No linked questions yet._

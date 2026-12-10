@@ -46,7 +46,7 @@ A manufacturer is designing a new cylindrial paint can with a diameter of 20 cm.
 >
 > $$
 > \begin{array}{rcl}
-> SA & = & 2 \pi r^2 + 2 \pi r h & \\
+> SA & = & 2 \pi r^2 + 2 \pi r h \\
 > 2200 & = & 2\pi(10)^2 + 2 \pi (10) h \\
 > 2200 & = & 628.32 \dots + 20 \pi h \\
 > 1571.68 \ldots & = & 20 \pi h \\

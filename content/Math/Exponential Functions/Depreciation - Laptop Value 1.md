@@ -67,7 +67,7 @@ B. Find when it reaches half its purchase value, to the nearest tenth of a year.
 > 
 > $$V(t)=3200(0.84)^t.$$
 > 
-> **Step 2 — Translate “half its purchase value” into an equation.** Half of $\$3200$ is $\$1600$:
+> **Step 2 — Translate “half its purchase value” into an equation.** Half of $3200\text{ dollars}$ is $1600\text{ dollars}$:
 > 
 > $$1600=3200(0.84)^t\implies 0.5=(0.84)^t.$$
 > 
@@ -75,4 +75,4 @@ B. Find when it reaches half its purchase value, to the nearest tenth of a year.
 > 
 > $$t=\frac{\ln(0.5)}{\ln(0.84)}\approx\boxed{4.0\text{ years}}.$$
 > 
-> **Check:** $3200(0.84)^4\approx\$1593$, approximately half the original value. The model approaches zero but never predicts a negative laptop value.
+> **Check:** $3200(0.84)^4\approx1593\text{ dollars}$, approximately half the original value. The model approaches zero but never predicts a negative laptop value.

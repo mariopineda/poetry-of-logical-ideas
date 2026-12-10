@@ -40,9 +40,7 @@ Solve the following rational equation $\frac{\displaystyle 2x}{\displaystyle x+3
 
 > [!example]- Show solution
 >
-> The original denominators require $x
-e-3$ and $x
-e3$. The LCD is $(x+3)(x-3)$.
+> The original denominators require $x\ne-3$ and $x\ne3$. The LCD is $(x+3)(x-3)$.
 >
 > $$
 > \begin{aligned}

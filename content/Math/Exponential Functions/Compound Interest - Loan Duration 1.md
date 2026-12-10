@@ -80,6 +80,6 @@ C. Estimate total interest with the model time.
 > 
 > **Step 4 — Estimate interest paid using monthly payments.**
 > 
-> $$I\approx(\$1000)(260.0)-\$165000\approx\boxed{\$95000}.$$
+> $$I\approx(1000\text{ dollars})(260.0)-165000\text{ dollars}\approx\boxed{95000\text{ dollars}}.$$
 > 
 > **Why subtract the principal?** Payments cover both the original borrowed amount and interest; subtracting the original amount isolates the interest. This is an estimate because the equation and repayment duration are rounded and a real loan may have a different final payment.

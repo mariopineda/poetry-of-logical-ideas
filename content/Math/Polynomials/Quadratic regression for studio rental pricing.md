@@ -47,9 +47,9 @@ used_in: []
 
 A community workshop experimented with different hourly rental prices and recorded the resulting total daily revenue.
 
-| Hourly price, $x$ ($) | 4 | 6 | 8 | 10 | 12 |
+| Hourly price, $x$ (dollars) | 4 | 6 | 8 | 10 | 12 |
 |---|---:|---:|---:|---:|---:|
-| Daily revenue, $R$ ($) | 850 | 1100 | 1200 | 1090 | 850 |
+| Daily revenue, $R$ (dollars) | 850 | 1100 | 1200 | 1090 | 850 |
 
 1. Use **quadratic regression**, rather than an exact interpolation through three points, to model these data by $R(x)=ax^2+bx+c$.
 2. Determine the hourly rental price that maximizes the **modelled** revenue and the corresponding modelled maximum revenue. Round both to the nearest cent.
@@ -68,7 +68,7 @@ A community workshop experimented with different hourly rental prices and record
 >
 > $$R(x)\approx 1188.00294.$$
 >
-> The estimated revenue-maximizing hourly price is **$\boxed{\$7.99}$** and the predicted maximum daily revenue is **$\boxed{\$1188.00}$**. These are fitted predictions, not necessarily one of the observed data values.
+> The estimated revenue-maximizing hourly price is **$\boxed{7.99\text{ dollars}}$** and the predicted maximum daily revenue is **$\boxed{1188.00\text{ dollars}}$**. These are fitted predictions, not necessarily one of the observed data values.
 >
 > ![[batch13-quadratic-regression-solution.svg]]
 

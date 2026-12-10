@@ -62,14 +62,14 @@ $$
 >
 > ### C.
 >
-> \[
-> \begin{align}
+> $$
+> \begin{aligned}
 > & (2x^3-7x+9)-[(2x^3-7x^2-6x+1)+(8-3x+5x^2-4x^3)] \\
 > = & (2x^3-7x+9)-(2x^3-7x^2-6x+1+8-3x+5x^2-4x^3)\\
 > = & 2x^3-7x+9-2x^3+7x^2+6x-1-8+3x-5x^2+4x^3 \\
 > = & 4x^3+2x^2+2x
-> \end{align}
-> \]
+> \end{aligned}
+> $$
 >
 
 > [!abstract] Review First

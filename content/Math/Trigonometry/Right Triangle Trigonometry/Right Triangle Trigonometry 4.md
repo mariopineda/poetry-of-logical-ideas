@@ -46,24 +46,26 @@ used_in: []
 > ### A.
 >
 > ![[Images/Legacy/trigonometry-1a.png]]
-> \[
+>
+> $$
 > \begin{array}{rcl}
 > \tan{\angle C} & = & \frac{4}{6} \\
 > \angle C & = & \tan^{-1}\frac{4}{6} \\
 > \angle C & = & 33.69^\circ \ldots \approx 34^\circ
 > \end{array}
-> \]
+> $$
 >
 > ### B.
 >
 > ![[Images/Legacy/trigonometry-1b.png]]
-> \[
+>
+> $$
 > \begin{array}{rcl}
 > \tan{20^\circ} & = & \frac{8}{r} \\
 > r & = & \frac{8}{\tan{20^\circ}} \\
 > r & = & 21.97\ldots \approx 22.0 \mbox{ cm}
 > \end{array}
-> \]
+> $$
 
 > [!abstract] Review First
 > - [[Math/Geometry/Angles and Parallel Lines 1|Angles and Parallel Lines 1]]

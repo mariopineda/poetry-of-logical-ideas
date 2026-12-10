@@ -52,11 +52,13 @@ How many different finales can be designed? Show separate cases by sequence leng
 >
 > A finale can contain exactly 4, 5, or 6 tracks. These cases cannot occur at the same time, so we **add** their counts:
 >
-> $$\begin{aligned}
+> $$
+> \begin{aligned}
 > \text{4 tracks: }&{}_6P_4=360,\\
 > \text{5 tracks: }&{}_6P_5=720,\\
 > \text{6 tracks: }&{}_6P_6=720.
-> \end{aligned}$$
+> \end{aligned}
+> $$
 >
 > Therefore,
 >

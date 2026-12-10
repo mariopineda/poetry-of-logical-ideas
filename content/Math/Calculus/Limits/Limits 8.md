@@ -35,12 +35,16 @@ curriculum_review_required: null
 used_in: []
 ---
 
-Sketch the piecewise function $y =
+Sketch the piecewise function
+
+$$
+y =
 \begin{cases}
 x+5 & \mbox{, if } x < -2 \\
 x^2-1 & \mbox{, if } -2 \leq x<1 \\
 |x-3| & \mbox{, if } x \geq 1
-\end{cases}$
+\end{cases}
+$$
 
 ## Solution
 
