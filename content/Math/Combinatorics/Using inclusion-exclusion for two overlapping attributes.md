@@ -58,6 +58,8 @@ A bag contains $24$ equally likely tokens. Eight have a star, six are green, and
 > For the inclusive 'or' event, $|S\cup G|=|S|+|G|-|S\cap G|=8+6-3=11$. Thus $\boxed{P(S\cup G)=11/24}$. The intersection of three tokens must be subtracted to avoid double counting.
 
 > [!abstract] Review First
+> - [[Math/Probability/Probability of selecting one of two colours|Probability of selecting one of two colours]]
+> - [[Math/Probability/Identifying mutually exclusive event pairs|Identifying mutually exclusive event pairs]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 12 - What the Union Equations Reveal|Set Theory - Venn - Practice 12 - What the Union Equations Reveal]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 4 - Overlapping Number Lists|Set Theory - Venn - Practice 4 - Overlapping Number Lists]]
@@ -65,9 +67,11 @@ A bag contains $24$ equally likely tokens. Eight have a star, six are green, and
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Union probability in a balanced token collection|Union probability in a balanced token collection]]
+> - [[Math/Combinatorics/Either a triangle or a blue token|Either a triangle or a blue token]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
+> - [[Math/Probability/Finding only-one-event probability from survey totals|Finding only-one-event probability from survey totals]]

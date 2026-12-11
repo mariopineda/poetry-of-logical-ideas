@@ -71,12 +71,16 @@ $$\sec^2\theta-3\sec\theta+2=0$$
 > Equivalently, the first two families may be combined as $\theta=\pi/3+\pi n$, with the third family unchanged.
 
 > [!abstract] Review First
+> - [[Math/Trigonometric Functions/General solutions to a cosine equation|General solutions to a cosine equation]]
+> - [[Math/Trigonometry/Solving a restricted cosine equation|Solving a restricted cosine equation]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 12|Unit Circle and Trigonometric Ratios 12]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometric Functions/Factoring a trigonometric equation on an interval|Factoring a trigonometric equation on an interval]]
+> - [[Math/Trigonometry/Locating an incomplete trigonometric solution|Locating an incomplete trigonometric solution]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 10|Unit Circle and Trigonometric Ratios 10]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

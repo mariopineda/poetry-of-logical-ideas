@@ -61,7 +61,8 @@ A courier completed 67 of 200 attempted deliveries on the first visit. Based on 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds against a coloured glass bead|Odds against a coloured glass bead]]
+> - [[Math/Combinatorics/Odds against an accurate forecast|Odds against an accurate forecast]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

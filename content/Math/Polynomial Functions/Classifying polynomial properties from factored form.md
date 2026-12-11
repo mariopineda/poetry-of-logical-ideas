@@ -63,7 +63,8 @@ For $y=(x-2)^2(x+4)$, state the degree, real $x$-intercepts, domain, and range. 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomial Functions/Determining the roots and behaviour of a cubic model|Determining the roots and behaviour of a cubic model]]
+> - [[Math/Polynomials/Reading the end behaviour of a negative cubic|Reading the end behaviour of a negative cubic]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -75,12 +75,13 @@ A community festival surveys $50$ visitors about three activities: painting ($P$
 > **Check:** The eight disjoint regions add to $50$, and each pair total and the painting total agree with the prompt.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Finding only-one-event probability from survey totals|Finding only-one-event probability from survey totals]]
+> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Three activity sets at a festival|Three activity sets at a festival]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

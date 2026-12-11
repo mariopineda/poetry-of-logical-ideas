@@ -85,12 +85,13 @@ The two numbers are added. Player A wins when the sum is **even**; Player B wins
 > **The game is fair** because both players have the same probability of winning. Repeated labels still represent separate spinner sectors.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Independent spinner outcomes without a picture|Independent spinner outcomes without a picture]]
+> - [[Math/Probability/Multiplying probabilities of independent events|Multiplying probabilities of independent events]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Fair outcomes with differently labelled dice|Fair outcomes with differently labelled dice]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

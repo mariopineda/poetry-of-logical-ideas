@@ -60,7 +60,8 @@ A bicycle builder offers $5$ frame designs, $3$ handlebar styles, $2$ brake syst
 > There are $120$ distinct combinations; the order in which the customer makes the selections is irrelevant because the categories themselves differ.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle 7 - Maker Fair Badges|Fundamental Counting Principle 7 - Maker Fair Badges]]
+> - [[Math/Combinatorics/Fundamental Counting Principle 8 - Wildlife Survey Kits|Fundamental Counting Principle 8 - Wildlife Survey Kits]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

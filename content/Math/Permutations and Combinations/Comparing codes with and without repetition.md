@@ -70,14 +70,15 @@ How many **more** codes are possible under Policy A? Explain both counting expre
 > Hence there are $\boxed{32\,768-6\,720=26\,048}$ more codes under Policy A. Leading zero is allowed under both policies.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle 9 - Archive Access Codes|Fundamental Counting Principle 9 - Archive Access Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes|Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes]]
 > - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting restricted access codes|Counting restricted access codes]]

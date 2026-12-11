@@ -65,11 +65,13 @@ A monitored insect colony contains $1\,800$ individuals and grows by $7\%$ each 
 > Thus $\boxed{9\text{ completed years}}$ are required.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Modelling compound interest with annual growth|Modelling compound interest with annual growth]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Exponential Functions/Predicting when a membership target is reached|Predicting when a membership target is reached]]
 > - [[Math/Exponential Functions/Exponential Growth and Decay 1|Exponential Growth and Decay 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

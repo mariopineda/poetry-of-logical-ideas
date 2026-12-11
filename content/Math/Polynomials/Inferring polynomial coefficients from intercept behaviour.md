@@ -76,6 +76,7 @@ Determine whether this form is consistent with the graph, then determine the **s
 > One compatible rule is $f(x)=-0.035(x-3)^2(x+2)^3$; the factor $0.035$ is not determined by intercept behaviour alone.
 
 > [!abstract] Review First
+> - [[Math/Polynomial Functions/Determining the roots and behaviour of a cubic model|Determining the roots and behaviour of a cubic model]]
 > - [[Math/Polynomials/Sketching Polynomial Functions 1|Sketching Polynomial Functions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

@@ -69,4 +69,7 @@ Find the probability that the token is **red or black**, rounded to the nearest 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Either a triangle or a blue token|Either a triangle or a blue token]]
+> - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]
+> - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]
+> - [[Math/Probability/Union probability in a balanced token collection|Union probability in a balanced token collection]]

@@ -126,6 +126,8 @@ b. What is the y-coordinate?
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
+> - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
 > - [[Math/Relations and Functions/Domain & Range Algebraically 1|Domain & Range Algebraically 1]]
 > - [[Math/Relations and Functions/Domain & Range Algebraically 2|Domain & Range Algebraically 2]]
 > - [[Math/Relations and Functions/Domain & Range Algebraically 3|Domain & Range Algebraically 3]]
@@ -139,5 +141,3 @@ b. What is the y-coordinate?
 > - [[Math/Relations and Functions/Domain and Range - Reciprocal and Quadratic Functions|Domain and Range - Reciprocal and Quadratic Functions]]
 > - [[Math/Relations and Functions/Domain and Range - Sketching Relations 1|Domain and Range - Sketching Relations 1]]
 > - [[Math/Relations and Functions/Domain and Range - Sketching Relations 2|Domain and Range - Sketching Relations 2]]
-> - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
-> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]

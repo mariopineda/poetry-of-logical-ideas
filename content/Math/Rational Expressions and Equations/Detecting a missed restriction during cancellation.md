@@ -77,7 +77,8 @@ Identify the first incorrect statement and explain how the correct restrictions 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Simplifying a rational expression with restrictions|Simplifying a rational expression with restrictions]]
+> - [[Math/Rational Expressions & Equations/Simplifying a rational quotient with restrictions|Simplifying a rational quotient with restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

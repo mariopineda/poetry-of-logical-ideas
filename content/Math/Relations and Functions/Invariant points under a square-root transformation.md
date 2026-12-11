@@ -73,7 +73,8 @@ For each function, determine the **number of points invariant** under $y\mapsto\
 > Each count agrees with intersections of the original curves with the horizontal levels $y=0$ and $y=1$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Square-root transformation of a parabola|Square-root transformation of a parabola]]
+> - [[Math/Relations and Functions/Square-root transformation of a quadratic graph|Square-root transformation of a quadratic graph]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -71,12 +71,14 @@ A line from the origin through $(-3,-2)$ forms angle $\alpha$ in standard positi
 > The denominator is nonzero, so the identity is permissible.
 
 > [!abstract] Review First
+> - [[Math/Trigonometry/Cotangent values from cosecant and quadrant|Cotangent values from cosecant and quadrant]]
+> - [[Math/Trigonometry/Trigonometric Functions/Determining cosecant from secant and quadrant|Determining cosecant from secant and quadrant]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Sum of angles using terminal-arm points|Sum of angles using terminal-arm points]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

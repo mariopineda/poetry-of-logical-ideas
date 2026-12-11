@@ -75,7 +75,8 @@ Fit a logarithmic regression of the form $y=a+b\ln x$ using **all five measureme
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Logarithmic Functions/Predicting from a logarithmic regression table|Predicting from a logarithmic regression table]]
+> - [[Math/Logarithmic Functions/Predicting size with logarithmic regression|Predicting size with logarithmic regression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

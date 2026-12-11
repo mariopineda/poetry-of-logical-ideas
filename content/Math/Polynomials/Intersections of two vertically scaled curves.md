@@ -68,12 +68,13 @@ Determine **every intersection point** of the graphs of $f$ and $g$ from the gra
 > The function has no other zero, so there are no other intersections; this conclusion does not depend on having an explicit polynomial equation.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Invariant characteristics under a vertical scale change|Invariant characteristics under a vertical scale change]]
+> - [[Math/Relations and Functions/Invariant roots under vertical scaling|Invariant roots under vertical scaling]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

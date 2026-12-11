@@ -52,7 +52,7 @@ How many lock codes contain **only odd numbers** on all four dials?
 > $$20^4=\boxed{160\,000}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 7 - Regional Observatory IDs|Permutations with Restrictions - Practice 7 - Regional Observatory IDs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

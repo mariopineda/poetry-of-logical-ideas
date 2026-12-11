@@ -74,7 +74,8 @@ Define $j(x)=(f\circ g)(x)$, $k(x)=\dfrac{f(x)}{g(x)}$, and $h(x)=g(x)-f(x)$.
 > ![[diploma-2019-wr1-difference-solution.svg]]
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Evaluating a composite function inside a sum|Evaluating a composite function inside a sum]]
+> - [[Math/Relations and Functions/Range of the difference of two functions|Range of the difference of two functions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

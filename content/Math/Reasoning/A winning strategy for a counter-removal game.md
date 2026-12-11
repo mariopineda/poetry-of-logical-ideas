@@ -76,7 +76,7 @@ Determine Maya's **best first move**. Give a strategy that proves she can force 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/Winning position in a token-removal game|Winning position in a token-removal game]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -58,12 +58,14 @@ Eight numbered cards, labelled $1$ through $8$, are shuffled. Cards $1$, $4$, an
 > Remaining cards are $\{2,3,5,6,8\}$. Three are even, two odd, so the odds in favour are $\boxed{3:2}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds against a coloured glass bead|Odds against a coloured glass bead]]
+> - [[Math/Combinatorics/Odds against a prize draw|Odds against a prize draw]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Converting a probability to odds in favour|Converting a probability to odds in favour]]
+> - [[Math/Probability/Converting survey probability to odds|Converting survey probability to odds]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

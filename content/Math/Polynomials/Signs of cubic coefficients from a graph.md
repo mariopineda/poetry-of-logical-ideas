@@ -69,6 +69,7 @@ Using **only the graph**, determine whether $a$ is positive or negative and whet
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Polynomials/Reading the end behaviour of a negative cubic|Reading the end behaviour of a negative cubic]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 1|Polynomial Functions - Analyzing a Cubic Function 1]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 2|Polynomial Functions - Analyzing a Cubic Function 2]]
 

@@ -60,15 +60,20 @@ A robotics club has 8 senior members and 7 junior members. A committee of 5 must
 > $$\binom83\binom72=56\cdot21=\boxed{1176}.$$
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Choosing authorized workshop signers|Choosing authorized workshop signers]]
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 > - [[Math/Combinatorics/Combinations - Practice 3 - Field Study Volunteers|Combinations - Practice 3 - Field Study Volunteers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Combinatorics/Forming a mixed volunteer committee|Forming a mixed volunteer committee]]
 > - [[Math/Combinatorics/Combinations - Practice 4 - Intergrade Environment Committee|Combinations - Practice 4 - Intergrade Environment Committee]]
 > - [[Math/Combinatorics/Combinations - Practice 9 - Student Media Committee|Combinations - Practice 9 - Student Media Committee]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Committees with at most one staff member|Committees with at most one staff member]]
+> - [[Math/Combinatorics/Forming a field survey leadership team|Forming a field survey leadership team]]
+> - [[Math/Permutations and Combinations/Selecting a committee with a minimum-category quota|Selecting a committee with a minimum-category quota]]

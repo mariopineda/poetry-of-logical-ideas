@@ -61,9 +61,10 @@ A soccer match must end in exactly one of three outcomes: win, draw, or loss. A 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Complementary outcomes in a three-result match|Complementary outcomes in a three-result match]]
+> - [[Math/Combinatorics/Probability of a delayed train|Probability of a delayed train]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Expected number of missed training days|Expected number of missed training days]]

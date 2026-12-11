@@ -70,4 +70,4 @@ where $d$ is the maximum depth in metres and $t$ is the maximum safe deployment 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Finding riverboat speed using a rational equation|Finding riverboat speed using a rational equation]]

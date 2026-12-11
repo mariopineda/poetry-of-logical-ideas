@@ -174,13 +174,15 @@ How long will it take for the model to reach $20\,000$ cells, to the nearest who
 > This is approximately $3$ hours and $29$ minutes. After four doubling periods ($180$ minutes), there are $12\,800$ cells; after five ($225$ minutes), there are $25\,600$ cells. Therefore the target must be reached between these times under the continuous exponential model. Do not round the number of doubling periods to a whole number before converting to minutes.
 
 > [!abstract] Review First
+> - [[Math/Exponential Functions/Doubling period of an exponential culture|Doubling period of an exponential culture]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 > - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Finding the time from an exponential-decay model|Finding the time from an exponential-decay model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

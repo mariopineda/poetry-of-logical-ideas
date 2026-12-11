@@ -57,7 +57,8 @@ A radioactive tracer has a half-life of 30 years. After 75 years, 16 g remains. 
 > Use $M(t)=M_0(1/2)^{t/30}$. Since $16=M_0(1/2)^{75/30}$, $M_0=16\cdot2^{2.5}\approx\boxed{90.5\text{ g}}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Doubling period of an exponential culture|Doubling period of an exponential culture]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

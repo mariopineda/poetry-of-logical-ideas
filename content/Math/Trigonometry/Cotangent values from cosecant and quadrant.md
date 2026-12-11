@@ -77,14 +77,18 @@ Determine every possible quadrant of $\theta$ and the **exact value of $\cot\the
 > $$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Exact secant using a unit-circle coordinate|Exact secant using a unit-circle coordinate]]
+> - [[Math/Trigonometry/Trigonometric Functions/Coordinate scale factor for a unit-circle point|Coordinate scale factor for a unit-circle point]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Determining cosecant from secant and quadrant|Determining cosecant from secant and quadrant]]
+> - [[Math/Trigonometric Functions/Two reciprocal trigonometric ratios with equal values|Two reciprocal trigonometric ratios with equal values]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometry/Exact tangent of a double angle|Exact tangent of a double angle]]
+> - [[Math/Trigonometry/Trigonometric Functions/Exact tangent of the sum of two terminal-arm angles|Exact tangent of the sum of two terminal-arm angles]]
+> - [[Math/Trigonometry/Trigonometric Functions/Sum of angles using terminal-arm points|Sum of angles using terminal-arm points]]

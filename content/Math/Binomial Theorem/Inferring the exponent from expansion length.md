@@ -56,7 +56,8 @@ An expansion of $(x+3)^n$, where $n$ is a nonnegative integer, has exactly seven
 > The constant term of $(x+3)^6$ arises when no factor of $x$ is selected: $\binom60 x^0 3^6=\boxed{729}$. No other term is constant.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -66,4 +67,4 @@ An expansion of $(x+3)^n$, where $n$ is a nonnegative integer, has exactly seven
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Binomial Theorem/Term count and highest power in a binomial expansion|Term count and highest power in a binomial expansion]]

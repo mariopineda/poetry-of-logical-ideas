@@ -59,6 +59,7 @@ For $a>0$, $a\ne1$, suppose $\log_a u=5$. Express $u^2$ as a single power of $a$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Changing a logarithmic equation into exponential form|Changing a logarithmic equation into exponential form]]
 > - [[Math/Logarithmic Functions/Explaining a variable-base logarithmic identity|Explaining a variable-base logarithmic identity]]
 > - [[Math/Logarithmic Functions/Orbital periods of hypothetical exoplanets|Orbital periods of hypothetical exoplanets]]
 

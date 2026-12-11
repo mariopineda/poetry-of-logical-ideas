@@ -61,7 +61,7 @@ Eleven community volunteers are available.
 > $${}_{11}P_4=11\cdot10\cdot9\cdot8=\boxed{7920}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

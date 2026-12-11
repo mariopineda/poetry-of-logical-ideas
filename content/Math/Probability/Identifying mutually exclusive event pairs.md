@@ -73,4 +73,7 @@ Which experiments have **mutually exclusive** event pairs? Use event intersectio
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Either a triangle or a blue token|Either a triangle or a blue token]]
+> - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]
+> - [[Math/Probability/Union probability in a balanced token collection|Union probability in a balanced token collection]]
 > - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]

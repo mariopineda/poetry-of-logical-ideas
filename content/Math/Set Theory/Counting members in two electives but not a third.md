@@ -67,12 +67,13 @@ How many students participate in **pottery or dance, but not robotics**? Name th
 > The pottery-and-robotics ($9$), dance-and-robotics ($7$), all-three ($5$), and robotics-only ($41$) regions are excluded.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Set Theory/Interpreting three Venn shading instructions|Interpreting three Venn shading instructions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Union of overlapping activities from a Venn classification|Union of overlapping activities from a Venn classification]]
+> - [[Math/Reasoning/Locating categories in a three-set diagram|Locating categories in a three-set diagram]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

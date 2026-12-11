@@ -57,12 +57,13 @@ At a community arts centre, $36$ visitors registered for a drawing or pottery wo
 > Let drawing attendance be $D$; pottery is $D+5$. By inclusion–exclusion, $36=D+(D+5)-7$, hence $2D=38$, $D=19$, pottery $24$. Pottery only $=24-7=\boxed{17}$ visitors.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
+> - [[Math/Probability/Finding only-one-event probability from survey totals|Finding only-one-event probability from survey totals]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Using a Venn diagram to solve for a missing category|Using a Venn diagram to solve for a missing category]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

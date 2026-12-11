@@ -76,6 +76,7 @@ Use logarithmic regression to model the data in the form $L=a+b\ln t$. Report $a
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Estimating an absorbance score by logarithmic regression|Estimating an absorbance score by logarithmic regression]]
 > - [[Math/Logarithmic Functions/Modelling the timing of electric vehicle adoption|Modelling the timing of electric vehicle adoption]]
 > - [[Math/Logarithmic Functions/Regression of time against a community investment balance|Regression of time against a community investment balance]]
 

@@ -66,6 +66,8 @@ A $3\times3$ number puzzle contains every integer from $2$ through $10$ exactly 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Reasoning/Finishing a nine-square number puzzle|Finishing a nine-square number puzzle]]
+> - [[Math/Logical Reasoning/Completing an addition-clue number grid|Completing an addition-clue number grid]]
 > - [[Math/Reasoning/Logical Puzzle 2|Logical Puzzle 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

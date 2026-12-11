@@ -68,12 +68,14 @@ Develop an exponential equation that could determine how many years $t$ are need
 > Therefore the model first reaches at least $510$ at the end of **year $\boxed{8}$**. Using the factor $0.06$ instead of $1.06$ would model neither this growth nor its initial value.
 
 > [!abstract] Review First
+> - [[Math/Exponential Functions/Modelling compound interest with annual growth|Modelling compound interest with annual growth]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 > - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/When a colony exceeds its target population|When a colony exceeds its target population]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

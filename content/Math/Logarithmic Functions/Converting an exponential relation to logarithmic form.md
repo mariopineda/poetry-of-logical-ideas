@@ -71,4 +71,6 @@ Express $7^{x-1}=49$ in logarithmic form, then solve for $x$. Explain what the l
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Beginning a logarithmic solution|Beginning a logarithmic solution]]
+> - [[Math/Logarithmic Functions/Converting an exponential equation to logarithmic form|Converting an exponential equation to logarithmic form]]
+> - [[Math/Relations and Functions/Changing exponential form to logarithmic form|Changing exponential form to logarithmic form]]

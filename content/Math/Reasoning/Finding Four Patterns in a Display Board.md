@@ -77,7 +77,7 @@ Determine $A$, $B$, $C$, and $D$ and explain each pattern. Present the final val
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/Predicting two features of a growing square pattern|Predicting two features of a growing square pattern]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -71,7 +71,7 @@ Determine the four missing entries $A$, $B$, $C$, and $D$ at Stage 4. Explain th
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/Finding Four Patterns in a Display Board|Finding Four Patterns in a Display Board]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

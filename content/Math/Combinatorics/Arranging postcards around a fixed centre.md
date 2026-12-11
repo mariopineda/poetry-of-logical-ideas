@@ -65,11 +65,14 @@ A gallery has $10$ distinct postcards and space for exactly $6$ in one horizonta
 > Positions matter, so the order of the five chosen postcards matters.
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Counting Methods/Arranging passengers with a fixed driver|Arranging passengers with a fixed driver]]
+> - [[Math/Counting Methods/Two coordinators at opposite ends|Two coordinators at opposite ends]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 14 - Research Team Lineup|Counting Methods Review - Practice 14 - Research Team Lineup]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

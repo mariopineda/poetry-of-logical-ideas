@@ -70,6 +70,7 @@ Find the vertex of $g$, identifying the horizontal and vertical shifts. Explain 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Relations and Functions/Image of a point under an exponential translation|Image of a point under an exponential translation]]
 > - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
 > - [[Math/Relations and Functions/Function Transformations 4|Function Transformations 4]]
 

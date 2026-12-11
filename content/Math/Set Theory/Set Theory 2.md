@@ -138,9 +138,8 @@ $$
 > - [[Math/Set Theory/Set Theory 3|Set Theory 3]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 10 - A Nest of Number Systems|Set Theory - Subsets - Practice 10 - A Nest of Number Systems]]
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 1 - Numbered Museum Collections|Set Theory - Subsets - Practice 1 - Numbered Museum Collections]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Set Theory/Set Theory - Subsets - Practice 1 - Numbered Museum Collections|Set Theory - Subsets - Practice 1 - Numbered Museum Collections]]

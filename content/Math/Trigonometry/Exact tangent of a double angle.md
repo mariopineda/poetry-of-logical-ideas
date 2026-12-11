@@ -64,7 +64,8 @@ An angle $\theta$ lies in Quadrant II and satisfies $\tan\theta=-3$. Determine t
 > The denominator is nonzero, so the tangent value is defined. A Quadrant II tangent is negative, consistent with the given condition.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Cotangent values from cosecant and quadrant|Cotangent values from cosecant and quadrant]]
+> - [[Math/Trigonometry/Trigonometric Functions/Determining cosecant from secant and quadrant|Determining cosecant from secant and quadrant]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

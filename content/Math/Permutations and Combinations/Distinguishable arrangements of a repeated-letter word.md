@@ -65,9 +65,10 @@ Determine the number of distinguishable arrangements of all eight letters in **B
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Permutations with identical objects|Permutations with identical objects]]
+> - [[Math/Permutations and Combinations/Arrangements of a repeated-letter label|Arrangements of a repeated-letter label]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Determining counts from repeated colour arrangements|Determining counts from repeated colour arrangements]]

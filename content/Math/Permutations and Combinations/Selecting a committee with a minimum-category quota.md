@@ -67,12 +67,14 @@ A science fair has six student researchers and five student artists. A four-pers
 > The available numbers of students make both cases possible.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
+> - [[Math/Combinatorics/Forming a mixed volunteer committee|Forming a mixed volunteer committee]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Committees with at most one staff member|Committees with at most one staff member]]
+> - [[Math/Combinatorics/Forming a field survey leadership team|Forming a field survey leadership team]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

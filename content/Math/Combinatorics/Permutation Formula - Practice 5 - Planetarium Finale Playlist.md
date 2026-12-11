@@ -75,4 +75,4 @@ How many different finales can be designed? Show separate cases by sequence leng
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutation Formula - Practice 6 - Arctic Research Flags|Permutation Formula - Practice 6 - Arctic Research Flags]]

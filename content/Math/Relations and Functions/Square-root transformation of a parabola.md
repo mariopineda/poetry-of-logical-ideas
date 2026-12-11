@@ -73,9 +73,11 @@ Use the given graph and explain why every conclusion follows.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Square-root transformation of a quadratic graph|Square-root transformation of a quadratic graph]]
+> - [[Math/Polynomials/Domain and fixed points under a square-root transform|Domain and fixed points under a square-root transform]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Invariant points under a square-root transformation|Invariant points under a square-root transformation]]
+> - [[Math/Relations and Functions/Range implications of a square-root graph|Range implications of a square-root graph]]

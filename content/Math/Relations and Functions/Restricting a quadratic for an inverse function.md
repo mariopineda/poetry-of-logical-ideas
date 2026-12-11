@@ -64,7 +64,8 @@ A quadratic function is defined by $f(x)=-3(x+5)^2+12$. Give **two different max
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Selecting a one-to-one branch of a parabola|Selecting a one-to-one branch of a parabola]]
+> - [[Math/Relations and Functions/Recognizing when the inverse is a function|Recognizing when the inverse is a function]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

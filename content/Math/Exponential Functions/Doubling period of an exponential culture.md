@@ -63,4 +63,6 @@ A lab culture is modelled by $P(t)=200(8)^{t/30}$, where $t$ is measured in hour
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Finding the time from an exponential-decay model|Finding the time from an exponential-decay model]]
+> - [[Math/Exponential Functions/Reconstructing the starting mass from half-life|Reconstructing the starting mass from half-life]]
+> - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]

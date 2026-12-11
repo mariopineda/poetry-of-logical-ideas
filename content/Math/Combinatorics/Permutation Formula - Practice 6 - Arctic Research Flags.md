@@ -85,7 +85,7 @@ How many signals use **at most three flags**, but at least one?
 > $${}_7P_1+{}_7P_2+{}_7P_3=7+42+210=\boxed{259}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutation Formula - Practice 5 - Planetarium Finale Playlist|Permutation Formula - Practice 5 - Planetarium Finale Playlist]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -95,4 +95,4 @@ How many signals use **at most three flags**, but at least one?
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting Methods Review - Practice 13 - Coloured Beacon Sequences|Counting Methods Review - Practice 13 - Coloured Beacon Sequences]]

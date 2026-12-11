@@ -66,6 +66,7 @@ A calibration curve is defined for all real inputs by $f(x)=9(0.6)^x-16$. Determ
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Relations and Functions/Inverse intercept of a shifted exponential|Inverse intercept of a shifted exponential]]
 > - [[Math/Exponential Functions/Building a compound depreciation model|Building a compound depreciation model]]
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
 

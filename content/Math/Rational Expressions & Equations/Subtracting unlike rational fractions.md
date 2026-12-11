@@ -66,14 +66,18 @@ State all non-permissible values.
 > The restrictions are $\boxed{x\ne-3,1}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Adding rational expressions with a common denominator|Adding rational expressions with a common denominator]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Rational Expressions/Subtracting rational expressions with different denominators|Subtracting rational expressions with different denominators]]
+> - [[Math/Relations and Functions/Finding the first error in algebraic work|Finding the first error in algebraic work]]
 > - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Expressions & Equations/Solving a rational equation and checking exclusions|Solving a rational equation and checking exclusions]]
+> - [[Math/Rational Expressions and Equations/Comparing travel times using rational equations|Comparing travel times using rational equations]]
+> - [[Math/Rational Expressions and Equations/Finding riverboat speed using a rational equation|Finding riverboat speed using a rational equation]]

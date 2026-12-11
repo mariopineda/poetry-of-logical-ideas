@@ -60,7 +60,7 @@ A field station issues permit numbers consisting of **one of three region prefix
 > $$3\cdot4\cdot10^4=\boxed{120\,000}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 8 - Library Book Return Codes|Permutations with Restrictions - Practice 8 - Library Book Return Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

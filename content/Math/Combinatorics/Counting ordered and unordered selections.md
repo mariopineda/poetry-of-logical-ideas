@@ -66,12 +66,13 @@ A science fair has $11$ projects. Two projects are selected to receive a gold aw
 > **Conclusion:** The award outcomes are permutations; the unranked finalists are combinations. Every unranked pair has exactly two possible award assignments.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Which counting situations are combinations|Which counting situations are combinations]]
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Counting Methods/When order matters and when it does not|When order matters and when it does not]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

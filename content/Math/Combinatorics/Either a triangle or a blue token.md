@@ -70,12 +70,15 @@ Determine the probability that a randomly selected token is **triangular or blue
 > $$
 
 > [!abstract] Review First
+> - [[Math/Probability/Probability of selecting one of two colours|Probability of selecting one of two colours]]
+> - [[Math/Probability/Identifying mutually exclusive event pairs|Identifying mutually exclusive event pairs]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]
+> - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

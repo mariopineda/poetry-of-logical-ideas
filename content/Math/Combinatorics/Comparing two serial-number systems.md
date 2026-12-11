@@ -55,7 +55,8 @@ An archive used to label objects with two letters followed by three digits. It n
 > Old format: $24^2\cdot10^3=576\,000$. New format: $24^2\cdot10^5=57\,600\,000$. Difference $=\boxed{57\,024\,000}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

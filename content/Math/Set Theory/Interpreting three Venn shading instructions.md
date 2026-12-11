@@ -65,7 +65,8 @@ Write **a set expression** in $H$, $J$, union, intersection and complement for e
 > A region-by-region check confirms that C contains $J$-only, the overlap, and neither; it excludes only $H$-only.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Complement of a subset within a fixed universe|Complement of a subset within a fixed universe]]
+> - [[Math/Sets and Logic/Illustrating disjoint sets with a Venn diagram|Illustrating disjoint sets with a Venn diagram]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -75,4 +76,7 @@ Write **a set expression** in $H$, $J$, union, intersection and complement for e
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Reasoning/Locating categories in a three-set diagram|Locating categories in a three-set diagram]]
+> - [[Math/Set Theory/Counting members in two electives but not a third|Counting members in two electives but not a third]]
+> - [[Math/Sets and Logic/Union of overlapping activities from a Venn classification|Union of overlapping activities from a Venn classification]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 5 - Known and Unknown Complements|Set Theory - Subsets - Practice 5 - Known and Unknown Complements]]

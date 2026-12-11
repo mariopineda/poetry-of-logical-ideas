@@ -69,6 +69,8 @@ A conservation survey recorded $8\,500$ nesting sites. Analysts expect the count
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Exponential Functions/Modelling compound interest with annual growth|Modelling compound interest with annual growth]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 > - [[Math/Exponential Functions/Intercept of an inverse exponential model|Intercept of an inverse exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

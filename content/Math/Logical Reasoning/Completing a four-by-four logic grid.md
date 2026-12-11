@@ -75,7 +75,7 @@ Fill the entire grid, determine the values of **X** and **Y**, and show how the 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/Completing a constrained four-by-four symbol grid|Completing a constrained four-by-four symbol grid]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

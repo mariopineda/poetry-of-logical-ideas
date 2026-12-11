@@ -71,6 +71,8 @@ $$\log_5 4+\log_5 25.$$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Combining three logarithms into one|Combining three logarithms into one]]
+> - [[Math/Logarithmic Functions/Combining logarithms into a single expression|Combining logarithms into a single expression]]
 > - [[Math/Logarithmic Functions/Condensing paired logarithms|Condensing paired logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

@@ -73,6 +73,8 @@ holds for $p>1$ and $q>0$. Rewrite the relationship **in exponential form** usin
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Converting a logarithmic statement into an exponential power|Converting a logarithmic statement into an exponential power]]
+> - [[Math/Logarithmic Functions/Power form of a logarithmic relation|Power form of a logarithmic relation]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

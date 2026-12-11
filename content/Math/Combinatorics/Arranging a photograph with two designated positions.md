@@ -58,13 +58,15 @@ Eleven athletes stand in a single row for a team photograph. The team captain mu
 > The captain has $1$ possible position, the goalkeeper has $2$ ends, and the remaining $9$ athletes can occupy the remaining $9$ places in $9!$ ways. Total $\boxed{2\cdot9!=725\,760}$.
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 > - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
 > - [[Math/Combinatorics/Permutation Formula - Practice 3 - Festival Volunteer Roles|Permutation Formula - Practice 3 - Festival Volunteer Roles]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Arrangements with opposite end and centre constraints|Arrangements with opposite end and centre constraints]]
+> - [[Math/Counting Methods/Arranging passengers with a fixed driver|Arranging passengers with a fixed driver]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

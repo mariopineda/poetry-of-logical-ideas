@@ -76,12 +76,13 @@ An initial rule gives Player A the win when the sum is **at most 5**, and Player
 > The other 18 outcomes give an odd sum, so $P(\text{odd})=\frac12$. Each roll is covered by exactly one rule and both players are equally likely to win.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Independent spinner outcomes without a picture|Independent spinner outcomes without a picture]]
+> - [[Math/Probability/Multiplying probabilities of independent events|Multiplying probabilities of independent events]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Designing a fair spinner game|Designing a fair spinner game]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -73,7 +73,8 @@ and state **every restriction inherited from the original expression**, even if 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Detecting a missed restriction during cancellation|Detecting a missed restriction during cancellation]]
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

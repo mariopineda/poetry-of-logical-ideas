@@ -156,4 +156,4 @@ $$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Sinusoidal Functions/Evaluating a periodic daylight model|Evaluating a periodic daylight model]]

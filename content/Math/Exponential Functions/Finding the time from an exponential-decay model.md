@@ -58,12 +58,13 @@ The mass of a substance remaining after $t$ hours follows $M(t)=360(0.5)^{t/5}$ 
 > $45/360=1/8=(1/2)^3$, so $t/5=3$, giving $\boxed{15\text{ h}}$. The exponent $t/5$ counts the number of five-hour half-lives.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Doubling period of an exponential culture|Doubling period of an exponential culture]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

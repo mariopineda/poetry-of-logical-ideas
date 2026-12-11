@@ -66,12 +66,12 @@ How many hands contain **at least two dragon cards**?
 > $$\boxed{252+36=288}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 13 - Five-Card Suit and Rank Counts|Combinations - Practice 13 - Five-Card Suit and Rank Counts]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 13 - Five-Card Suit and Rank Counts|Combinations - Practice 13 - Five-Card Suit and Rank Counts]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

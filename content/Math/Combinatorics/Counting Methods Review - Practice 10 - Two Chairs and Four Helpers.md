@@ -55,12 +55,12 @@ How many distinct staffing groups and assignments are possible?
 > $$5\cdot7\cdot\binom{10}4=35\cdot210=\boxed{7350}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 9 - Student Media Committee|Combinations - Practice 9 - Student Media Committee]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 9 - Student Media Committee|Combinations - Practice 9 - Student Media Committee]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

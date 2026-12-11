@@ -65,12 +65,13 @@ Of the following transformations, determine which **always leaves all three labe
 > A horizontal scaling changes the $x$-coordinates to $-2$, $-\frac12$ and $\frac32$. An upward shift changes each $y$-coordinate from $0$ to $2$; a rightward shift changes each $x$-coordinate by $2$. Those transformations therefore do not fix all three labelled points.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Intersections of two vertically scaled curves|Intersections of two vertically scaled curves]]
+> - [[Math/Exponential Functions/Invariant characteristics under a vertical scale change|Invariant characteristics under a vertical scale change]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -60,6 +60,7 @@ A water-quality sensor uses the logarithmic relationship $\log_a 49=k$, where $a
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Power form of a logarithmic relation|Power form of a logarithmic relation]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Explaining a variable-base logarithmic identity|Explaining a variable-base logarithmic identity]]
 

@@ -70,4 +70,7 @@ Solve $4\cos\theta+2=0$ for **all real** $\theta$. Give the complete general sol
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Trigonometric Functions/Factoring a trigonometric equation on an interval|Factoring a trigonometric equation on an interval]]
+> - [[Math/Trigonometry/Locating an incomplete trigonometric solution|Locating an incomplete trigonometric solution]]
+> - [[Math/Trigonometry/Trigonometric Functions/Solving a secant quadratic and general angle solutions|Solving a secant quadratic and general angle solutions]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 12|Unit Circle and Trigonometric Ratios 12]]

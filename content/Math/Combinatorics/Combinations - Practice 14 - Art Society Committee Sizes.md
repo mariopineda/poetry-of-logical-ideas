@@ -78,7 +78,7 @@ A neighbourhood art society has **five women and four men** available for commit
 > $$\binom40\binom54+\binom41\binom53+\binom42\binom52=\boxed{105}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 4 - Intergrade Environment Committee|Combinations - Practice 4 - Intergrade Environment Committee]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

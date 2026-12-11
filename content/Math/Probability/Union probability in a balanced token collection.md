@@ -59,13 +59,16 @@ A bag has 12 equally likely tokens showing one of four symbols (star, moon, leaf
 > There are 3 star tokens and 4 gold tokens, with the gold star counted in both groups. Inclusion-exclusion gives $P(\text{star}\cup\text{gold})=\frac{3+4-1}{12}=\boxed{\frac12}$.
 
 > [!abstract] Review First
+> - [[Math/Probability/Probability of selecting one of two colours|Probability of selecting one of two colours]]
+> - [[Math/Probability/Identifying mutually exclusive event pairs|Identifying mutually exclusive event pairs]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 7 - Workshop Preferences|Set Theory - Venn - Practice 7 - Workshop Preferences]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]
+> - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

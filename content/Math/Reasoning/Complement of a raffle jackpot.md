@@ -59,7 +59,7 @@ A museum fundraiser sells sealed envelopes. A small number contain a grand-prize
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Complement of a subset within a fixed universe|Complement of a subset within a fixed universe]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

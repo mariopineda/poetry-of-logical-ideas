@@ -64,12 +64,13 @@ Determine an equation for $g(x)$ in terms of $f(x)$ and justify it using corresp
 > $$g(x)=\frac12 f\!\left(\frac{2x}{3}\right).$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Recognizing a combined graph transformation|Recognizing a combined graph transformation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

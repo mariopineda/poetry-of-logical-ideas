@@ -60,11 +60,13 @@ A polynomial function has a zero at $x=3$ with multiplicity $3$, has a negative 
 > This has a zero of multiplicity exactly $3$ at $x=3$, degree $4$, negative leading coefficient, and tends to $-\infty$ at both ends. Continuity therefore guarantees an absolute maximum.
 
 > [!abstract] Review First
+> - [[Math/Polynomial Functions/Determining the roots and behaviour of a cubic model|Determining the roots and behaviour of a cubic model]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 1|Polynomial Functions - Analyzing a Polynomial Equation 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Polynomial Functions/Minimum degree and end behaviour from a triple root|Minimum degree and end behaviour from a triple root]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Cubic Function 1|Polynomial Functions - Analyzing a Cubic Function 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

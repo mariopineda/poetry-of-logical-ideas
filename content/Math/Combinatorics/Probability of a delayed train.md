@@ -64,7 +64,8 @@ A transit operator categorizes each trip as **early**, **on time**, or **late**.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Probability of the third exclusive result|Probability of the third exclusive result]]
+> - [[Math/Combinatorics/Complementary outcomes in a three-result match|Complementary outcomes in a three-result match]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -67,4 +67,4 @@ Write the exact number of possible prize-draw outcomes in **permutation notation
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting Methods Review - Practice 4 - Ordered Prize Tickets|Counting Methods Review - Practice 4 - Ordered Prize Tickets]]

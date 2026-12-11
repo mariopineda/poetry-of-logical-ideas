@@ -70,7 +70,8 @@ Determine the **central angle** swept out (a) exactly in radians and (b) to the 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Locating a sensor on a rotating boom|Locating a sensor on a rotating boom]]
+> - [[Math/Trigonometry/Trigonometric Functions/Arc length and central angle of a turntable|Arc length and central angle of a turntable]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

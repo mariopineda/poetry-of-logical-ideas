@@ -66,4 +66,5 @@ Condense $\log_4(x+3)+\log_4(x-5)$ into a single logarithm. State the domain of 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Logarithmic Functions/Solving a difference of logarithms|Solving a difference of logarithms]]
+> - [[Math/Logarithmic Functions/Solving a logarithmic difference equation with restrictions|Solving a logarithmic difference equation with restrictions]]

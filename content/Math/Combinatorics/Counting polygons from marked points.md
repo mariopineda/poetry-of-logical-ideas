@@ -58,11 +58,13 @@ Eight distinct points are marked on the circumference of a circle, with no three
 > Every selection of three vertices forms a triangle and every selection of four vertices forms a quadrilateral. Thus $\binom83+\binom84=56+70=\boxed{126}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
+> - [[Math/Combinatorics/Which counting situations are combinations|Which counting situations are combinations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Counting polygon designs from seven anchor points|Counting polygon designs from seven anchor points]]
 > - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
 > - [[Math/Combinatorics/Combinations - Practice 7 - Counting Polygon Diagonals|Combinations - Practice 7 - Counting Polygon Diagonals]]
 

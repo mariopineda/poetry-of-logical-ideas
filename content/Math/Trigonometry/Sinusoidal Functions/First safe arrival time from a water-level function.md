@@ -73,7 +73,7 @@ Determine the **earliest time after midnight** when the boat may enter. Give you
 > This is about $05{:}19$ local time (the decimal-hour result is primary).
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Sinusoidal Functions/Evaluating a periodic daylight model|Evaluating a periodic daylight model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

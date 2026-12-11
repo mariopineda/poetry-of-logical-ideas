@@ -59,6 +59,8 @@ For $b>1$, $p>0$, and $q>0$, write $\log_b p+3\log_b(bq)-2$ as a single logarith
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
+> - [[Math/Relations and Functions/Writing a log expression as one logarithm|Writing a log expression as one logarithm]]
 > - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

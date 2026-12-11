@@ -69,7 +69,7 @@ Determine the values of **A** and **B**, then show the complete grid. Explain ho
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Logical Reasoning/Completing a four-by-four logic grid|Completing a four-by-four logic grid]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

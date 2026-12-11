@@ -70,6 +70,8 @@ How many visibly different orders of the five prints are possible? Show why trea
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Distinguishable arrangements of a repeated-letter word|Distinguishable arrangements of a repeated-letter word]]
+> - [[Math/Permutations and Combinations/Permutations with identical objects|Permutations with identical objects]]
 > - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

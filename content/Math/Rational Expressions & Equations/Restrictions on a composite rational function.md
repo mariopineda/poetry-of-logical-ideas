@@ -54,11 +54,12 @@ Let $g(u)=\dfrac{-12}{u-5}+2$ and $f(x)=x^2-2x-3$. Determine all non-permissible
 > The outer function is undefined when its input is $5$. Thus $f(x)\ne5$, so $x^2-2x-3\ne5$, equivalently $(x-4)(x+2)\ne0$. Hence $\boxed{x\ne4,\ -2}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Evaluating a composite function inside a sum|Evaluating a composite function inside a sum]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Composition of Functions/Restrictions on the domain of a composition|Restrictions on the domain of a composition]]
 > - [[Math/Rational Expressions & Equations/Factoring a rational expression without losing restrictions|Factoring a rational expression without losing restrictions]]
 > - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
 

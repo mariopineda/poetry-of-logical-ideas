@@ -71,7 +71,7 @@ $$C=\{0,3,6,9,12,15,18\}.$$
 > The A-only elements are $\{-9,-6,-3\}$, and the C-only elements are $\{15,18\}$. The region sizes check: $3+5+2=10$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

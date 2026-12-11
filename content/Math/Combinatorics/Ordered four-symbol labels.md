@@ -62,14 +62,17 @@ A jewellery workshop makes four-letter product tags using distinct letters from 
 > A permutation is appropriate because, for example, SILV and SVIL are different tags.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle 9 - Archive Access Codes|Fundamental Counting Principle 9 - Archive Access Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Assigning three distinct committee offices|Assigning three distinct committee offices]]
+> - [[Math/Combinatorics/Nonrepeating workshop serial suffixes|Nonrepeating workshop serial suffixes]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 14 - Research Team Lineup|Counting Methods Review - Practice 14 - Research Team Lineup]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Counting PIN lengths without repetition|Counting PIN lengths without repetition]]
+> - [[Math/Permutations and Combinations/Counting ordered codes of several possible lengths|Counting ordered codes of several possible lengths]]

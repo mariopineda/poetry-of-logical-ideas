@@ -61,7 +61,8 @@ A weather station predicted rain correctly on 74 of 250 monitored days. Treat ea
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Odds against a successful delivery|Odds against a successful delivery]]
+> - [[Math/Combinatorics/Odds against a successful quality check|Odds against a successful quality check]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

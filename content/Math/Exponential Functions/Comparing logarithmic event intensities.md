@@ -62,9 +62,11 @@ On a logarithmic intensity scale, the event intensity is modelled by $I=I_0 10^M
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Logarithmic Functions/Comparing earthquake intensities logarithmically|Comparing earthquake intensities logarithmically]]
+> - [[Math/Exponential Functions/Comparing intensity on a logarithmic scale|Comparing intensity on a logarithmic scale]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Comparing measurements on a base-ten intensity scale|Comparing measurements on a base-ten intensity scale]]
+> - [[Math/Logarithmic Functions/Comparing sound pressure intensity levels|Comparing sound pressure intensity levels]]

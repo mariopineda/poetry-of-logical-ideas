@@ -67,9 +67,11 @@ and determine $a$, $b$, and $c$ by division or coefficient comparison.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomial Functions/Factoring a cubic when one zero is known|Factoring a cubic when one zero is known]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Polynomial Functions/Determining a hidden polynomial coefficient and largest zero|Determining a hidden polynomial coefficient and largest zero]]
+> - [[Math/Polynomials/Factoring a fourth-degree polynomial using a root|Factoring a fourth-degree polynomial using a root]]
+> - [[Math/Polynomials/Recovering a repeated polynomial zero|Recovering a repeated polynomial zero]]

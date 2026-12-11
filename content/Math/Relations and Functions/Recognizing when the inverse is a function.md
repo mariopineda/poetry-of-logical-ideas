@@ -66,7 +66,8 @@ Determine **which two graphs** have inverse relations that are functions on thei
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Restricting a quadratic for an inverse function|Restricting a quadratic for an inverse function]]
+> - [[Math/Relations and Functions/Selecting a one-to-one branch of a parabola|Selecting a one-to-one branch of a parabola]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

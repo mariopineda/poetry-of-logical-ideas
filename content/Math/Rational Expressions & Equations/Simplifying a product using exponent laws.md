@@ -81,6 +81,7 @@ Any option from the left column may be paired with any option from the right col
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Rational Expressions and Equations/Simplifying products of algebraic powers|Simplifying products of algebraic powers]]
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

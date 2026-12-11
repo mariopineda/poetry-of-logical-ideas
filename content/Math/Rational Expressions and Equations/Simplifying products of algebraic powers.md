@@ -70,6 +70,7 @@ $$\frac{8m^5n^2}{3p^3}\times\frac{9p^5}{12m^2n^4}.$$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Rational Expressions & Equations/Simplifying a product using exponent laws|Simplifying a product using exponent laws]]
 > - [[Math/Rational Expressions & Equations/Factoring a rational expression without losing restrictions|Factoring a rational expression without losing restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

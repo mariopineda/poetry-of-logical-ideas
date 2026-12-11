@@ -80,7 +80,8 @@ A new graph is defined by $g(x)=-f(-x)$. Expand and simplify $g(x)$ and explain 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
+> - [[Math/Relations and Functions/Tracking quadrants through three changes|Tracking quadrants through three changes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

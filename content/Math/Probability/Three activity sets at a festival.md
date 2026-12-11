@@ -66,11 +66,13 @@ At a nature festival, 54 visitors reported participating in archery ($A$), climb
 > The total in $B$ is $7+6+4+4=\boxed{21}$. The universe check is $8+7+18+6+5+4+4+2=54$, as required.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Finding only-one-event probability from survey totals|Finding only-one-event probability from survey totals]]
+> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Reasoning/Three-set survey with overlapping festival activities|Three-set survey with overlapping festival activities]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

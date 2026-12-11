@@ -63,10 +63,12 @@ where $t$ is the number of hours after midnight and $T$ is measured in degrees C
 
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
+> - [[Math/Sinusoidal Functions/Interpreting a zero in a cyclical illumination model|Interpreting a zero in a cyclical illumination model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometric Functions/Elapsed time between two sinusoidal temperatures|Elapsed time between two sinusoidal temperatures]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 1|Sinusoidal Functions - Characteristics from an Equation 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

@@ -59,7 +59,7 @@ How many distinct labels can be printed?
 > $$2\cdot25^2\cdot10^3=\boxed{1\,250\,000}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 7 - Regional Observatory IDs|Permutations with Restrictions - Practice 7 - Regional Observatory IDs]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -69,4 +69,5 @@ How many distinct labels can be printed?
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting Methods Review - Practice 12 - Binary Smart-Lock Tiles|Counting Methods Review - Practice 12 - Binary Smart-Lock Tiles]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 15 - Trail Permit Number Formats|Counting Methods Review - Practice 15 - Trail Permit Number Formats]]

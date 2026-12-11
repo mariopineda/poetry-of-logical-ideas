@@ -60,9 +60,12 @@ A school chess team estimates that its next match will end in a win with probabi
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Probability of a delayed train|Probability of a delayed train]]
+> - [[Math/Probability/Probability of the third exclusive result|Probability of the third exclusive result]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Exactly one sensor activates|Exactly one sensor activates]]
+> - [[Math/Combinatorics/Expected number of missed training days|Expected number of missed training days]]
+> - [[Math/Probability/Exactly one successful attempt|Exactly one successful attempt]]

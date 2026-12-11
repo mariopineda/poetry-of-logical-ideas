@@ -60,11 +60,14 @@ Express $7=2^{3x-5}$ as an equivalent logarithmic equation. Then isolate $x$ exa
 > By the definition of a logarithm, $\boxed{\log_2 7=3x-5}$. Hence $\boxed{x=\frac{5+\log_2 7}{3}}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
+> - [[Math/Logarithmic Functions/Converting an exponential relation to logarithmic form|Converting an exponential relation to logarithmic form]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Exponential Functions/Beginning a logarithmic solution|Beginning a logarithmic solution]]
+> - [[Math/Relations and Functions/Changing exponential form to logarithmic form|Changing exponential form to logarithmic form]]
 > - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

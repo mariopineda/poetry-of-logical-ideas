@@ -50,7 +50,7 @@ A campus café's snack special includes **one of three wraps** and **one of five
 > $$3\cdot5=\boxed{15\text{ specials}}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutation Formula - Practice 7 - Miscounted Trail Lunches|Permutation Formula - Practice 7 - Miscounted Trail Lunches]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

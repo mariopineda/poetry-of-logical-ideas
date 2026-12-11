@@ -81,12 +81,13 @@ Determine $a$, $b$, and $k$, then write the transformation equation **in terms o
 > Both graphs are straight between the matching vertices, so these correspondences verify the complete transformed graph. The domain changes from $\boxed{[-4,0]}$ to $\boxed{[-2,0]}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Identifying Combined Graph Stretches|Identifying Combined Graph Stretches]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

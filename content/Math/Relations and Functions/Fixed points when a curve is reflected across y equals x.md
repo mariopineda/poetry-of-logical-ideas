@@ -65,12 +65,14 @@ The original graph of $y=f(x)$ is shown below. It will be reflected across the l
 > Therefore there are $\boxed{3}$ invariant points. The coordinates are $\boxed{(-3,-3),\ (1,1),\ (4,4)}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Finding a point unchanged by inversion|Finding a point unchanged by inversion]]
+> - [[Math/Relations and Functions/Images of a point under three reflections|Images of a point under three reflections]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Invariant point under reflection in y equals x|Invariant point under reflection in y equals x]]
+> - [[Math/Relations and Functions/Fixed points of a reflection in the line y equals x|Fixed points of a reflection in the line y equals x]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

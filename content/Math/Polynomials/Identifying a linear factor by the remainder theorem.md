@@ -59,7 +59,7 @@ Consider the polynomial $p(x)=2x^3+7x^2-7x-12$. Determine **one nontrivial linea
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Identifying a polynomial factor from its zeros|Identifying a polynomial factor from its zeros]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

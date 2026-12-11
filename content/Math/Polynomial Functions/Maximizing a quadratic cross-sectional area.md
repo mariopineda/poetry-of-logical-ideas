@@ -76,7 +76,7 @@ The channel's cross-sectional area is $A(x)=x(36-2x)$. Determine the side height
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomial Functions/Maximizing an open-top box volume|Maximizing an open-top box volume]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

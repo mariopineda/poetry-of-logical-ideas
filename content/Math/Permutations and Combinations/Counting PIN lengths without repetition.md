@@ -65,12 +65,13 @@ A device permits a PIN consisting of three or four digits chosen from 1 through 
 > A leading digit is always allowed here; these are PINs, not integers subject to a nonzero leading-digit rule.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Nonrepeating workshop serial suffixes|Nonrepeating workshop serial suffixes]]
+> - [[Math/Combinatorics/Ordered four-symbol labels|Ordered four-symbol labels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Counting ordered codes of several possible lengths|Counting ordered codes of several possible lengths]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

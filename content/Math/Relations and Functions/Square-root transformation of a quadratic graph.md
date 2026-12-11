@@ -73,9 +73,11 @@ For the transformation $g(x)=\sqrt{f(x)}$, use the graph and algebra to **determ
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Domain and fixed points under a square-root transform|Domain and fixed points under a square-root transform]]
+> - [[Math/Relations and Functions/Square-root transformation of a parabola|Square-root transformation of a parabola]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Invariant points under a square-root transformation|Invariant points under a square-root transformation]]
+> - [[Math/Relations and Functions/Range implications of a square-root graph|Range implications of a square-root graph]]

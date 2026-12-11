@@ -60,12 +60,15 @@ $$\log_4(x+1)-\log_4(x-3)=2.$$
 > The domain requires $x+1>0$ and $x-3>0$, so $x>3$. Combine logs: $\log_4\!\left(\frac{x+1}{x-3}\right)=2$. Thus $(x+1)/(x-3)=16$, hence $x+1=16x-48$, $49=15x$, and $\boxed{x=49/15\approx3.27}$. This is permitted since $49/15>3$.
 
 > [!abstract] Review First
+> - [[Math/Logarithmic Functions/Condensing a logarithm sum|Condensing a logarithm sum]]
+> - [[Math/Logarithmic Functions/Combining logarithms into a single expression|Combining logarithms into a single expression]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Solving a difference of logarithms|Solving a difference of logarithms]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

@@ -77,6 +77,7 @@ How many different survey kits can the team assemble? **Show the multiplication 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Fundamental Counting Principle/Counting custom bicycle configurations|Counting custom bicycle configurations]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 9 - Archive Access Codes|Fundamental Counting Principle 9 - Archive Access Codes]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 11 - Light Sculpture Presets|Fundamental Counting Principle 11 - Light Sculpture Presets]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 12 - Robot Delivery Routes|Fundamental Counting Principle 12 - Robot Delivery Routes]]

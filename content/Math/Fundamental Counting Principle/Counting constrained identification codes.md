@@ -63,14 +63,23 @@ Determine the number of possible identifiers and explain the number of choices f
 > Repetition is allowed, so later positions still have ten choices even if a digit has already appeared.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 7 - Regional Observatory IDs|Permutations with Restrictions - Practice 7 - Regional Observatory IDs]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 9 - Archive Access Codes|Fundamental Counting Principle 9 - Archive Access Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Comparing two serial-number systems|Comparing two serial-number systems]]
+> - [[Math/Combinatorics/Counting alternative meal bundles|Counting alternative meal bundles]]
+> - [[Math/Combinatorics/Counting restricted access identifiers|Counting restricted access identifiers]]
+> - [[Math/Counting Methods/Counting three-part exhibit descriptions|Counting three-part exhibit descriptions]]
+> - [[Math/Permutations and Combinations/Comparing the number of formatted access codes|Comparing the number of formatted access codes]]
+> - [[Math/Permutations and Combinations/Counting combinations of clothing choices|Counting combinations of clothing choices]]
+> - [[Math/Permutations and Combinations/Counting identification codes with fixed prefixes|Counting identification codes with fixed prefixes]]
+> - [[Math/Permutations and Combinations/Counting outcomes of repeated independent events|Counting outcomes of repeated independent events]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 14 - Four-Digit Race Numbers|Fundamental Counting Principle 14 - Four-Digit Race Numbers]]

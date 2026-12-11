@@ -58,7 +58,8 @@ An arch profile is modeled by $f(x)=-3(x+4)^2+7$. Provide two different maximal 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Recognizing when the inverse is a function|Recognizing when the inverse is a function]]
+> - [[Math/Relations and Functions/Restricting a quadratic for an inverse function|Restricting a quadratic for an inverse function]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -62,7 +62,8 @@ Calculate the **entire perimeter** of the swept region, including both curved ed
 > Hence the total perimeter, to the nearest centimetre, is $\boxed{47\text{ cm}}$. The two straight segments must not be omitted.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Arc length and central angle of a turntable|Arc length and central angle of a turntable]]
+> - [[Math/Trigonometric Functions/Locating a sensor on a rotating boom|Locating a sensor on a rotating boom]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

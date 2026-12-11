@@ -65,12 +65,15 @@ Solve $2\sin^2x=\sin x$ on the half-open interval $[-\pi,\pi)$. Show the algebra
 > The half-open endpoint convention is essential.
 
 > [!abstract] Review First
+> - [[Math/Trigonometric Functions/General solutions to a cosine equation|General solutions to a cosine equation]]
+> - [[Math/Trigonometry/Solving a restricted cosine equation|Solving a restricted cosine equation]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 7|Unit Circle and Trigonometric Ratios 7]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Locating an incomplete trigonometric solution|Locating an incomplete trigonometric solution]]
+> - [[Math/Trigonometry/Trigonometric Functions/Solving a secant quadratic and general angle solutions|Solving a secant quadratic and general angle solutions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

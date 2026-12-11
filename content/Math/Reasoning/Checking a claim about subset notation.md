@@ -73,11 +73,13 @@ Determine **which statements are true**, and explain why the others are false:
 > The true statements are $\boxed{2\text{ and }4}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Illustrating disjoint sets with a Venn diagram|Illustrating disjoint sets with a Venn diagram]]
+> - [[Math/Sets and Logic/Complement of a subset within a fixed universe|Complement of a subset within a fixed universe]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Reasoning/Testing relationships among number sets|Testing relationships among number sets]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
 

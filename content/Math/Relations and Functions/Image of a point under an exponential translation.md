@@ -61,7 +61,8 @@ The function is $f(x)=2\cdot3^x$, and $P(2,18)$ lies on its graph. The graph is 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Translating a point on an exponential curve|Translating a point on an exponential curve]]
+> - [[Math/Relations and Functions/Vertex after two translations|Vertex after two translations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

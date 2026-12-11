@@ -57,15 +57,18 @@ A survey finds that $76\%$ of people own a laptop, $71\%$ own a tablet, and $19\
 > The overlap is $71\%-19\%=52\%$, so the events are **not** mutually exclusive. The union is $76\%+71\%-52\%=\boxed{95\%}$.
 
 > [!abstract] Review First
+> - [[Math/Probability/Probability of selecting one of two colours|Probability of selecting one of two colours]]
 > - [[Math/Probability/Identifying mutually exclusive event pairs|Identifying mutually exclusive event pairs]]
 > - [[Math/Probability/Converting a probability to odds in favour|Converting a probability to odds in favour]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Either a triangle or a blue token|Either a triangle or a blue token]]
+> - [[Math/Probability/Union probability in a balanced token collection|Union probability in a balanced token collection]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
+> - [[Math/Probability/Finding only-one-event probability from survey totals|Finding only-one-event probability from survey totals]]

@@ -156,6 +156,7 @@ $$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Trigonometric Functions/Determining a sine phase shift from extrema|Determining a sine phase shift from extrema]]
 > - [[Math/Sinusoidal Functions/Evaluating a periodic daylight model|Evaluating a periodic daylight model]]
 > - [[Math/Trigonometric Functions/Amplitude and midline for a rotating wheel marker|Amplitude and midline for a rotating wheel marker]]
 > - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]

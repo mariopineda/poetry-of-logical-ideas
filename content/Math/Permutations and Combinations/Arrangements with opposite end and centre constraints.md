@@ -63,6 +63,8 @@ For a concert poster, 11 soloists stand in a single row. The shortest soloist mu
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Counting Methods/Two coordinators at opposite ends|Two coordinators at opposite ends]]
+> - [[Math/Combinatorics/Arranging a photograph with two designated positions|Arranging a photograph with two designated positions]]
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits|Permutations with Restrictions - Practice 3 - Alternating Observatory Exhibits]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

@@ -60,6 +60,8 @@ A point $P(2,9)$ lies on $y=b^x$, where $b>1$. A new curve is defined by $y-4=b^
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Relations and Functions/Transforming a Point on an Exponential Graph|Transforming a Point on an Exponential Graph]]
+> - [[Math/Relations and Functions/Image of a point under an exponential translation|Image of a point under an exponential translation]]
 > - [[Math/Relations and Functions/Domain and range after stretching and reflecting|Domain and range after stretching and reflecting]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

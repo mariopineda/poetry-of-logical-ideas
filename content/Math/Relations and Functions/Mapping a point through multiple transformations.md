@@ -63,12 +63,14 @@ Find the corresponding point on $g$. Show your horizontal and vertical calculati
 > Set the input of $f$ equal to $-2$: $5x-10=-2$, so $x=8/5=1.6$. The output is $-2(7)+4=-10$. The image point is $\boxed{(1.6,-10)}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Finding the horizontal parameter from a mapped point|Finding the horizontal parameter from a mapped point]]
+> - [[Math/Relations and Functions/Mapping a point after two transformations|Mapping a point after two transformations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

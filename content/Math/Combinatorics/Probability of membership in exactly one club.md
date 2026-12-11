@@ -57,14 +57,18 @@ A college survey reports that $74$ students joined the photography club, $58$ jo
 > The number in hiking only is $58-22=36$. The survey total is $74+58-22=110$. Therefore $P(\text{hiking only})=\frac{36}{110}\approx\boxed{0.33}$ (nearest hundredth).
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]
+> - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Finding only-one-event probability from survey totals|Finding only-one-event probability from survey totals]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Probability/Three activity sets at a festival|Three activity sets at a festival]]
+> - [[Math/Reasoning/Three-set survey with overlapping festival activities|Three-set survey with overlapping festival activities]]
+> - [[Math/Reasoning/Two overlapping gallery memberships|Two overlapping gallery memberships]]
+> - [[Math/Sets and Logic/Using a Venn diagram to solve for a missing category|Using a Venn diagram to solve for a missing category]]

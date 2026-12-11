@@ -67,7 +67,7 @@ Determine the $y$-intercept of $f^{-1}$ to the nearest hundredth, and explain ho
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Intercept of an inverse exponential model|Intercept of an inverse exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

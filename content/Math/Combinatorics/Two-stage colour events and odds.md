@@ -90,7 +90,8 @@ Two independently inherited features of a garden plant are being studied. Upperc
 > Add the two disjoint cases: $\boxed{\frac{13}{25}=0.52}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
+> - [[Math/Probability/Converting survey probability to odds|Converting survey probability to odds]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

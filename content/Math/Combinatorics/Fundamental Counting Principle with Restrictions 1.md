@@ -94,6 +94,16 @@ How many security codes are possible if the first digit must be \(4\) and the la
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Comparing two serial-number systems|Comparing two serial-number systems]]
+> - [[Math/Combinatorics/Counting alternative meal bundles|Counting alternative meal bundles]]
+> - [[Math/Combinatorics/Counting restricted access identifiers|Counting restricted access identifiers]]
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes|Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes]]
+> - [[Math/Counting Methods/Counting three-part exhibit descriptions|Counting three-part exhibit descriptions]]
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
+> - [[Math/Permutations and Combinations/Comparing the number of formatted access codes|Comparing the number of formatted access codes]]
+> - [[Math/Permutations and Combinations/Counting combinations of clothing choices|Counting combinations of clothing choices]]
+> - [[Math/Permutations and Combinations/Counting identification codes with fixed prefixes|Counting identification codes with fixed prefixes]]
+> - [[Math/Permutations and Combinations/Counting outcomes of repeated independent events|Counting outcomes of repeated independent events]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 1|Fundamental Counting Principle 1]]
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
@@ -103,6 +113,5 @@ How many security codes are possible if the first digit must be \(4\) and the la
 > - [[Math/Combinatorics/Counting Odd Natural Numbers 1|Counting Odd Natural Numbers 1]]
 > - [[Math/Combinatorics/Counting Odd Natural Numbers 2|Counting Odd Natural Numbers 2]]
 > - [[Math/Combinatorics/Counting Odd Natural Numbers 3|Counting Odd Natural Numbers 3]]
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes|Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 9 - Archive Access Codes|Fundamental Counting Principle 9 - Archive Access Codes]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 13 - Festival Pass Identifiers|Fundamental Counting Principle 13 - Festival Pass Identifiers]]

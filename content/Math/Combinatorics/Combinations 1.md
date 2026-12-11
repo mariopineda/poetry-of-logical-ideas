@@ -86,7 +86,6 @@ Consider a circle with five points marked on the circumference.
 > - [[Math/Combinatorics/Combinations 2|Combinations 2]]
 > - [[Math/Combinatorics/Combinations - Practice 11 - Connect-Thirteen Geometry|Combinations - Practice 11 - Connect-Thirteen Geometry]]
 > - [[Math/Combinatorics/Combinations - Polygon Diagonals 1|Combinations - Polygon Diagonals 1]]
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 > - [[Math/Permutations and Combinations/Counting polygon designs from seven anchor points|Counting polygon designs from seven anchor points]]
 > - [[Math/Combinatorics/Selecting a gallery review panel|Selecting a gallery review panel]]
 > - [[Math/Combinatorics/Which counting situations are combinations|Which counting situations are combinations]]
@@ -94,9 +93,10 @@ Consider a circle with five points marked on the circumference.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 > - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
 > - [[Math/Combinatorics/Pascal's Triangle|Pascal's Triangle]]
-> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 > - [[Math/Combinatorics/Combinations - Playing Card Hands 1|Combinations - Playing Card Hands 1]]
 > - [[Math/Combinatorics/Combinations - Research Team 1|Combinations - Research Team 1]]
 > - [[Math/Permutations and Combinations/Pair counts and one-to-one symbol encodings|Pair counts and one-to-one symbol encodings]]

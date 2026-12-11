@@ -52,12 +52,11 @@ How many distinguishable sequences of the 12 prints are possible?
 > $$\frac{12!}{4!\,4!\,4!}=\boxed{34\,650}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 3 - Words and Repeated Letters|Identical-Object Permutations - Practice 3 - Words and Repeated Letters]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 3 - Words and Repeated Letters|Identical-Object Permutations - Practice 3 - Words and Repeated Letters]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 6 - Paired Paper Lanterns|Counting Methods Review - Practice 6 - Paired Paper Lanterns]]
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 2 - Soccer Season Records|Identical-Object Permutations - Practice 2 - Soccer Season Records]]
 

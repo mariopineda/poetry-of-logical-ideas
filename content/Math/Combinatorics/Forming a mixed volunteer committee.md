@@ -58,14 +58,18 @@ An environmental society has $5$ coordinators and $8$ volunteers. A four-person 
 > Choose each type separately and multiply: $\binom52\binom82=10(28)=\boxed{280}$ committees.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Choosing authorized workshop signers|Choosing authorized workshop signers]]
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Selecting a camera equipment bundle|Selecting a camera equipment bundle]]
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Committees with at most one staff member|Committees with at most one staff member]]
+> - [[Math/Combinatorics/Forming a field survey leadership team|Forming a field survey leadership team]]
+> - [[Math/Permutations and Combinations/Selecting a committee with a minimum-category quota|Selecting a committee with a minimum-category quota]]

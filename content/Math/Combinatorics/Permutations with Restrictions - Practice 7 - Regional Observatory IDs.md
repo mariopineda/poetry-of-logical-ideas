@@ -52,14 +52,15 @@ How many different record identifiers are possible?
 > $$3\cdot10^7=\boxed{30\,000\,000}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
 > - [[Math/Combinatorics/Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes|Permutations with Restrictions - Practice 6 - Wildlife Tracker Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
-> [!success] Build Toward
+> [!info] Explore Also
 > _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Combinatorics/Counting Methods Review - Practice 8 - Odd-Only Puzzle Lock|Counting Methods Review - Practice 8 - Odd-Only Puzzle Lock]]
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 8 - Library Book Return Codes|Permutations with Restrictions - Practice 8 - Library Book Return Codes]]

@@ -57,12 +57,13 @@ An instrument assigns a level $L$ to a signal intensity $I$ using $I=I_0 10^L$, 
 > Since $I_2/I_1=1/250$, we have $10^{L_2-L_1}=1/250$. Taking base-ten logs gives $L_2-6.4=-\log_{10}250$, hence $L_2=6.4-2.39794\ldots=\boxed{4.0}$ to the nearest tenth. $I_0$ cancels from the ratio.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Comparing intensity on a logarithmic scale|Comparing intensity on a logarithmic scale]]
+> - [[Math/Exponential Functions/Comparing logarithmic event intensities|Comparing logarithmic event intensities]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Logarithmic Functions/Comparing sound pressure intensity levels|Comparing sound pressure intensity levels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

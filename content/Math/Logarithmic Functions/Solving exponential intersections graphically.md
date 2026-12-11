@@ -84,3 +84,6 @@ d) $2^{x+3}=3(3^{x-1})$
 
 > [!success] Build Toward
 > - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]

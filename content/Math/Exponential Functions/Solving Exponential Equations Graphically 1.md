@@ -56,6 +56,9 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
 > - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

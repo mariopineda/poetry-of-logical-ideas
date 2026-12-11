@@ -67,11 +67,13 @@ Determine the exact coordinates of the new terminal-arm intersection. Explain th
 > The result is still on the unit circle, because $\left(-\frac45\right)^2+\left(\frac35\right)^2=1$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Approximating coordinates on the unit circle|Approximating coordinates on the unit circle]]
+> - [[Math/Trigonometry/Trigonometric Functions/Coordinates of a point on the unit circle|Coordinates of a point on the unit circle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometry/Trigonometric Functions/Rotation of a terminal arm on the unit circle|Rotation of a terminal arm on the unit circle]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 10|Unit Circle and Trigonometric Ratios 10]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

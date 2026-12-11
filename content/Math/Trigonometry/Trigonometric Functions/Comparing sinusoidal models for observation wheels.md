@@ -67,11 +67,14 @@ Model each passenger's height with $h(t)=a\cos[b(t-c)]+d$, where $t$ is measured
 > Therefore the **amplitude parameter $a$** and **vertical shift $d$** must differ in magnitude/value, while $\boxed{b=\pi/25}$ and $\boxed{c=0}$ may be the same. In these models, $\boxed{a_1=-8,\ a_2=-15;\ d_1=10,\ d_2=17}$.
 
 > [!abstract] Review First
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 3|Sinusoidal Function Transformations 3]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 1|Sinusoidal Functions - Equation from Characteristics 1]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 3|Sinusoidal Functions - Equation from Characteristics 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometric Functions/Height model for a rotating observation platform|Height model for a rotating observation platform]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and cycle length of a rotating marker|Amplitude and cycle length of a rotating marker]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and midline from maximum wheel height|Amplitude and midline from maximum wheel height]]
 

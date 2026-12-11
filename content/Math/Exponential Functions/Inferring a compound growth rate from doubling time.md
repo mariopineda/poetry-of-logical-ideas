@@ -56,12 +56,13 @@ A community fund grows from $7\,200\text{ dollars}$ to $14\,400\text{ dollars}$ 
 > The compound growth model gives $14400=7200(1+r)^9$. Hence $(1+r)^9=2$ and $r=2^{1/9}-1\approx0.0800597$. As a percent, the annual rate is $\boxed{8.01\%}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Modelling compound interest with annual growth|Modelling compound interest with annual growth]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Annual compound growth over nine years|Annual compound growth over nine years]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

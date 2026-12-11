@@ -71,7 +71,8 @@ Determine the **radius of the complete circle** (the tether length). Explain how
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Arc length and central angle of a turntable|Arc length and central angle of a turntable]]
+> - [[Math/Trigonometric Functions/Locating a sensor on a rotating boom|Locating a sensor on a rotating boom]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

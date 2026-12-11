@@ -79,7 +79,7 @@ How many begin with two F answers?
 > $$\frac{8!}{6!2!}=\boxed{28}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 1 - Coin Flip Patterns|Identical-Object Permutations - Practice 1 - Coin Flip Patterns]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -89,4 +89,5 @@ How many begin with two F answers?
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Counting Methods Review - Practice 16 - Constrained True-False Answer Keys|Counting Methods Review - Practice 16 - Constrained True-False Answer Keys]]
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 8 - Coloured Bead Row|Identical-Object Permutations - Practice 8 - Coloured Bead Row]]

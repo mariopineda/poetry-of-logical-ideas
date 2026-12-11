@@ -85,10 +85,13 @@ Explain why cancelling a factor does **not** make a previously excluded value pe
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Rational Expressions & Equations/Simplifying a rational quotient with restrictions|Simplifying a rational quotient with restrictions]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Holes and Vertical Asymptotes 1|Rational Functions - Holes and Vertical Asymptotes 1]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Multiple Holes and Restrictions 1|Rational Functions - Multiple Holes and Restrictions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
+> - [[Math/Rational Expressions and Equations/Dividing and simplifying rational expressions|Dividing and simplifying rational expressions]]
+> - [[Math/Rational Expressions and Equations/Recognizing all excluded values in a rational quotient|Recognizing all excluded values in a rational quotient]]

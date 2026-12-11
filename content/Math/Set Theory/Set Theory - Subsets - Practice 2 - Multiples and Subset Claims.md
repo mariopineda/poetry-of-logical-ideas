@@ -91,10 +91,10 @@ $$C=\{\text{multiples of 9 in }U\}.$$
 > - [[Math/Reasoning/Disjoint groups in a science club|Disjoint groups in a science club]]
 > - [[Math/Sets and Logic/Illustrating disjoint sets with a Venn diagram|Illustrating disjoint sets with a Venn diagram]]
 > - [[Math/Logical Reasoning/Proving a claim about disjoint groups|Proving a claim about disjoint groups]]
-> - [[Math/Set Theory/Set Theory - Subsets - Practice 8 - Positive and Negative Integers|Set Theory - Subsets - Practice 8 - Positive and Negative Integers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 10 - A Nest of Number Systems|Set Theory - Subsets - Practice 10 - A Nest of Number Systems]]
+> - [[Math/Set Theory/Set Theory - Subsets - Practice 8 - Positive and Negative Integers|Set Theory - Subsets - Practice 8 - Positive and Negative Integers]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]

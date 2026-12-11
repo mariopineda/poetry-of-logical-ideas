@@ -58,11 +58,13 @@ A gallery café offers $5$ sandwich types and $3$ drinks. A regular combo contai
 > Regular: $5\cdot3=15$. Deluxe: $5\cdot3\cdot4=60$. The two different combo types are disjoint cases, so $15+60=\boxed{75}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Combinatorics/Counting restricted access identifiers|Counting restricted access identifiers]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 > - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
 

@@ -63,7 +63,7 @@ Let $f(x)=x^2+2x+7$ and $g(x)=3x+2$. Express $(f\circ g)(x)$ in the form $ax^2+b
 > Comparison with $ax^2+bx+c$ yields $\boxed{a=9,\ b=18,\ c=15}$. The $y$-intercept is independently checked using $f(g(0))=f(2)=4+4+7=15$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Evaluating a composite function inside a sum|Evaluating a composite function inside a sum]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

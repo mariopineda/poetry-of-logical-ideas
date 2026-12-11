@@ -65,7 +65,8 @@ A redesigned spinner **removes the black sector**, **doubles the area of gold**,
 > The total new area is $2+4=6$ units, giving $P(\text{gold})=2/6=1/3$. The probability is not the same notation as the odds.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds against a coloured glass bead|Odds against a coloured glass bead]]
+> - [[Math/Combinatorics/Odds against a prize draw|Odds against a prize draw]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

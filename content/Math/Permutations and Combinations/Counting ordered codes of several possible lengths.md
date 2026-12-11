@@ -68,11 +68,13 @@ Write a single exact expression for the total number of valid keys and evaluate 
 > Combinations ignore the order of the symbols, so they do not count different arrangements of a selected subset.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Nonrepeating workshop serial suffixes|Nonrepeating workshop serial suffixes]]
+> - [[Math/Combinatorics/Ordered four-symbol labels|Ordered four-symbol labels]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Counting PIN lengths without repetition|Counting PIN lengths without repetition]]
 > - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 

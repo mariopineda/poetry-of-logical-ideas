@@ -70,7 +70,8 @@ The nine circles in the triangular number puzzle contain the digits $1$ through 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Logical Reasoning/Completing an addition-clue number grid|Completing an addition-clue number grid]]
+> - [[Math/Reasoning/Completing a translated magic square|Completing a translated magic square]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

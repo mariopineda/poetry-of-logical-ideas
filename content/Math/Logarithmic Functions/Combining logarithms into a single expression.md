@@ -69,10 +69,12 @@ as one logarithm $\log_b k$. Determine $k$ **to the nearest hundredth**. Show th
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Combining logarithms of equal bases|Combining logarithms of equal bases]]
 > - [[Math/Logarithmic Functions/Multiple equivalent representations of a logarithm|Multiple equivalent representations of a logarithm]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Logarithmic Functions/Solving a difference of logarithms|Solving a difference of logarithms]]
+> - [[Math/Logarithmic Functions/Solving a logarithmic difference equation with restrictions|Solving a logarithmic difference equation with restrictions]]

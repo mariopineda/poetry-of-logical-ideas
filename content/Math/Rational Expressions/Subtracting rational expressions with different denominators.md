@@ -59,11 +59,13 @@ Simplify $\dfrac{x+4}{x-2}-\dfrac{x-1}{x+3}$ as one rational expression. State a
 > Use the common denominator $(x-2)(x+3)$. The numerator is $(x+4)(x+3)-(x-1)(x-2)=x^2+7x+12-(x^2-3x+2)=10x+10$. Thus the result is $\boxed{\frac{10x+10}{(x-2)(x+3)}}$, with $\boxed{x\ne 2,-3}$.
 
 > [!abstract] Review First
+> - [[Math/Rational Expressions and Equations/Adding rational expressions with a common denominator|Adding rational expressions with a common denominator]]
 > - [[Math/Rational Expressions & Equations/Evaluating Rational Expressions 1|Evaluating Rational Expressions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Relations and Functions/Combining rational expressions|Combining rational expressions]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 5|Simplifying Rational Expressions 5]]
 > - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
 

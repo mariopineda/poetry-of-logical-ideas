@@ -58,12 +58,13 @@ Two archers take one independent shot each. Maya has a $0.55$ probability of hit
 > The two disjoint ways are Maya succeeds, Noah fails, or Maya fails, Noah succeeds. $P=0.55(0.70)+0.45(0.30)=0.385+0.135=\boxed{0.52}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
+> - [[Math/Combinatorics/Complementary outcomes in a three-result match|Complementary outcomes in a three-result match]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Exactly one sensor activates|Exactly one sensor activates]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -73,9 +73,11 @@ A rotating equipment boom is $80\text{ cm}$ long and sweeps through $120^\circ$.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Radius from a partial circular route|Radius from a partial circular route]]
+> - [[Math/Trigonometry/Trigonometric Functions/Central angle from distance around a circular track|Central angle from distance around a circular track]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Trigonometry/Trigonometric Functions/Perimeter of a swept annular sector|Perimeter of a swept annular sector]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]

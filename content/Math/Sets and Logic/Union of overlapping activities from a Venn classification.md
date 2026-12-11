@@ -64,12 +64,14 @@ How many people use the workshop **or** the music room (or both)? Determine $n(W
 > The fitness-only region ($6$) and neither region ($7$) are excluded. As a separate check, $n(U)=44$ and $44-6-7=31$.
 
 > [!abstract] Review First
+> - [[Math/Set Theory/Interpreting three Venn shading instructions|Interpreting three Venn shading instructions]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/Locating categories in a three-set diagram|Locating categories in a three-set diagram]]
+> - [[Math/Set Theory/Counting members in two electives but not a third|Counting members in two electives but not a third]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

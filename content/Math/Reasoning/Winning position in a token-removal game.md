@@ -59,7 +59,7 @@ Two players alternately remove $1$, $2$, or $3$ counters from a pile. The player
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/A winning strategy for a counter-removal game|A winning strategy for a counter-removal game]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -81,13 +81,13 @@ Which two line segments have **negative slopes**? Explain how you can tell from 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
 > - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
 > - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Relations and Functions/Linear Relations 1|Linear Relations 1]]
+> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
 > - [[Math/Slope and Rate of Change/Slope - Trail Elevation Profile|Slope - Trail Elevation Profile]]
+> - [[Math/Relations and Functions/Linear Relations 1|Linear Relations 1]]
 > - [[Math/Slope and Rate of Change/Slope - Mapping a Park Maintenance Route|Slope - Mapping a Park Maintenance Route]]

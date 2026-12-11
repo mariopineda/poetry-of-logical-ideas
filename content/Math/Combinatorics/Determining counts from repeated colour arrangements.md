@@ -64,7 +64,8 @@ Determine **all possible** numbers of copper and silver tokens, and demonstrate 
 > Hence the possibilities are $\boxed{3\text{ copper, }5\text{ silver}}$ or $\boxed{5\text{ copper, }3\text{ silver}}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Distinguishable arrangements of a repeated-letter word|Distinguishable arrangements of a repeated-letter word]]
+> - [[Math/Permutations and Combinations/Permutations with identical objects|Permutations with identical objects]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

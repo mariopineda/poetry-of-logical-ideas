@@ -63,12 +63,13 @@ Find the exact probability that the **first** marble is striped and the **second
 > The denominator falls to 8 because the first marble is not replaced. Order is specified; the reverse order is **not** added.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Sequential coloured tokens without replacement|Sequential coloured tokens without replacement]]
+> - [[Math/Combinatorics/Two photographic prints drawn in sequence|Two photographic prints drawn in sequence]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

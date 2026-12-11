@@ -67,12 +67,14 @@ Determine the corresponding point on $g$, showing the horizontal and vertical co
 >
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping a point through multiple transformations|Mapping a point through multiple transformations]]
+> - [[Math/Relations and Functions/A transformed sensor calibration point|A transformed sensor calibration point]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

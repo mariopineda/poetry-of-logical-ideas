@@ -62,7 +62,8 @@ What is the **minimum number of different tops** needed to offer all 30 outfits?
 > Check: $5\times3\times2=30$ different outfits. Since the number of tops is a whole number, no rounding is needed.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

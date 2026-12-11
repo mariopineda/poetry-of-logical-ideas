@@ -76,4 +76,7 @@ Let $f(x)=x^2-3x$ and $g(x)=\dfrac{2}{x+1}$. Define $h(x)=g(x)+(f\circ g)(x)$. C
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Composition of Functions/Restrictions on the domain of a composition|Restrictions on the domain of a composition]]
+> - [[Math/Functions and Operations/Composing and subtracting two functions|Composing and subtracting two functions]]
+> - [[Math/Rational Expressions & Equations/Restrictions on a composite rational function|Restrictions on a composite rational function]]
+> - [[Math/Relations and Functions/Coefficients of a composed quadratic function|Coefficients of a composed quadratic function]]

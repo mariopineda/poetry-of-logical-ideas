@@ -60,9 +60,11 @@ Solve exactly for $x$ and show the common-base step: $$9^{2x-3}=3^{1/2}.$$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Solving an exponential equation with equivalent bases|Solving an exponential equation with equivalent bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Comparing exponentials using one common base|Comparing exponentials using one common base]]
+> - [[Math/Exponential Functions/Finding the first exponent-rule mistake|Finding the first exponent-rule mistake]]
+> - [[Math/Exponential Functions/Finding the first incorrect step in an exponential solution|Finding the first incorrect step in an exponential solution]]

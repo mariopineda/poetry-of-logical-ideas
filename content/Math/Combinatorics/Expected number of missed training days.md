@@ -55,7 +55,8 @@ A conservation volunteer attends a monitoring session on any given scheduled day
 > The probability of not attending is $1-0.78=0.22$. Expected missed days: $150(0.22)=\boxed{33\text{ days}}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Complementary outcomes in a three-result match|Complementary outcomes in a three-result match]]
+> - [[Math/Probability/Probability of the third exclusive result|Probability of the third exclusive result]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

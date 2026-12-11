@@ -58,11 +58,13 @@ Two nonempty sets $S$ and $T$ represent students registered for different worksh
 > Disjointness means there is no element in both sets, so $\boxed{S\cap T=\varnothing}$. If $S\subseteq T$ while $S$ is nonempty, any element of $S$ would also belong to $T$, contradicting disjointness. The same argument applies with $S$ and $T$ interchanged.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Complement of a subset within a fixed universe|Complement of a subset within a fixed universe]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Reasoning/Disjoint habitat survey sets|Disjoint habitat survey sets]]
+> - [[Math/Sets and Logic/Illustrating disjoint sets with a Venn diagram|Illustrating disjoint sets with a Venn diagram]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

@@ -68,6 +68,8 @@ Explain why division creates an additional restriction, and simplify the express
 > The simplified result does not eliminate the four exclusions.
 
 > [!abstract] Review First
+> - [[Math/Rational Expressions and Equations/Simplifying a rational expression with restrictions|Simplifying a rational expression with restrictions]]
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
 > - [[Math/Rational Expressions/Simplifying a rational expression with a restriction|Simplifying a rational expression with a restriction]]
 > - [[Math/Rational Expressions/Three non-permissible inputs of a rational function|Three non-permissible inputs of a rational function]]
 

@@ -64,12 +64,14 @@ When $(x+\sqrt2)^8$ is expanded in descending powers of $x$, determine the numer
 > The exponent on $x$ is $4$; the coefficient is not $70$ because the radical factor contributes an additional $4$.
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 > - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Binomial Theorem/Identifying the middle term of a binomial expansion|Identifying the middle term of a binomial expansion]]
+> - [[Math/Binomial Theorem/Coefficient of a chosen binomial term|Coefficient of a chosen binomial term]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

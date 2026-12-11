@@ -164,6 +164,8 @@ in three ways:
 > - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
 > - [[Math/Logarithmic Functions/Solving basic exponential equations using logarithms|Solving basic exponential equations using logarithms]]
 > - [[Math/Logarithmic Functions/Solving exponential intersections graphically|Solving exponential intersections graphically]]
+> - [[Math/Exponential Functions/Solving Exponential Graphs 1|Solving Exponential Graphs 1]]
+> - [[Math/Logarithmic Functions/Expanding products quotients and powers|Expanding products quotients and powers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -172,10 +174,10 @@ in three ways:
 > - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
 > - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
 > - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
-> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
 > - [[Math/Exponential Functions/Exponential Equations 4|Exponential Equations 4]]
 > - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
+> - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]

@@ -62,7 +62,8 @@ Determine the fifth term in the expansion of $\left(x^3+\frac{2}{x^2}\right)^7$,
 > The powers $21,16,11,6,1,\ldots$ decrease as required.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Binomial Theorem/Exponent in a general binomial term|Exponent in a general binomial term]]
+> - [[Math/Binomial Theorem/Term count and highest power in a binomial expansion|Term count and highest power in a binomial expansion]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -60,12 +60,13 @@ A case contains 9 identical-size camera batteries and 5 chargers. Two items are 
 > The second denominator is $13$ (not $14$) because the selections are **without replacement**.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Choosing two coloured tiles without replacement|Choosing two coloured tiles without replacement]]
+> - [[Math/Probability/Sequential coloured tokens without replacement|Sequential coloured tokens without replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -69,9 +69,11 @@ How many visually different linear arrangements can the gallery create? Explain 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Arrangements of a repeated-letter label|Arrangements of a repeated-letter label]]
+> - [[Math/Permutations and Combinations/Distinguishable arrangements of a repeated-letter word|Distinguishable arrangements of a repeated-letter word]]
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Determining counts from repeated colour arrangements|Determining counts from repeated colour arrangements]]

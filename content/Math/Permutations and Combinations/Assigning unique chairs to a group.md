@@ -65,7 +65,7 @@ Determine the total number of possible locker assignments. Explain why a permuta
 > $$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle 9 - Archive Access Codes|Fundamental Counting Principle 9 - Archive Access Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

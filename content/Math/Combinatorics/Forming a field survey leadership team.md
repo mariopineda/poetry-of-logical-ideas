@@ -63,11 +63,15 @@ A field survey employs six trained leaders and seven assistants. A five-person f
 > The cases are disjoint because a single team cannot have exactly four and exactly five leaders simultaneously.
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
+> - [[Math/Combinatorics/Forming a mixed volunteer committee|Forming a mixed volunteer committee]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Selecting a committee with a minimum-category quota|Selecting a committee with a minimum-category quota]]
+> - [[Math/Combinatorics/Committees with at most one staff member|Committees with at most one staff member]]
 > - [[Math/Combinatorics/Combinations - Practice 10 - Science Exhibition Judging Panel|Combinations - Practice 10 - Science Exhibition Judging Panel]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

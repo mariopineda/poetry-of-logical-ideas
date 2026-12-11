@@ -64,7 +64,8 @@ The polynomial $P(x)=x^5-2x^4-9x^3+2x^2+kx$ has zeros at $x=-1$ and $x=-2$. Dete
 > Multiplying the factors reproduces the original coefficients. The real zeros are $-2,-1,0,1,4$, so the **greatest** is $\boxed{x=4}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Polynomial Functions/Factoring a cubic when one zero is known|Factoring a cubic when one zero is known]]
+> - [[Math/Relations and Functions/Factoring a cubic with a known zero|Factoring a cubic with a known zero]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

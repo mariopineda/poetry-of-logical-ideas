@@ -67,7 +67,8 @@ Determine the maximum possible output of $f$. Decide, with justification, whethe
 > Indeed $f(3)=49-4=45\ne55$, independently confirming the decision. The original quadratic has domain $\mathbb R$ and range $(-\infty,49]$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Square-root transformation of a parabola|Square-root transformation of a parabola]]
+> - [[Math/Relations and Functions/Square-root transformation of a quadratic graph|Square-root transformation of a quadratic graph]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -66,12 +66,14 @@ Determine every non-permissible value of $x$ in $$\frac{x-4}{x(x+5)}\div\frac{x-
 > Multiplying by the reciprocal later cannot remove any of these original restrictions.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Simplifying a rational expression with restrictions|Simplifying a rational expression with restrictions]]
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
+> - [[Math/Rational Expressions and Equations/Dividing and simplifying rational expressions|Dividing and simplifying rational expressions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

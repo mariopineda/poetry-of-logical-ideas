@@ -63,7 +63,8 @@ An outdoor installation is modelled by a function $f$ whose graph is shown. A di
 > $$\boxed{\mathrm{range}(g)=(-\infty,3]}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
+> - [[Math/Relations and Functions/Domain and Range After a Reflection and Stretch|Domain and Range After a Reflection and Stretch]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

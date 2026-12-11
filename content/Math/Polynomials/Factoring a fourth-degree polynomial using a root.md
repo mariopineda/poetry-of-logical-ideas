@@ -83,6 +83,8 @@ A technician has verified that $x=3$ is a zero. Divide $P(x)$ by $x-3$ to determ
 > $$
 
 > [!abstract] Review First
+> - [[Math/Polynomial Functions/Factoring a cubic when one zero is known|Factoring a cubic when one zero is known]]
+> - [[Math/Relations and Functions/Factoring a cubic with a known zero|Factoring a cubic with a known zero]]
 > - [[Math/Polynomials/Sketching Polynomial Functions 1|Sketching Polynomial Functions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

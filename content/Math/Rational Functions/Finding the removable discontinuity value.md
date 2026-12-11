@@ -78,6 +78,8 @@ determine the coordinates of its removable discontinuity. Also state the vertica
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Rational Functions/Identifying asymptotes and a hole|Identifying asymptotes and a hole]]
+> - [[Math/Rational Expressions & Equations/Removable discontinuity versus vertical asymptote|Removable discontinuity versus vertical asymptote]]
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 3|Adding and Subtracting Rational Expressions 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

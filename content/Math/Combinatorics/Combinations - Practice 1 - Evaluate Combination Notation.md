@@ -88,8 +88,21 @@ Evaluate **by hand**, showing the combination formula and any useful simplificat
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Binomial Theorem/Coefficient of a chosen binomial term|Coefficient of a chosen binomial term]]
+> - [[Math/Binomial Theorem/Finding the coefficient of a binomial term|Finding the coefficient of a binomial term]]
+> - [[Math/Binomial Theorem/Identifying the middle term of a binomial expansion|Identifying the middle term of a binomial expansion]]
+> - [[Math/Binomial Theorem/Inferring the exponent from expansion length|Inferring the exponent from expansion length]]
+> - [[Math/Combinatorics/Choosing authorized workshop signers|Choosing authorized workshop signers]]
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
 > - [[Math/Combinatorics/Combinations - Practice 2 - Six Film Selections|Combinations - Practice 2 - Six Film Selections]]
 > - [[Math/Combinatorics/Combinations - Practice 6 - Chords and Triangles on a Circle|Combinations - Practice 6 - Chords and Triangles on a Circle]]
+> - [[Math/Combinatorics/Counting ordered and unordered selections|Counting ordered and unordered selections]]
+> - [[Math/Combinatorics/Counting paths on a rectangular board|Counting paths on a rectangular board]]
+> - [[Math/Combinatorics/Counting polygons from marked points|Counting polygons from marked points]]
+> - [[Math/Combinatorics/Forming a mixed volunteer committee|Forming a mixed volunteer committee]]
+> - [[Math/Combinatorics/Selecting a camera equipment bundle|Selecting a camera equipment bundle]]
+> - [[Math/Permutations and Combinations/Counting polygon designs from seven anchor points|Counting polygon designs from seven anchor points]]
+> - [[Math/Permutations and Combinations/Selecting a team from two categories|Selecting a team from two categories]]
 > - [[Math/Binomial Theorem/A particular coefficient in a binomial expansion|A particular coefficient in a binomial expansion]]
 > - [[Math/Binomial Theorem/A specified coefficient in a binomial expansion|A specified coefficient in a binomial expansion]]
 > - [[Math/Combinatorics/Committees with at most one staff member|Committees with at most one staff member]]

@@ -60,6 +60,8 @@ A signal model is $R(x)=\dfrac{(x-5)(x+2)}{(x-5)(2x+3)}$. Find the vertical asym
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Rational Expressions & Equations/Removable discontinuity versus vertical asymptote|Removable discontinuity versus vertical asymptote]]
+> - [[Math/Rational Functions/Identifying asymptotes and a hole|Identifying asymptotes and a hole]]
 > - [[Math/Rational Expressions & Equations/Rational Functions - Multiple Holes and Restrictions 1|Rational Functions - Multiple Holes and Restrictions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

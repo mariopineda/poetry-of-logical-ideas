@@ -72,7 +72,8 @@ Determine $A$, $B$, $C$, and $D$ and verify each row, column, and the indicated 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/Completing a translated magic square|Completing a translated magic square]]
+> - [[Math/Reasoning/Finishing a nine-square number puzzle|Finishing a nine-square number puzzle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -75,12 +75,14 @@ Determine its **vertical asymptote**, **horizontal asymptote**, and **removable 
 > $$
 
 > [!abstract] Review First
+> - [[Math/Rational Expressions & Equations/Removable discontinuity versus vertical asymptote|Removable discontinuity versus vertical asymptote]]
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 3|Adding and Subtracting Rational Expressions 3]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Rational Expressions & Equations/Distinguishing a removable hole from a vertical asymptote|Distinguishing a removable hole from a vertical asymptote]]
+> - [[Math/Rational Functions/Finding the removable discontinuity value|Finding the removable discontinuity value]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

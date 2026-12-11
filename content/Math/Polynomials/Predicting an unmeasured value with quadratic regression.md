@@ -75,7 +75,8 @@ Use regression technology to determine $a,b,c$ to at least four decimal places. 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Quadratic regression for studio rental pricing|Quadratic regression for studio rental pricing]]
+> - [[Math/Polynomials/Predicting a quadratic regression value|Predicting a quadratic regression value]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

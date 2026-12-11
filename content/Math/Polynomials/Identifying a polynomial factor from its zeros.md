@@ -70,7 +70,7 @@ Factor $f(x)=x^3-5x^2+2x+8$ completely. Demonstrate a factor using substitution.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Identifying a linear factor by the remainder theorem|Identifying a linear factor by the remainder theorem]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

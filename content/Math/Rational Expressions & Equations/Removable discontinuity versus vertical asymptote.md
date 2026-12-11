@@ -63,10 +63,11 @@ Identify every non-permissible value and determine which produces a **hole** and
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Rational Functions/Finding the removable discontinuity value|Finding the removable discontinuity value]]
 > - [[Math/Rational Expressions & Equations/Rational Expressions - Error Analysis 1|Rational Expressions - Error Analysis 1]]
 > - [[Math/Rational Expressions & Equations/Rational Expressions - Field Model 1|Rational Expressions - Field Model 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Functions/Identifying asymptotes and a hole|Identifying asymptotes and a hole]]

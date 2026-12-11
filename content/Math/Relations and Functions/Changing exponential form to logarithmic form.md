@@ -76,11 +76,13 @@ Find the value of $t$ when $S(t)=20$. First rewrite the equation in **logarithmi
 > The base $7$ is valid because $7>0$ and $7\ne1$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Solving an exponential equation using common logarithms|Solving an exponential equation using common logarithms]]
+> - [[Math/Logarithmic Functions/Converting an exponential relation to logarithmic form|Converting an exponential relation to logarithmic form]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Converting an exponential equation to logarithmic form|Converting an exponential equation to logarithmic form]]
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 

@@ -74,7 +74,8 @@ Let $f(x)=(x+4)(x-2)$ and define $g(x)=\sqrt{f(x)}$. Determine the domain of $g$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Square-root transformation of a parabola|Square-root transformation of a parabola]]
+> - [[Math/Relations and Functions/Square-root transformation of a quadratic graph|Square-root transformation of a quadratic graph]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

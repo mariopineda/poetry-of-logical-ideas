@@ -94,5 +94,5 @@ Using **permutations and factorial notation**, determine the number of distinct 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> - [[Math/Combinatorics/Permutations 3|Permutations 3]]
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 5 - Monotone Grid Walks|Identical-Object Permutations - Practice 5 - Monotone Grid Walks]]
+> - [[Math/Combinatorics/Permutations 3|Permutations 3]]

@@ -76,11 +76,10 @@ A five-card **hand** is dealt from an ordinary deck of 52 cards. A hand is an un
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations - Practice 16 - Restricted Five-Card Hands|Combinations - Practice 16 - Restricted Five-Card Hands]]
 > - [[Math/Combinatorics/Combinations - Practice 5 - Five-Number Conservation Raffle|Combinations - Practice 5 - Five-Number Conservation Raffle]]
-> - [[Math/Combinatorics/Counting Methods Review - Practice 23 - Rare Dragon Trading Cards|Counting Methods Review - Practice 23 - Rare Dragon Trading Cards]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 16 - Restricted Five-Card Hands|Combinations - Practice 16 - Restricted Five-Card Hands]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 23 - Rare Dragon Trading Cards|Counting Methods Review - Practice 23 - Rare Dragon Trading Cards]]

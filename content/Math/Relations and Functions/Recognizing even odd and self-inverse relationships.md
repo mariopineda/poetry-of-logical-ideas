@@ -74,7 +74,8 @@ Explain how the relevant symmetries can be seen from the graphs. You may verify 
 > Graph 2 is deliberately shifted, so it does not satisfy any of the listed symmetries.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Images of a point under three reflections|Images of a point under three reflections]]
+> - [[Math/Relations and Functions/Finding a point unchanged by inversion|Finding a point unchanged by inversion]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

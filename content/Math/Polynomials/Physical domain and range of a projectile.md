@@ -73,7 +73,7 @@ Determine the physically meaningful **domain and range** from launch until the b
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Comparing maximum heights and travel distances|Comparing maximum heights and travel distances]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -63,7 +63,8 @@ The function $P(x)=(x+4)(x-1)(2x-3)$ is transformed into $N(x)=P\!\left(\frac{x}
 > Each result can be substituted into $P(x/3)$ to give a zero factor.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/A transformed sensor calibration point|A transformed sensor calibration point]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

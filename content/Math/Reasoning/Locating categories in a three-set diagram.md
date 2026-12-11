@@ -69,12 +69,13 @@ Identify the numbered region representing each group:
 > Reading the diagram gives (a) $\boxed{7}$; (b) $\boxed{5}$; (c) $\boxed{2}$; (d) $\boxed{8}$. The complement of the union consists of people with **none** of the three interests, so they lie inside the universe rectangle but outside every circle.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Set Theory/Interpreting three Venn shading instructions|Interpreting three Venn shading instructions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Set Theory/Counting members in two electives but not a third|Counting members in two electives but not a third]]
+> - [[Math/Sets and Logic/Union of overlapping activities from a Venn classification|Union of overlapping activities from a Venn classification]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

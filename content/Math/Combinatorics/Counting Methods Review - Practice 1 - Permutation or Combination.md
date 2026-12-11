@@ -59,12 +59,12 @@ For each situation, decide whether a **permutation** or a **combination** is the
 > **Test:** If swapping two selected items creates a different outcome, count permutations; otherwise, combinations are usually appropriate.
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Combinations 1|Combinations 1]]
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Combinations 1|Combinations 1]]
 > - [[Math/Permutations and Combinations/Assigning three distinct committee offices|Assigning three distinct committee offices]]
 > - [[Math/Permutations and Combinations/Assigning unique chairs to a group|Assigning unique chairs to a group]]
 > - [[Math/Combinatorics/Choosing authorized workshop signers|Choosing authorized workshop signers]]
@@ -80,6 +80,7 @@ For each situation, decide whether a **permutation** or a **combination** is the
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Counting Methods Review - Practice 2 - Ordinary Committee vs Officers|Counting Methods Review - Practice 2 - Ordinary Committee vs Officers]]
 > - [[Math/Combinatorics/Arranging postcards around a fixed centre|Arranging postcards around a fixed centre]]
 > - [[Math/Permutations and Combinations/Distinguishable arrangements of a repeated-letter word|Distinguishable arrangements of a repeated-letter word]]
 > - [[Math/Combinatorics/Forming a field survey leadership team|Forming a field survey leadership team]]

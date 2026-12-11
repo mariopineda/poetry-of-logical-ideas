@@ -60,7 +60,8 @@ During a production audit, $82$ of $260$ components passed a particular quality 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds against an accurate forecast|Odds against an accurate forecast]]
+> - [[Math/Combinatorics/Odds against a prize draw|Odds against a prize draw]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

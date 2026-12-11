@@ -80,4 +80,4 @@ Find an equation of a **sine function** with amplitude $3$, period $\frac{\pi}{2
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Determining a sine phase shift from extrema|Determining a sine phase shift from extrema]]

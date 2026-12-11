@@ -70,7 +70,7 @@ State the physical domain, and use **graphing technology or a table** to determi
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomial Functions/Maximizing a quadratic cross-sectional area|Maximizing a quadratic cross-sectional area]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -59,6 +59,7 @@ A community league has four separate divisions of six teams. In each division, e
 > $$\boxed{4\binom62=60\text{ matches}}.$$
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Which counting situations are combinations|Which counting situations are combinations]]
 > - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 > - [[Math/Combinatorics/Combinations - Practice 3 - Field Study Volunteers|Combinations - Practice 3 - Field Study Volunteers]]
 

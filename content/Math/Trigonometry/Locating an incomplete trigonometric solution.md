@@ -76,12 +76,14 @@ Identify the **first incorrect or incomplete step**, explain the error, and give
 > Each listed angle makes at least one factor zero, and these are all possibilities on $[0,2\pi)$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/General solutions to a cosine equation|General solutions to a cosine equation]]
+> - [[Math/Trigonometry/Solving a restricted cosine equation|Solving a restricted cosine equation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Solving a secant quadratic and general angle solutions|Solving a secant quadratic and general angle solutions]]
+> - [[Math/Trigonometric Functions/Factoring a trigonometric equation on an interval|Factoring a trigonometric equation on an interval]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

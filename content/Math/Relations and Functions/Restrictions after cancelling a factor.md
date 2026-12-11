@@ -61,7 +61,8 @@ A student simplifies $\dfrac{x^2-16}{x-4}$ to $x+4$ and concludes that every rea
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
+> - [[Math/Relations and Functions/Reducing a factored rational quotient|Reducing a factored rational quotient]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

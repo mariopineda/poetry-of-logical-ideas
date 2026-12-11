@@ -67,3 +67,4 @@ How many different H/T sequences can result? Treat coins with the same face as i
 > [!success] Build Toward
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 2 - Soccer Season Records|Identical-Object Permutations - Practice 2 - Soccer Season Records]]
 > - [[Math/Combinatorics/Identical-Object Permutations - Practice 5 - Monotone Grid Walks|Identical-Object Permutations - Practice 5 - Monotone Grid Walks]]
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 7 - True False Sequence Restrictions|Identical-Object Permutations - Practice 7 - True False Sequence Restrictions]]

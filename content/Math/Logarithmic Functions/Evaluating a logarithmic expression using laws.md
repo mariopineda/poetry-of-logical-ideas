@@ -73,6 +73,7 @@ into a **single logarithm** of the form $\log_4 a$. Determine the value of $a$ a
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Relations and Functions/Using the logarithm laws|Using the logarithm laws]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
 > - [[Math/Logarithmic Functions/Combining and calculating logarithms|Combining and calculating logarithms]]
 

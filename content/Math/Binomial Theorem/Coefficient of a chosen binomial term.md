@@ -59,11 +59,12 @@ In the expansion of $(2x-1)^8$, with terms ordered by descending powers of $x$, 
 > The general term is $T_{r+1}=\binom8r(2x)^{8-r}(-1)^r$. The sixth term has $r=5$, so $T_6=\binom85(2x)^3(-1)^5=56\cdot8x^3(-1)=\boxed{-448x^3}$. The coefficient is $\boxed{-448}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Binomial Theorem/Finding the coefficient of a binomial term|Finding the coefficient of a binomial term]]
 > - [[Math/Combinatorics/Binomial Theorem 1|Binomial Theorem 1]]
 > - [[Math/Binomial Theorem/A particular coefficient in a binomial expansion|A particular coefficient in a binomial expansion]]
 

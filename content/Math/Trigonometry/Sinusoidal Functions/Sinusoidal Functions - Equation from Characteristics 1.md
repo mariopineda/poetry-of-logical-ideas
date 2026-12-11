@@ -120,4 +120,7 @@ Show how you determined the values of $a$, $b$, and $d$.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Determining a sine phase shift from extrema|Determining a sine phase shift from extrema]]
+> - [[Math/Trigonometric Functions/Finding frequency and midline in a circular-motion model|Finding frequency and midline in a circular-motion model]]
+> - [[Math/Trigonometric Functions/Height model for a rotating observation platform|Height model for a rotating observation platform]]
+> - [[Math/Trigonometry/Trigonometric Functions/Comparing sinusoidal models for observation wheels|Comparing sinusoidal models for observation wheels]]

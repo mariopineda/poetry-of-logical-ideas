@@ -58,9 +58,9 @@ All seven different letters of **ASTRIDE** are placed in a row. How many arrange
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Permutations with Restrictions - Practice 2 - A Vowel Then a Consonant|Permutations with Restrictions - Practice 2 - A Vowel Then a Consonant]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 2 - A Vowel Then a Consonant|Permutations with Restrictions - Practice 2 - A Vowel Then a Consonant]]

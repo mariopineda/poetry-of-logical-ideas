@@ -76,6 +76,8 @@ $$
 > Since $\frac{11}{3}>3$, both logarithm arguments are positive. Substitution gives $\frac{x-1}{x-3}=4$, whose base-$2$ logarithm is $2$.
 
 > [!abstract] Review First
+> - [[Math/Logarithmic Functions/Condensing a logarithm sum|Condensing a logarithm sum]]
+> - [[Math/Logarithmic Functions/Combining logarithms into a single expression|Combining logarithms into a single expression]]
 > - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
 > - [[Math/Logarithmic Functions/Diagnosing a quotient law misconception|Diagnosing a quotient law misconception]]
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
@@ -84,7 +86,7 @@ $$
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Logarithmic Functions/Solving a logarithmic difference equation with restrictions|Solving a logarithmic difference equation with restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

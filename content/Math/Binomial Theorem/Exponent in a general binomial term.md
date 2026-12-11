@@ -86,4 +86,5 @@ in **descending powers of $x$**. Find an expression for the exponent of $x$ in t
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Binomial Theorem/Finding a specified binomial-expansion term|Finding a specified binomial-expansion term]]
+> - [[Math/Binomial Theorem/Term count and highest power in a binomial expansion|Term count and highest power in a binomial expansion]]

@@ -58,12 +58,13 @@ A container has 5 blue, 4 green, and 3 yellow tokens. Two are selected in order 
 > $P(B\text{ then }G)=\frac5{12}\cdot\frac4{11}=\frac{20}{132}=\boxed{\frac5{33}}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Two draws without replacement|Two draws without replacement]]
+> - [[Math/Probability/Ordered draws without replacement|Ordered draws without replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

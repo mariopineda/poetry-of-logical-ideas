@@ -61,6 +61,7 @@ Expand $(2x-1)^9$ conceptually using the binomial theorem. Determine the coeffic
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Binomial Theorem/Identifying the middle term of a binomial expansion|Identifying the middle term of a binomial expansion]]
 > - [[Math/Binomial Theorem/A specified coefficient in a binomial expansion|A specified coefficient in a binomial expansion]]
 > - [[Math/Binomial Theorem/Coefficient of a chosen binomial term|Coefficient of a chosen binomial term]]
 

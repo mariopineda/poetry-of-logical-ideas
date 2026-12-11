@@ -63,11 +63,12 @@ A vehicle has six distinct seats, including the driver's seat. Four adults will 
 > The driver occupies the fixed driver seat. The other three adults are assigned distinct seats from the five available: ${}_5P_3=5\cdot4\cdot3=\boxed{60}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Combinatorics/Arranging a photograph with two designated positions|Arranging a photograph with two designated positions]]
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
 

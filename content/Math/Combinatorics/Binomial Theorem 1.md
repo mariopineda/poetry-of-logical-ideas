@@ -102,6 +102,7 @@ Determine:
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Binomial Theorem/Inferring the exponent from expansion length|Inferring the exponent from expansion length]]
 > - [[Math/Binomial Theorem/A particular coefficient in a binomial expansion|A particular coefficient in a binomial expansion]]
 > - [[Math/Binomial Theorem/A specified coefficient in a binomial expansion|A specified coefficient in a binomial expansion]]
 > - [[Math/Binomial Theorem/Exponent in a general binomial term|Exponent in a general binomial term]]

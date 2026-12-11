@@ -70,12 +70,15 @@ They change the division sign to multiplication **without inverting the divisor*
 > Thus, despite cancellation, the original expression requires $\boxed{x\ne -2,2}$.
 
 > [!abstract] Review First
+> - [[Math/Rational Expressions and Equations/Simplifying a rational expression with restrictions|Simplifying a rational expression with restrictions]]
+> - [[Math/Relations and Functions/Finding all rational restrictions|Finding all rational restrictions]]
 > - [[Math/Rational Expressions & Equations/Dividing Rational Expressions 1|Dividing Rational Expressions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Recognizing all excluded values in a rational quotient|Recognizing all excluded values in a rational quotient]]
+> - [[Math/Rational Expressions & Equations/Finding all restrictions in a rational product|Finding all restrictions in a rational product]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

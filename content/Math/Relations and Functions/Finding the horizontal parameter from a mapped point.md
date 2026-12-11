@@ -62,12 +62,15 @@ A sensor-response curve $y=f(x)$ is transformed to $g(x)=3f(b(x+2))$, where $b>0
 > The matching ordinate is $3(-2)=-6$, verifying the correspondence. The restriction $b>0$ is satisfied.
 
 > [!abstract] Review First
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 > - [[Math/Relations and Functions/Function Transformations 6|Function Transformations 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/A transformed sensor calibration point|A transformed sensor calibration point]]
+> - [[Math/Relations and Functions/Mapping a point through multiple transformations|Mapping a point through multiple transformations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

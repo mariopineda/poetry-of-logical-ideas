@@ -80,12 +80,14 @@ The graph crosses at the two negative zeros and touches at the positive zero. De
 > with leading coefficient $\boxed{\tfrac12}$.
 
 > [!abstract] Review First
+> - [[Math/Polynomial Functions/Determining the roots and behaviour of a cubic model|Determining the roots and behaviour of a cubic model]]
 > - [[Math/Polynomials/Sketching Polynomial Functions 1|Sketching Polynomial Functions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Determining a cubic from its zeros and intercept|Determining a cubic from its zeros and intercept]]
+> - [[Math/Polynomial Functions/Determining polynomial coefficients from a quartic graph|Determining polynomial coefficients from a quartic graph]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -69,12 +69,13 @@ A fabric studio has a box containing 5 orange tiles, 7 teal tiles, and 6 grey ti
 > **Answer:** $\boxed{0.11}$ to the nearest hundredth. The order matters: orange first, teal second is a different event.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Two photographic prints drawn in sequence|Two photographic prints drawn in sequence]]
+> - [[Math/Probability/Two draws without replacement|Two draws without replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

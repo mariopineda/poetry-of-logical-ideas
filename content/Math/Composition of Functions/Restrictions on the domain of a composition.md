@@ -56,12 +56,12 @@ A monitoring system uses $f(x)=x^2-x-6$ and $g(u)=\frac{5}{u-4}-2$. Define $h=g\
 > The outer function requires $u\ne4$, so $f(x)\ne4$. Solve $x^2-x-6=4$, giving $x^2-x-10=0$. Thus $x=\frac{1\pm\sqrt{41}}2$. Therefore $\boxed{D_h=\{x\in\mathbb R:x\ne(1-\sqrt{41})/2,\ x\ne(1+\sqrt{41})/2\}}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Evaluating a composite function inside a sum|Evaluating a composite function inside a sum]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Rational Expressions & Equations/Restrictions on a composite rational function|Restrictions on a composite rational function]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

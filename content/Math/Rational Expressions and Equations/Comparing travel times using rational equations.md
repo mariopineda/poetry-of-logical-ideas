@@ -67,7 +67,8 @@ Determine the ferry's average speed in kilometres per hour by forming and solvin
 > Check: ferry time $540/45=12$ h; express train time $540/180=3$ h; difference $12-3=9$ h. The result respects the restriction $v>0$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Rational Expressions & Equations/Subtracting unlike rational fractions|Subtracting unlike rational fractions]]
+> - [[Math/Rational Expressions and Equations/Simplifying a rational expression with restrictions|Simplifying a rational expression with restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -77,4 +78,4 @@ Determine the ferry's average speed in kilometres per hour by forming and solvin
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Finding riverboat speed using a rational equation|Finding riverboat speed using a rational equation]]

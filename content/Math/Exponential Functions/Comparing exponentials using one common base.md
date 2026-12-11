@@ -78,7 +78,8 @@ $$
 > Thus the required constant term is $\boxed{c=7}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
+> - [[Math/Exponential Functions/Solving an exponential equation with equivalent bases|Solving an exponential equation with equivalent bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

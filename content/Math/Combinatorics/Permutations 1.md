@@ -121,6 +121,11 @@ Using the digits 2 ,3, 4, and 5 and if no digits can be repeated...
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Arranging a photograph with two designated positions|Arranging a photograph with two designated positions]]
+> - [[Math/Combinatorics/Arranging postcards around a fixed centre|Arranging postcards around a fixed centre]]
+> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
+> - [[Math/Counting Methods/Arranging passengers with a fixed driver|Arranging passengers with a fixed driver]]
+> - [[Math/Counting Methods/Two coordinators at opposite ends|Two coordinators at opposite ends]]
 > - [[Math/Combinatorics/Permutations with Identical Objects 1|Permutations with Identical Objects 1]]
 > - [[Math/Combinatorics/Permutations with Identical Objects 2|Permutations with Identical Objects 2]]
 > - [[Math/Combinatorics/Permutations with Identical Objects 3|Permutations with Identical Objects 3]]
@@ -128,7 +133,6 @@ Using the digits 2 ,3, 4, and 5 and if no digits can be repeated...
 > - [[Math/Combinatorics/Combinations 2|Combinations 2]]
 > - [[Math/Combinatorics/Combinations 3|Combinations 3]]
 > - [[Math/Combinatorics/Counting Methods Challenge 1|Counting Methods Challenge 1]]
-> - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 > - [[Math/Combinatorics/Alternating arrangement of two workshop teams|Alternating arrangement of two workshop teams]]
 > - [[Math/Permutations and Combinations/Arrangements with opposite end and centre constraints|Arrangements with opposite end and centre constraints]]
 > - [[Math/Combinatorics/Assigning lockers with two fixed ends|Assigning lockers with two fixed ends]]

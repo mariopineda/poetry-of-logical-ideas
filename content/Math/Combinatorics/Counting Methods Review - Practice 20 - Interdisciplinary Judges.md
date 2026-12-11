@@ -64,7 +64,7 @@ A jury of **four people** must be selected from four scientists and seven artist
 > $$\binom{11}4-\binom44=330-1=\boxed{329}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 10 - Science Exhibition Judging Panel|Combinations - Practice 10 - Science Exhibition Judging Panel]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

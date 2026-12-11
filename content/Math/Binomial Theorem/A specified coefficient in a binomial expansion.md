@@ -68,6 +68,7 @@ Determine the coefficient of $x^3$ in the expansion of $(2x-3)^5$ using the bino
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Binomial Theorem/Coefficient of a chosen binomial term|Coefficient of a chosen binomial term]]
 > - [[Math/Binomial Theorem/A particular coefficient in a binomial expansion|A particular coefficient in a binomial expansion]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

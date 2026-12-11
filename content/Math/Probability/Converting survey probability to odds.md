@@ -68,14 +68,16 @@ Express the **odds in favour** of selecting someone who has both, in simplest ra
 > Odds use favourable-to-unfavourable counts, not favourable-to-total counts.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds against a coloured glass bead|Odds against a coloured glass bead]]
+> - [[Math/Combinatorics/Odds against a prize draw|Odds against a prize draw]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds for a draw from remaining cards|Odds for a draw from remaining cards]]
+> - [[Math/Probability/Converting a probability to odds in favour|Converting a probability to odds in favour]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Two-stage colour events and odds|Two-stage colour events and odds]]

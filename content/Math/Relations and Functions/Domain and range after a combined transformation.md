@@ -65,12 +65,14 @@ Determine the domain and range of $g$, explaining each transformation.
 > **Domain:** $\boxed{[-8,28]}$. **Range:** $\boxed{[-12,15]}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Domain and Range After a Reflection and Stretch|Domain and Range After a Reflection and Stretch]]
+> - [[Math/Relations and Functions/Domain and range after stretching and reflecting|Domain and range after stretching and reflecting]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

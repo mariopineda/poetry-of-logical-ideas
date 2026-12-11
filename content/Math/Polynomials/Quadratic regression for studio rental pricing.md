@@ -81,7 +81,8 @@ A community workshop experimented with different hourly rental prices and record
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomials/Predicting a quadratic regression value|Predicting a quadratic regression value]]
+> - [[Math/Polynomials/Predicting an unmeasured value with quadratic regression|Predicting an unmeasured value with quadratic regression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

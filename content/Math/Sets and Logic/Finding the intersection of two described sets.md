@@ -73,11 +73,13 @@ Determine **all pairs** of different sets whose intersection is precisely $\{6,1
 > The **only** pairs giving the specified intersection are $\boxed{(A,B)\text{ and }(B,C)}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Complement of a subset within a fixed universe|Complement of a subset within a fixed universe]]
+> - [[Math/Sets and Logic/Illustrating disjoint sets with a Venn diagram|Illustrating disjoint sets with a Venn diagram]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Set Theory/Set Theory 3|Set Theory 3]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

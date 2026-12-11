@@ -57,9 +57,12 @@ A cubic calibration model is $P(x)=2x^3-5x^2-17x+20$. A zero occurs at $x=4$. Wr
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Factoring a cubic with a known zero|Factoring a cubic with a known zero]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Polynomial Functions/Determining a hidden polynomial coefficient and largest zero|Determining a hidden polynomial coefficient and largest zero]]
+> - [[Math/Polynomials/Factoring a fourth-degree polynomial using a root|Factoring a fourth-degree polynomial using a root]]
+> - [[Math/Polynomials/Recovering a repeated polynomial zero|Recovering a repeated polynomial zero]]
 > - [[Math/Polynomials/Polynomial Functions - Analyzing a Polynomial Equation 2|Polynomial Functions - Analyzing a Polynomial Equation 2]]

@@ -66,7 +66,7 @@ Suppose $p$ and $q$ are distinct positive real numbers. Solve for $x$ in the equ
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Solving exponential equations with related bases|Solving exponential equations with related bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

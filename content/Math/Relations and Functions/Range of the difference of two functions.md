@@ -80,4 +80,4 @@ For $h(x)=f(x)-g(x)$, determine the domain and range of $h$. Explain how the slo
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Functions and Operations/Composing and subtracting two functions|Composing and subtracting two functions]]

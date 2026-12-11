@@ -63,11 +63,14 @@ Use the graph to identify the roots and their multiplicities. Determine the exac
 > Consequently, one equivalent full equation is $\boxed{P(x)=-(x+3)(x-1)^2(x-4)}$, which has integer coefficients and matches all the plotted features.
 
 > [!abstract] Review First
+> - [[Math/Polynomial Functions/Determining the roots and behaviour of a cubic model|Determining the roots and behaviour of a cubic model]]
 > - [[Math/Polynomials/Polynomial Functions 1|Polynomial Functions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Polynomial Functions/Leading coefficient from roots and one intercept|Leading coefficient from roots and one intercept]]
+> - [[Math/Polynomials/Determining a cubic from its zeros and intercept|Determining a cubic from its zeros and intercept]]
 > - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 1|Polynomial Functions - Matching Equations and Graphs 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

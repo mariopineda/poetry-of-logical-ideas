@@ -80,11 +80,14 @@ $$
 > The expression is defined only for $x\ne2$ and $x\ne-5$.
 
 > [!abstract] Review First
+> - [[Math/Rational Expressions and Equations/Adding rational expressions with a common denominator|Adding rational expressions with a common denominator]]
 > - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 1|Simplifying Rational Expressions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Relations and Functions/Finding the first error in algebraic work|Finding the first error in algebraic work]]
+> - [[Math/Rational Expressions/Subtracting rational expressions with different denominators|Subtracting rational expressions with different denominators]]
 > - [[Math/Rational Expressions & Equations/Adding and Subtracting Rational Expressions 1|Adding and Subtracting Rational Expressions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

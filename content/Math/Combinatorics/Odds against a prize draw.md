@@ -60,9 +60,13 @@ The probability that a contestant wins a gallery door prize is $\frac{7}{15}$. F
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds against a successful quality check|Odds against a successful quality check]]
+> - [[Math/Combinatorics/Odds against a coloured glass bead|Odds against a coloured glass bead]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds for a draw from remaining cards|Odds for a draw from remaining cards]]
+> - [[Math/Probability/Converting a probability to odds in favour|Converting a probability to odds in favour]]
+> - [[Math/Probability/Converting survey probability to odds|Converting survey probability to odds]]
+> - [[Math/Probability/Revising a weighted spinner and its odds|Revising a weighted spinner and its odds]]

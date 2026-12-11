@@ -58,7 +58,7 @@ How many distinct arrangements of the six different letters in **GARDEN** have t
 > Every valid arrangement has a unique block location and one of these two internal orders, so nothing is counted twice.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Assigning three distinct committee offices|Assigning three distinct committee offices]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -64,7 +64,7 @@ Eight uniquely coloured beacons can be switched on in a specified **order**, usi
 > $${}_8P_1+{}_8P_2=8+56=\boxed{64}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutation Formula - Practice 6 - Arctic Research Flags|Permutation Formula - Practice 6 - Arctic Research Flags]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

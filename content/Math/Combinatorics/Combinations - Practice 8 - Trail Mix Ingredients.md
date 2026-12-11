@@ -66,4 +66,5 @@ How many distinct recipes satisfy these requirements? Ingredients are selected, 
 
 > [!success] Build Toward
 > - [[Math/Combinatorics/Combinations - Practice 12 - Chamber Ensemble Casting|Combinations - Practice 12 - Chamber Ensemble Casting]]
+> - [[Math/Combinatorics/Combinations - Practice 15 - Eight-Ingredient Lunch Bowl|Combinations - Practice 15 - Eight-Ingredient Lunch Bowl]]
 > - [[Math/Combinatorics/Combinations - Practice 17 - Community Garden Plantings|Combinations - Practice 17 - Community Garden Plantings]]

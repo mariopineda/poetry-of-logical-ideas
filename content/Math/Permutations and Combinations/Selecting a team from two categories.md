@@ -66,11 +66,14 @@ A school has seven mathematics teachers and eight student mentors. A planning te
 > Permutations would overcount because changing the order in which team members are named does not create a different team.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Choosing authorized workshop signers|Choosing authorized workshop signers]]
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Selecting music with a restricted genre count|Selecting music with a restricted genre count]]
+> - [[Math/Combinatorics/Selecting a camera equipment bundle|Selecting a camera equipment bundle]]
 > - [[Math/Combinatorics/Combinations - Practice 7 - Counting Polygon Diagonals|Combinations - Practice 7 - Counting Polygon Diagonals]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

@@ -69,6 +69,7 @@ Calculate how many times as intense the stronger earthquake is, **to the nearest
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Exponential Functions/Comparing intensity on a logarithmic scale|Comparing intensity on a logarithmic scale]]
 > - [[Math/Logarithmic Functions/Comparing construction and background noise intensities|Comparing construction and background noise intensities]]
 > - [[Math/Logarithmic Functions/Hydrogen-ion concentration and ocean acidification|Hydrogen-ion concentration and ocean acidification]]
 

@@ -55,12 +55,13 @@ Consider the expression $\dfrac{\sec x-\cos x}{\tan x}$. Simplify it to a single
 > $\sec x-\cos x=\dfrac{1-\cos^2x}{\cos x}=\dfrac{\sin^2x}{\cos x}$. Dividing by $\tan x=\sin x/\cos x$ gives $\boxed{\sin x}$. The original requires both $\cos x\ne0$ and $\tan x\ne0$, hence $\sin x\ne0$. The excluded values are $\boxed{x=n\pi/2,\ n\in\mathbb Z}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Non-permissible values of a trigonometric identity|Non-permissible values of a trigonometric identity]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Exclusions in a reciprocal trigonometric identity|Exclusions in a reciprocal trigonometric identity]]
+> - [[Math/Trigonometry/Trigonometric Functions/Simplifying a trigonometric quotient|Simplifying a trigonometric quotient]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

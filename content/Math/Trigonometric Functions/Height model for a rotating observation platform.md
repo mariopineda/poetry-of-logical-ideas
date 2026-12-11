@@ -69,12 +69,15 @@ Construct a **sine** model of the form $h(t)=a\sin[b(t-c)]+d$ for height in metr
 > An equivalent cosine form is $h(t)=27-24\cos(\pi t/10)$; it agrees at every time.
 
 > [!abstract] Review First
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 3|Sinusoidal Function Transformations 3]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 1|Sinusoidal Functions - Equation from Characteristics 1]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Amplitude and Period 1|Amplitude and Period 1]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometry/Trigonometric Functions/Comparing sinusoidal models for observation wheels|Comparing sinusoidal models for observation wheels]]
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 2|Sinusoidal Functions - Equation from Characteristics 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

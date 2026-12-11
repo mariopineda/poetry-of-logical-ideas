@@ -61,12 +61,13 @@ Determine the exact point reached by the angle $\theta-\frac\pi2$ and explain yo
 > A clockwise $90^\circ$ rotation maps $(x,y)$ to $(y,-x)$. Consequently $\boxed{P'\left(\frac{\sqrt3}{2},-\frac12\right)}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Approximating coordinates on the unit circle|Approximating coordinates on the unit circle]]
+> - [[Math/Trigonometry/Trigonometric Functions/Coordinates of a point on the unit circle|Coordinates of a point on the unit circle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Rotating a terminal-arm point on the unit circle|Rotating a terminal-arm point on the unit circle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -61,12 +61,13 @@ A robotics team enters seven independent rounds. Each round may result in a win,
 > This counts **ordered sequences**. If a problem asked only for the overall counts of wins, losses, ties, and disqualifications, it would be a different counting task.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Counting identification codes with fixed prefixes|Counting identification codes with fixed prefixes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

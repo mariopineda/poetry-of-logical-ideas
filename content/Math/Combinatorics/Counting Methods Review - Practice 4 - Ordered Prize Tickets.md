@@ -61,7 +61,7 @@ An exhibition sells **150 individually numbered tickets**. Four **different** pr
 > $$150^4=\boxed{506\,250\,000}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutation Formula - Practice 4 - Four Distinct Prize Draws|Permutation Formula - Practice 4 - Four Distinct Prize Draws]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

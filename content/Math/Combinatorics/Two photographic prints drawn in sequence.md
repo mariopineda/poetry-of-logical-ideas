@@ -62,12 +62,13 @@ A portfolio binder holds $12$ landscape photographs, $9$ wildlife photographs, a
 > The denominator changes on the second draw because the first print is not returned.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Ordered draws without replacement|Ordered draws without replacement]]
+> - [[Math/Combinatorics/Choosing two coloured tiles without replacement|Choosing two coloured tiles without replacement]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

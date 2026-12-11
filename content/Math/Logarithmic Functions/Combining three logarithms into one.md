@@ -63,6 +63,7 @@ For $b>1$, combine $\log_b48+\log_b27-\log_b12$ into a single logarithm $\log_b 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logarithmic Functions/Evaluating a logarithmic expression using laws|Evaluating a logarithmic expression using laws]]
 > - [[Math/Logarithmic Functions/Condensing expressions with coefficients and roots|Condensing expressions with coefficients and roots]]
 > - [[Math/Logarithmic Functions/Condensing multiple logarithms|Condensing multiple logarithms]]
 

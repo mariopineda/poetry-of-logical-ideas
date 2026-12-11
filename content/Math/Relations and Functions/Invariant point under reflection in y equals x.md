@@ -71,12 +71,13 @@ When the graph is reflected in the line $y=x$, how many points remain in their o
 > $$\boxed{(-3,-3)\text{ and }(-2/3,-2/3)},\qquad\boxed{2\text{ invariant points}}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Images of a point under three reflections|Images of a point under three reflections]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Finding a point unchanged by inversion|Finding a point unchanged by inversion]]
+> - [[Math/Relations and Functions/Fixed points when a curve is reflected across y equals x|Fixed points when a curve is reflected across y equals x]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

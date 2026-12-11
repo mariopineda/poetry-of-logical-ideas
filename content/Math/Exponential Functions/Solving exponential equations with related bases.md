@@ -68,6 +68,8 @@ Solve $5^{x-2}=25^{2x-1}$ algebraically, without using a graph. Verify your answ
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Exponential Functions/Matching exponential bases|Matching exponential bases]]
+> - [[Math/Exponential Functions/Solving an exponential equation with equivalent bases|Solving an exponential equation with equivalent bases]]
 > - [[Math/Exponential Functions/Exponential Equations 2|Exponential Equations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

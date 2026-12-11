@@ -55,7 +55,7 @@ Thirteen distinct points are marked on a circle. How many different straight **c
 > $$\binom{13}2=\frac{13\cdot12}2=\boxed{78}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 6 - Chords and Triangles on a Circle|Combinations - Practice 6 - Chords and Triangles on a Circle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
@@ -67,4 +67,4 @@ Thirteen distinct points are marked on a circle. How many different straight **c
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting Methods Review - Practice 21 - Chords from Fourteen Points|Counting Methods Review - Practice 21 - Chords from Fourteen Points]]

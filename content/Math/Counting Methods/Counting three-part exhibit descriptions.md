@@ -68,12 +68,14 @@ A heading must use exactly one word from each list, in that order. How many diff
 > headings can begin with R.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting alternative meal bundles|Counting alternative meal bundles]]
+> - [[Math/Combinatorics/Counting restricted access identifiers|Counting restricted access identifiers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

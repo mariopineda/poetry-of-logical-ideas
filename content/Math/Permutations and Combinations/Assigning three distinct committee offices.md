@@ -64,15 +64,17 @@ A neighbourhood science society has 14 members eligible for three different posi
 > A combination would count the selection of the three people but not their allocation to the named offices.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle 9 - Archive Access Codes|Fundamental Counting Principle 9 - Archive Access Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Permutations and Combinations/Assigning unique chairs to a group|Assigning unique chairs to a group]]
 > - [[Math/Combinatorics/Counting Methods Review - Practice 1 - Permutation or Combination|Counting Methods Review - Practice 1 - Permutation or Combination]]
 > - [[Math/Combinatorics/Permutation Formula - Practice 1 - Eco Council Officers|Permutation Formula - Practice 1 - Eco Council Officers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Alternating arrangement of two workshop teams|Alternating arrangement of two workshop teams]]
+> - [[Math/Combinatorics/Grouping specified letters in an arrangement|Grouping specified letters in an arrangement]]

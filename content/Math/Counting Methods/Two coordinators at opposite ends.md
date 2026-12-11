@@ -60,11 +60,12 @@ Eight volunteers, including two coordinators, are each assigned one position alo
 > The coordinators can swap ends in $2!$ ways. The remaining six volunteers occupy six middle positions in $6!$ ways. Thus $2!6!=2(720)=\boxed{1440}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Combinatorics/Arranging postcards around a fixed centre|Arranging postcards around a fixed centre]]
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 > - [[Math/Combinatorics/Factorial Notation - Applications 1|Factorial Notation - Applications 1]]
 

@@ -70,12 +70,14 @@ Determine the probability that **exactly one** sensor activates. Show both mutua
 > $$
 
 > [!abstract] Review First
+> - [[Math/Probability/Probability of repeated success with replacement|Probability of repeated success with replacement]]
+> - [[Math/Combinatorics/Complementary outcomes in a three-result match|Complementary outcomes in a three-result match]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 3 - Union and Intersection of Integers|Set Theory - Venn - Practice 3 - Union and Intersection of Integers]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Probability/Exactly one successful attempt|Exactly one successful attempt]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -57,12 +57,13 @@ Let $A$ be the multiples of $4$ between $1$ and $50$, $B$ the even integers, and
 > All members of $C$ are multiples of $4$ between $1$ and $50$, so $C\subseteq A$. Every multiple of $4$ is even, so $A\subseteq B$. The last statement is false: for example, $2\in B$ but $2\notin A$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Sets and Logic/Illustrating disjoint sets with a Venn diagram|Illustrating disjoint sets with a Venn diagram]]
+> - [[Math/Sets and Logic/Complement of a subset within a fixed universe|Complement of a subset within a fixed universe]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Reasoning/Checking a claim about subset notation|Checking a claim about subset notation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

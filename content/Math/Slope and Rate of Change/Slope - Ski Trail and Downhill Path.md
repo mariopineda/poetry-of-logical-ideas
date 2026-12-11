@@ -81,7 +81,6 @@ Determine its **vertical change (rise)** and explain the result.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Slope and Rate of Change/Slope - Roof Pitch and Comparing Hills|Slope - Roof Pitch and Comparing Hills]]
 > - [[Math/Slope and Rate of Change/Slope - Ramp Run and Road Grade|Slope - Ramp Run and Road Grade]]
 > - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
 > - [[Math/Slope and Rate of Change/Slope - Trail Elevation Profile|Slope - Trail Elevation Profile]]
@@ -89,5 +88,6 @@ Determine its **vertical change (rise)** and explain the result.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Slope and Rate of Change/Slope - Roof Pitch and Comparing Hills|Slope - Roof Pitch and Comparing Hills]]
 > - [[Math/Relations and Functions/Linear Relations 7|Linear Relations 7]]
 > - [[Math/Slope and Rate of Change/Slope - Underground Drainage Installation|Slope - Underground Drainage Installation]]

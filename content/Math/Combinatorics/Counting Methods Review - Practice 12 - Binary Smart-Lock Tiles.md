@@ -56,7 +56,7 @@ How many different settings are possible? Explain what the exponent represents.
 > The exponent 12 counts the **independent positions**, not the number of rows or columns.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Permutations with Restrictions - Practice 8 - Library Book Return Codes|Permutations with Restrictions - Practice 8 - Library Book Return Codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -68,12 +68,14 @@ Calculate the total number of identifiers and show why the two cases must be **a
 > Therefore, the total is $\boxed{42+24=66}$ identifiers. Multiplying the case counts would incorrectly require both middle letters in the same code.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Counting Methods/Counting three-part exhibit descriptions|Counting three-part exhibit descriptions]]
+> - [[Math/Combinatorics/Counting alternative meal bundles|Counting alternative meal bundles]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -56,14 +56,16 @@ A sensor's calibration curve is represented by $y=f(x)$ and contains the point $
 > The input of $f$ must equal $-2$: $2x-4=-2$, giving $x=1$. The new output is $3(5)+1=16$. Thus the corresponding point is $\boxed{(1,16)}$. The horizontal coordinate changes by solving the inside transformation, while the vertical coordinate is multiplied by $3$ and increased by $1$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Mapping a point after two transformations|Mapping a point after two transformations]]
+> - [[Math/Relations and Functions/Finding the horizontal parameter from a mapped point|Finding the horizontal parameter from a mapped point]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Zeros after a horizontal enlargement|Zeros after a horizontal enlargement]]

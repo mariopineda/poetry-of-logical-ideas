@@ -82,7 +82,9 @@ Determine $a$, $b$, $d$, and the **smallest positive phase-shift parameter $c$**
 > A compatible rule is $f(x)=3\sin\left(x-\frac{5\pi}{3}\right)-1$; direct substitution confirms the plotted extrema.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 1|Sinusoidal Functions - Characteristics from an Equation 1]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Equation from Characteristics 1|Sinusoidal Functions - Equation from Characteristics 1]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Function Transformations 2|Sinusoidal Function Transformations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

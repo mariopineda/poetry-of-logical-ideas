@@ -76,4 +76,4 @@ Five researchers and four field guides are all distinct and are lining up in a r
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting Methods Review - Practice 22 - Artists and Programmers at the Right|Counting Methods Review - Practice 22 - Artists and Programmers at the Right]]

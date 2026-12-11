@@ -68,10 +68,14 @@ Write $A\cap B$ and justify how your drawing represents the intersection.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Logical Reasoning/Proving a claim about disjoint groups|Proving a claim about disjoint groups]]
 > - [[Math/Set Theory/Set Theory - Subsets - Practice 2 - Multiples and Subset Claims|Set Theory - Subsets - Practice 2 - Multiples and Subset Claims]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School|Set Theory - Venn - Practice 1 - Two Clubs at an Environmental School]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Reasoning/Checking a claim about subset notation|Checking a claim about subset notation]]
+> - [[Math/Reasoning/Testing relationships among number sets|Testing relationships among number sets]]
+> - [[Math/Set Theory/Interpreting three Venn shading instructions|Interpreting three Venn shading instructions]]
+> - [[Math/Sets and Logic/Finding the intersection of two described sets|Finding the intersection of two described sets]]

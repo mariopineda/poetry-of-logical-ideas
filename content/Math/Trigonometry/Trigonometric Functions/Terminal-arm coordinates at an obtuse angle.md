@@ -63,6 +63,8 @@ Find the point where the terminal arm of $155^\circ$ meets the unit circle. Roun
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometry/Approximating coordinates on the unit circle|Approximating coordinates on the unit circle]]
+> - [[Math/Trigonometry/Trigonometric Functions/Coordinates of a point on the unit circle|Coordinates of a point on the unit circle]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

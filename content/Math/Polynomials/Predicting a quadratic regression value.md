@@ -76,6 +76,8 @@ Use a **quadratic least-squares regression** to model height as $h=at^2+bt+c$. G
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Polynomials/Predicting an unmeasured value with quadratic regression|Predicting an unmeasured value with quadratic regression]]
+> - [[Math/Polynomials/Quadratic regression for studio rental pricing|Quadratic regression for studio rental pricing]]
 > - [[Math/Polynomial Functions/Selecting a regression model from tabulated motion|Selecting a regression model from tabulated motion]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

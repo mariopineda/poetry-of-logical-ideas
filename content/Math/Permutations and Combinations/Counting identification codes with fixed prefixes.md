@@ -67,12 +67,13 @@ For a specified year prefix, how many different complete inventory labels can be
 > The rule forbids repetition only **within the final four digits**; digits may equal those appearing earlier in the fixed prefix or category position.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Fundamental Counting Principle with Restrictions 1|Fundamental Counting Principle with Restrictions 1]]
+> - [[Math/Fundamental Counting Principle/Counting constrained identification codes|Counting constrained identification codes]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Permutations and Combinations/Counting outcomes of repeated independent events|Counting outcomes of repeated independent events]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

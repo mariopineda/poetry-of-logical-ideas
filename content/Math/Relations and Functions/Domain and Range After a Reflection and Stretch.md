@@ -66,14 +66,16 @@ Determine the **domain and range** of $g$. Explain how each transformation chang
 > Thus the domain is $\boxed{[-9,15]}$ and the range is $\boxed{[-14,4]}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Domain and range after stretching and reflecting|Domain and range after stretching and reflecting]]
+> - [[Math/Relations and Functions/Domain and range after a combined transformation|Domain and range after a combined transformation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Relations and Functions/The reflection of an outdoor ramp profile|The reflection of an outdoor ramp profile]]

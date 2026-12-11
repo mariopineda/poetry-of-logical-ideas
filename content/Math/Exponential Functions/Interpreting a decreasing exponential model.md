@@ -61,9 +61,16 @@ A product's value after $t$ years is modelled by $V(t)=1250(0.84)^t$. Determine 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Building a compound depreciation model|Building a compound depreciation model]]
+> - [[Math/Exponential Functions/Modelling compound interest with annual growth|Modelling compound interest with annual growth]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Finding the time from an exponential-decay model|Finding the time from an exponential-decay model]]
+> - [[Math/Exponential Functions/Inferring a compound growth rate from doubling time|Inferring a compound growth rate from doubling time]]
+> - [[Math/Exponential Functions/Predicting when a membership target is reached|Predicting when a membership target is reached]]
+> - [[Math/Exponential Functions/Reconstructing the starting mass from half-life|Reconstructing the starting mass from half-life]]
+> - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]
+> - [[Math/Exponential Functions/When a colony exceeds its target population|When a colony exceeds its target population]]
+> - [[Math/Relations and Functions/Annual compound growth over nine years|Annual compound growth over nine years]]

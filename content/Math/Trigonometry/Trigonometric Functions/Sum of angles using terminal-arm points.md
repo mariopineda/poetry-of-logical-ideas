@@ -59,13 +59,15 @@ Angles $\alpha$ and $\beta$ are in standard position. The terminal arm of $\alph
 > $$\tan(\alpha+\beta)=\frac{\frac25-\frac13}{1-\frac25(-\frac13)}=\frac{1/15}{17/15}=\boxed{\frac1{17}}.$$
 
 > [!abstract] Review First
+> - [[Math/Trigonometry/Cotangent values from cosecant and quadrant|Cotangent values from cosecant and quadrant]]
+> - [[Math/Trigonometry/Trigonometric Functions/Determining cosecant from secant and quadrant|Determining cosecant from secant and quadrant]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 7|Unit Circle and Trigonometric Ratios 7]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 8|Unit Circle and Trigonometric Ratios 8]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Exact tangent of the sum of two terminal-arm angles|Exact tangent of the sum of two terminal-arm angles]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

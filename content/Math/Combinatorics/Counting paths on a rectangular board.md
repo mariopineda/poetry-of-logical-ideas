@@ -58,7 +58,8 @@ On a rectangular board with **four columns and three rows**, a robot begins at t
 > Every route uses four rights and three downs, arranged in seven steps. Choose the positions of the three downward steps: $\binom73=\boxed{35}$ routes.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
+> - [[Math/Combinatorics/Which counting situations are combinations|Which counting situations are combinations]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

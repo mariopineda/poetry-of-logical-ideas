@@ -61,9 +61,11 @@ Consider the identity $\csc\theta\tan\theta=\sec\theta$. Show why the identity h
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Non-permissible values of a trigonometric identity|Non-permissible values of a trigonometric identity]]
+> - [[Math/Trigonometry/Trigonometric Functions/Excluded angles in a trigonometric identity|Excluded angles in a trigonometric identity]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Simplifying a double-angle quotient|Simplifying a double-angle quotient]]
+> - [[Math/Trigonometry/Trigonometric Functions/Simplifying a trigonometric quotient|Simplifying a trigonometric quotient]]

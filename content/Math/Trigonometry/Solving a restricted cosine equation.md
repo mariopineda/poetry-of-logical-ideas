@@ -67,5 +67,8 @@ Solve $\cos(x-15^\circ)=\frac12$ for $0^\circ<x<90^\circ$. Give the answer to th
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Trigonometric Functions/Factoring a trigonometric equation on an interval|Factoring a trigonometric equation on an interval]]
+> - [[Math/Trigonometry/Locating an incomplete trigonometric solution|Locating an incomplete trigonometric solution]]
+> - [[Math/Trigonometry/Trigonometric Functions/Solving a secant quadratic and general angle solutions|Solving a secant quadratic and general angle solutions]]
 > - [[Math/Calculus/Trigonometry/Applications of Trig Derivatives 1|Applications of Trig Derivatives 1]]
 > - [[Math/Calculus/Trigonometry/Applications of Trig Derivatives 2|Applications of Trig Derivatives 2]]

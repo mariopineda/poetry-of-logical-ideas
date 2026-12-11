@@ -70,7 +70,7 @@ At a community centre, **120 people** are surveyed about a **ceramics workshop (
 > Check: $49+26+45=120$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

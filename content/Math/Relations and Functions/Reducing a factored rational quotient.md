@@ -61,6 +61,7 @@ Simplify $\dfrac{x^2-7x}{x^2-49}$ fully and state every non-permissible value. E
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Relations and Functions/Restrictions after cancelling a factor|Restrictions after cancelling a factor]]
 > - [[Math/Rational Expressions & Equations/Multiplying and Dividing Rational Expressions 1|Multiplying and Dividing Rational Expressions 1]]
 > - [[Math/Rational Expressions & Equations/Non-Permissible Values 1|Non-Permissible Values 1]]
 

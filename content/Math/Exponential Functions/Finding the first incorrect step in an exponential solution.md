@@ -70,11 +70,13 @@ Identify the **first incorrect step**, explain the exponent-law error, and solve
 > Checking gives both exponents $2(7/4)+1=9/2$ and $2(4-7/4)=9/2$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
+> - [[Math/Exponential Functions/Solving an exponential equation with equivalent bases|Solving an exponential equation with equivalent bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Exponential Functions/Finding the first exponent-rule mistake|Finding the first exponent-rule mistake]]
 > - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

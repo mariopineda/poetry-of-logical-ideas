@@ -50,6 +50,7 @@ Two observation wheels begin at their lowest points, $2$ m above the ground, and
 
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Ferris Wheel 1|Sinusoidal Functions - Ferris Wheel 1]]
+> - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

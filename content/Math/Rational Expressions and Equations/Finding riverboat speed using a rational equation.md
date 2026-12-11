@@ -73,6 +73,10 @@ Build a rational equation for the trip and solve for $v$ to the nearest tenth. S
 > The calculated times are approximately $60/28.649=2.094$ h and $60/20.649=2.906$ h, totalling about $5.000$ h.
 
 > [!abstract] Review First
+> - [[Math/Rational Expressions & Equations/Subtracting unlike rational fractions|Subtracting unlike rational fractions]]
+> - [[Math/Rational Expressions and Equations/Simplifying a rational expression with restrictions|Simplifying a rational expression with restrictions]]
+> - [[Math/Rational Expressions and Equations/Comparing travel times using rational equations|Comparing travel times using rational equations]]
+> - [[Math/Rational Expressions & Equations/Inverting a depth-time rational model|Inverting a depth-time rational model]]
 > - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

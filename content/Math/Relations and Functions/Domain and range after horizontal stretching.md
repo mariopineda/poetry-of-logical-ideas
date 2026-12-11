@@ -74,7 +74,8 @@ Determine the domain and range of each transformed function. Use the graphs to e
 > A horizontal stretch modifies inputs, not attainable outputs, so each range is unchanged.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Reflection and vertical compression|Reflection and vertical compression]]
+> - [[Math/Relations and Functions/Mapping points on an architectural elevation|Mapping points on an architectural elevation]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

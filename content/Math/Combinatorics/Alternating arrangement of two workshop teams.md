@@ -62,6 +62,7 @@ Four musicians and four dancers, all distinguishable, must stand in one row so t
 > No arrangement is counted twice.
 
 > [!abstract] Review First
+> - [[Math/Permutations and Combinations/Assigning three distinct committee offices|Assigning three distinct committee offices]]
 > - [[Math/Combinatorics/Permutations 1|Permutations 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

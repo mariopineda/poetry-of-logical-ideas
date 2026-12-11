@@ -65,9 +65,13 @@ A bead jar contains $9$ green beads, $6$ amber beads, and $5$ clear beads. A sin
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds against a prize draw|Odds against a prize draw]]
+> - [[Math/Probability/Odds against a successful delivery|Odds against a successful delivery]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Odds for a draw from remaining cards|Odds for a draw from remaining cards]]
+> - [[Math/Probability/Converting a probability to odds in favour|Converting a probability to odds in favour]]
+> - [[Math/Probability/Converting survey probability to odds|Converting survey probability to odds]]
+> - [[Math/Probability/Revising a weighted spinner and its odds|Revising a weighted spinner and its odds]]

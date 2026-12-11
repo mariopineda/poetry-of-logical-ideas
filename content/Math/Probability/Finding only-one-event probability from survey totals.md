@@ -67,14 +67,19 @@ Calculate the probability that a student belongs to $B$ **but not** $A$. Then fi
 > Check: $0.34+0.27+0.22+0.17=1.00$. Every region is nonnegative, so these values form a possible joint distribution.
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]
+> - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]
 > - [[Math/Set Theory/Set Theory - Venn - Practice 5 - Tea and Coffee Survey|Set Theory - Venn - Practice 5 - Tea and Coffee Survey]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Combinatorics/Probability of membership in exactly one club|Probability of membership in exactly one club]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Probability/Three activity sets at a festival|Three activity sets at a festival]]
+> - [[Math/Reasoning/Three-set survey with overlapping festival activities|Three-set survey with overlapping festival activities]]
+> - [[Math/Reasoning/Two overlapping gallery memberships|Two overlapping gallery memberships]]
+> - [[Math/Sets and Logic/Using a Venn diagram to solve for a missing category|Using a Venn diagram to solve for a missing category]]

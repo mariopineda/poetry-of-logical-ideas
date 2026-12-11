@@ -90,5 +90,11 @@ Explain why your answers in parts A and B differ.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Combinatorics/Counting restricted access codes|Counting restricted access codes]]
+> - [[Math/Combinatorics/Nonrepeating workshop serial suffixes|Nonrepeating workshop serial suffixes]]
+> - [[Math/Combinatorics/Ordered four-symbol labels|Ordered four-symbol labels]]
+> - [[Math/Permutations and Combinations/Assigning three distinct committee offices|Assigning three distinct committee offices]]
+> - [[Math/Permutations and Combinations/Assigning unique chairs to a group|Assigning unique chairs to a group]]
+> - [[Math/Permutations and Combinations/Comparing codes with and without repetition|Comparing codes with and without repetition]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 10 - Museum Collection Labels|Fundamental Counting Principle 10 - Museum Collection Labels]]
 > - [[Math/Combinatorics/Fundamental Counting Principle 13 - Festival Pass Identifiers|Fundamental Counting Principle 13 - Festival Pass Identifiers]]

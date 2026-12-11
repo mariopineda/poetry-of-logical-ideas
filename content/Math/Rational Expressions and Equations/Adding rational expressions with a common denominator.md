@@ -76,4 +76,7 @@ Express your result as $\frac{Ax+B}{Cx}$, where $A$, $B$, and $C$ are **single-d
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Expressions & Equations/Subtracting unlike rational fractions|Subtracting unlike rational fractions]]
+> - [[Math/Rational Expressions/Subtracting rational expressions with different denominators|Subtracting rational expressions with different denominators]]
+> - [[Math/Relations and Functions/Combining rational expressions|Combining rational expressions]]
+> - [[Math/Relations and Functions/Finding the first error in algebraic work|Finding the first error in algebraic work]]

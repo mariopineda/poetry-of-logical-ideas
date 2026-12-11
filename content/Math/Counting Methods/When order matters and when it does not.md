@@ -62,6 +62,8 @@ Classify each of these situations as a permutation or a combination, and justify
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Combinatorics/Which counting situations are combinations|Which counting situations are combinations]]
+> - [[Math/Combinatorics/Counting ordered and unordered selections|Counting ordered and unordered selections]]
 > - [[Math/Combinatorics/Permutations 2|Permutations 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->

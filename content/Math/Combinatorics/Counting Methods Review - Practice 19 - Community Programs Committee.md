@@ -67,7 +67,7 @@ Eight outdoor-program volunteers and eleven indoor-program volunteers are availa
 > $$\sum_{k=0}^2\binom{11}k\binom8{5-k}=\boxed{3\,906}.$$
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Combinatorics/Combinations - Practice 4 - Intergrade Environment Committee|Combinations - Practice 4 - Intergrade Environment Committee]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

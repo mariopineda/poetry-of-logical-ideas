@@ -69,10 +69,13 @@ Write all excluded angles in radians using an integer parameter and explain why 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometric Functions/Simplifying a double-angle quotient|Simplifying a double-angle quotient]]
+> - [[Math/Trigonometry/Trigonometric Functions/Exclusions in a reciprocal trigonometric identity|Exclusions in a reciprocal trigonometric identity]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
+> - [[Math/Trigonometry/Trigonometric Functions/Excluded angles in a trigonometric identity|Excluded angles in a trigonometric identity]]
+> - [[Math/Trigonometry/Trigonometric Functions/Simplifying a trigonometric quotient|Simplifying a trigonometric quotient]]
 > - [[Math/Calculus/Trigonometry/Applications of Trig Derivatives 1|Applications of Trig Derivatives 1]]
 > - [[Math/Calculus/Trigonometry/Applications of Trig Derivatives 2|Applications of Trig Derivatives 2]]

@@ -67,7 +67,8 @@ Explain the effect of each translation.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Vertex after two translations|Vertex after two translations]]
+> - [[Math/Exponential Functions/Translating a point on an exponential curve|Translating a point on an exponential curve]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

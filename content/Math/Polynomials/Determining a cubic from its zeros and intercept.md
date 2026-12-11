@@ -67,7 +67,8 @@ A cubic function has three distinct zeros at $-2$, $1$, and $4$. Its $y$-interce
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Polynomial Functions/Determining polynomial coefficients from a quartic graph|Determining polynomial coefficients from a quartic graph]]
+> - [[Math/Polynomial Functions/Leading coefficient from roots and one intercept|Leading coefficient from roots and one intercept]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

@@ -68,9 +68,11 @@ The function $f(x)=2x-3$ has an inverse. Determine the point on its graph that i
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Fixed points of a reflection in the line y equals x|Fixed points of a reflection in the line y equals x]]
+> - [[Math/Relations and Functions/Invariant point under reflection in y equals x|Invariant point under reflection in y equals x]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Relations and Functions/Fixed points when a curve is reflected across y equals x|Fixed points when a curve is reflected across y equals x]]
+> - [[Math/Relations and Functions/Recognizing even odd and self-inverse relationships|Recognizing even odd and self-inverse relationships]]

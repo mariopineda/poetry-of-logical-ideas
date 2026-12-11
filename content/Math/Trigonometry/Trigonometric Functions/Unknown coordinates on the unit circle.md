@@ -57,11 +57,13 @@ A point $P=(a,-3a)$ lies on the unit circle, with $a>0$. Determine the exact val
 > For a unit-circle point, $a^2+(-3a)^2=1$, so $10a^2=1$. Since $a>0$, $\boxed{a=1/\sqrt{10}}$. Then $\boxed{P=(1/\sqrt{10},-3/\sqrt{10})}$, in quadrant IV.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Approximating coordinates on the unit circle|Approximating coordinates on the unit circle]]
+> - [[Math/Trigonometry/Trigonometric Functions/Coordinates of a point on the unit circle|Coordinates of a point on the unit circle]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometry/Exact secant using a unit-circle coordinate|Exact secant using a unit-circle coordinate]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 4|Unit Circle and Trigonometric Ratios 4]]
 

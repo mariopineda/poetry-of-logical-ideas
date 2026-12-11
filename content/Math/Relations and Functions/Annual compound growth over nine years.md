@@ -64,12 +64,13 @@ A conservation fund grows at a fixed annual interest rate, compounded once each 
 > **Answer: 6.42%**
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Modelling compound interest with annual growth|Modelling compound interest with annual growth]]
+> - [[Math/Exponential Functions/Interpreting a decreasing exponential model|Interpreting a decreasing exponential model]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Inferring a compound growth rate from doubling time|Inferring a compound growth rate from doubling time]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

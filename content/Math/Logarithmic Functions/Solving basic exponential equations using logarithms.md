@@ -97,3 +97,6 @@ f) $175=5(3^x)$
 > - [[Math/Logarithmic Functions/Exponential equations with compound and negative exponents|Exponential equations with compound and negative exponents]]
 > - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
 > - [[Math/Logarithmic Functions/Three methods for one exponential equation|Three methods for one exponential equation]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 1|Solving Exponential Equations Using Three Methods 1]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 2|Solving Exponential Equations Using Three Methods 2]]
+> - [[Math/Logarithmic Functions/Solving Exponential Equations Using Three Methods 3|Solving Exponential Equations Using Three Methods 3]]

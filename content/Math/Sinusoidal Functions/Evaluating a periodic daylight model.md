@@ -67,6 +67,7 @@ where $t$ is the day of the year and $D$ is measured in hours. Evaluate $D(172)$
 
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 2|Sinusoidal Functions - Characteristics from an Equation 2]]
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from an Equation 1|Sinusoidal Functions - Characteristics from an Equation 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

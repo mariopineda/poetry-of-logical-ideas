@@ -73,13 +73,16 @@ Use both a double-angle identity and a Pythagorean identity, and state all exclu
 > Do not silently restore excluded inputs after simplification.
 
 > [!abstract] Review First
+> - [[Math/Trigonometry/Trigonometric Functions/Exclusions in a reciprocal trigonometric identity|Exclusions in a reciprocal trigonometric identity]]
+> - [[Math/Trigonometry/Non-permissible values of a trigonometric identity|Non-permissible values of a trigonometric identity]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 5|Unit Circle and Trigonometric Ratios 5]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Trigonometry/Trigonometric Functions/Excluded angles in a trigonometric identity|Excluded angles in a trigonometric identity]]
+> - [[Math/Trigonometric Functions/Simplifying a double-angle quotient|Simplifying a double-angle quotient]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

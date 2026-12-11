@@ -55,6 +55,8 @@ A workshop has $12$ authorized supervisors. Any group of $5$ different superviso
 > Use combinations because order does not matter: $\binom{12}{5}=\frac{12!}{5!7!}=\boxed{792}$.
 
 > [!abstract] Review First
+> - [[Math/Combinatorics/Combinations - Practice 1 - Evaluate Combination Notation|Combinations - Practice 1 - Evaluate Combination Notation]]
+> - [[Math/Combinatorics/Which counting situations are combinations|Which counting situations are combinations]]
 > - [[Math/Combinatorics/Counting Methods Challenge 2|Counting Methods Challenge 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
@@ -65,4 +67,9 @@ A workshop has $12$ authorized supervisors. Any group of $5$ different superviso
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Choosing teams with composition restrictions|Choosing teams with composition restrictions]]
+> - [[Math/Combinatorics/Forming a mixed volunteer committee|Forming a mixed volunteer committee]]
+> - [[Math/Combinatorics/Selecting a camera equipment bundle|Selecting a camera equipment bundle]]
+> - [[Math/Permutations and Combinations/Selecting a multi-role science outreach team|Selecting a multi-role science outreach team]]
+> - [[Math/Permutations and Combinations/Selecting a team from two categories|Selecting a team from two categories]]
+> - [[Math/Permutations and Combinations/Selecting music with a restricted genre count|Selecting music with a restricted genre count]]

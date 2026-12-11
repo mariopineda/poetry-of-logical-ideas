@@ -77,7 +77,8 @@ where $I_0$ is a fixed reference intensity. One signal registers $L=7.3$. Anothe
 > Rounded to the nearest tenth, the new reading is $\boxed{L_2=5.4}$. This correctly decreases when intensity decreases.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Comparing intensity on a logarithmic scale|Comparing intensity on a logarithmic scale]]
+> - [[Math/Exponential Functions/Comparing logarithmic event intensities|Comparing logarithmic event intensities]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

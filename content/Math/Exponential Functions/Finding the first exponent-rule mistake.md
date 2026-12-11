@@ -58,12 +58,13 @@ A student solves $4^{n+1}=8^{n-2}$ as follows: **Step I** $ (2^2)^{n+1}=(2^3)^{n
 > Step I correctly rewrites the bases as powers of 2. **Step II is the first error:** $2(n+1)=2n+2$, not $2n+1$. The corrected equation is $2^{2n+2}=2^{3n-6}$, so $2n+2=3n-6$, giving $\boxed{n=8}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Solving an exponential equation with a common base|Solving an exponential equation with a common base]]
+> - [[Math/Exponential Functions/Solving an exponential equation with equivalent bases|Solving an exponential equation with equivalent bases]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Finding the first incorrect step in an exponential solution|Finding the first incorrect step in an exponential solution]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

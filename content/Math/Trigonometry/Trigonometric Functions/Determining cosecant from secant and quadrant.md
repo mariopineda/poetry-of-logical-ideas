@@ -55,15 +55,19 @@ For an angle $\theta$ in quadrant IV, $\sec\theta=17/15$. Determine the exact va
 > From $\sec\theta=17/15$, $\cos\theta=15/17$. The $8$-$15$-$17$ triangle gives $|\sin\theta|=8/17$. Since the angle is in quadrant IV, $\sin\theta=-8/17$ and $\boxed{\csc\theta=-17/8}$.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Trigonometry/Exact secant using a unit-circle coordinate|Exact secant using a unit-circle coordinate]]
+> - [[Math/Trigonometry/Trigonometric Functions/Coordinate scale factor for a unit-circle point|Coordinate scale factor for a unit-circle point]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometry/Trigonometric Functions/Reciprocal trig ratio with quadrant signs|Reciprocal trig ratio with quadrant signs]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 11|Unit Circle and Trigonometric Ratios 11]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 6|Unit Circle and Trigonometric Ratios 6]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Trigonometry/Exact tangent of a double angle|Exact tangent of a double angle]]
+> - [[Math/Trigonometry/Trigonometric Functions/Exact tangent of the sum of two terminal-arm angles|Exact tangent of the sum of two terminal-arm angles]]
+> - [[Math/Trigonometry/Trigonometric Functions/Sum of angles using terminal-arm points|Sum of angles using terminal-arm points]]

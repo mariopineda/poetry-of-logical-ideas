@@ -71,10 +71,10 @@ How many sequences have a green bead at **both ends**?
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
-> - [[Math/Combinatorics/Counting Methods Review - Practice 17 - Stacking Wooden Blocks|Counting Methods Review - Practice 17 - Stacking Wooden Blocks]]
-> - [[Math/Combinatorics/Identical-Object Permutations - Practice 9 - Frozen Treat Distribution|Identical-Object Permutations - Practice 9 - Frozen Treat Distribution]]
+> _No linked questions yet._
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Combinatorics/Counting Methods Review - Practice 17 - Stacking Wooden Blocks|Counting Methods Review - Practice 17 - Stacking Wooden Blocks]]
+> - [[Math/Combinatorics/Identical-Object Permutations - Practice 9 - Frozen Treat Distribution|Identical-Object Permutations - Practice 9 - Frozen Treat Distribution]]

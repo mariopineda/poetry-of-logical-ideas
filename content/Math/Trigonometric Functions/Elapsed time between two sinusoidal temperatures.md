@@ -75,6 +75,7 @@ where $T$ is in degrees Celsius and $t$ is measured in months after January 1. F
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!info] Explore Also
+> - [[Math/Trigonometric Functions/Finding an earliest minimum from a sinusoidal model|Finding an earliest minimum from a sinusoidal model]]
 > - [[Math/Trigonometry/Trigonometric Functions/Unit Circle and Trigonometric Ratios 2|Unit Circle and Trigonometric Ratios 2]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
