@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Exactly one sensor activates"
+prerequisites:
+  - "Probability of repeated success with replacement"
+  - "Complementary outcomes in a three-result match"
 ---
 
 Two archers take one independent shot each. Maya has a $0.55$ probability of hitting the target and Noah has a $0.30$ probability. Find the probability that **exactly one** archer hits the target.

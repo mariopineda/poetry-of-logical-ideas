@@ -42,6 +42,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Finding Four Patterns in a Display Board"
 ---
 
 A museum displays a four-panel number pattern. The four positions follow **independent rules** from one stage to the next, as shown in the diagram.

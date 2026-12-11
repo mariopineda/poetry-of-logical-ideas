@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Solving exponential equations with related bases"
+  - "Solving an exponential equation with a common base"
 ---
 
 Solve $125^{x-1}=25^{2x+1}$ exactly by converting both bases to powers of the same number. Verify your answer by comparing the original expressions.

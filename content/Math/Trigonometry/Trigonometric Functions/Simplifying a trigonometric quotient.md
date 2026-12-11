@@ -41,6 +41,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Exclusions in a reciprocal trigonometric identity"
+  - "Non-permissible values of a trigonometric identity"
+related:
+  - "Excluded angles in a trigonometric identity"
+  - "Simplifying a double-angle quotient"
 ---
 
 Simplify the following expression, preserving the exact restrictions of the original expression:

@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Annual compound growth over nine years"
+prerequisites:
+  - "Modelling compound interest with annual growth"
+  - "Interpreting a decreasing exponential model"
 ---
 
 A community fund grows from $7\,200\text{ dollars}$ to $14\,400\text{ dollars}$ over 9 years with a constant annual rate compounded once per year. Find the annual percentage rate to the nearest hundredth of a percent.

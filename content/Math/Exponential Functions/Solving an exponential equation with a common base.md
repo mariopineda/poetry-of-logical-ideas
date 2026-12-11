@@ -43,6 +43,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Solving an exponential equation with equivalent bases"
 ---
 
 Solve exactly for $x$ and show the common-base step: $$9^{2x-3}=3^{1/2}.$$

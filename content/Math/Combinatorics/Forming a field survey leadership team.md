@@ -43,6 +43,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Selecting a committee with a minimum-category quota"
+  - "Committees with at most one staff member"
+prerequisites:
+  - "Choosing teams with composition restrictions"
+  - "Forming a mixed volunteer committee"
 ---
 
 A field survey employs six trained leaders and seven assistants. A five-person field team must include **at least four leaders**. Calculate the number of distinct teams and explain why the cases are mutually exclusive.

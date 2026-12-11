@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Identifying Combined Graph Stretches"
+prerequisites:
+  - "Mapping points on an architectural elevation"
+  - "Reflection and vertical compression"
 ---
 
 Two piecewise-linear functions $f$ and $g$ are shown on the same coordinate plane. Their marked vertices and endpoints have exact integer coordinates.

@@ -40,6 +40,11 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Fair outcomes with differently labelled dice"
+prerequisites:
+  - "Independent spinner outcomes without a picture"
+  - "Multiplying probabilities of independent events"
 ---
 
 Two independent fair spinners each have six equal-sized sectors. Spinner A is labelled $1,1,2,2,3,4$ and spinner B is labelled $1,2,2,3,3,4$.

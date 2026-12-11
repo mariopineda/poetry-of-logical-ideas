@@ -42,6 +42,12 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Union probability in a balanced token collection"
+  - "Either a triangle or a blue token"
+prerequisites:
+  - "Probability of selecting one of two colours"
+  - "Identifying mutually exclusive event pairs"
 ---
 
 A bag contains $24$ equally likely tokens. Eight have a star, six are green, and exactly three have both attributes. Determine the probability that a randomly drawn token **has a star or is green**. Explain why adding the two category probabilities without adjustment would be incorrect.

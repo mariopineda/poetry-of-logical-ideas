@@ -43,6 +43,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Estimating an absorbance score by logarithmic regression"
 ---
 
 A horticulturist measures the length of a vine grown in controlled conditions.

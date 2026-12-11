@@ -45,6 +45,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Reflection and vertical compression"
+  - "Mapping points on an architectural elevation"
 ---
 
 The original functions $f$ and $g$ are shown below, with rules

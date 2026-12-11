@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Combining three logarithms into one"
+  - "Combining logarithms into a single expression"
 ---
 
 Rewrite the expression below as **one logarithm** with base 5. State the resulting argument, and name the law you use.

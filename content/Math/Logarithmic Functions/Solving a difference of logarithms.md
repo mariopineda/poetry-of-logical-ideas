@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Condensing a logarithm sum"
+  - "Combining logarithms into a single expression"
+related:
+  - "Solving a logarithmic difference equation with restrictions"
 ---
 
 Solve the logarithmic equation and verify that your answer is in the original domain.

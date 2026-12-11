@@ -42,6 +42,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Approximating coordinates on the unit circle"
+  - "Coordinates of a point on the unit circle"
+related:
+  - "Exact secant using a unit-circle coordinate"
 ---
 
 A point $P=(a,-3a)$ lies on the unit circle, with $a>0$. Determine the exact value of $a$ and the coordinates of $P$. State the quadrant.

@@ -43,6 +43,12 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Mapping points on an architectural elevation"
+  - "Reflection and vertical compression"
+related:
+  - "Finding the horizontal parameter from a mapped point"
+  - "Mapping a point after two transformations"
 ---
 
 A point $(-2,7)$ lies on the graph of $y=f(x)$. The transformed function is

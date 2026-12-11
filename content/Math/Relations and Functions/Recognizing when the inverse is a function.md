@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Restricting a quadratic for an inverse function"
+  - "Selecting a one-to-one branch of a parabola"
 ---
 
 Four functions with domain $\mathbb{R}$ are graphed below.

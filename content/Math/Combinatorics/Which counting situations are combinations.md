@@ -41,6 +41,8 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "When order matters and when it does not"
 ---
 
 For each situation, determine whether a **combination** or a **permutation** is appropriate. Explain whether order matters.

@@ -42,6 +42,8 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Intercept of an inverse exponential model"
 ---
 
 A measurement model is given by

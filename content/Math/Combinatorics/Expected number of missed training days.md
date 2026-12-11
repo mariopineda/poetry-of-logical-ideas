@@ -42,6 +42,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Complementary outcomes in a three-result match"
+  - "Probability of the third exclusive result"
 ---
 
 A conservation volunteer attends a monitoring session on any given scheduled day with probability $0.78$. Over $150$ scheduled days, determine the expected number of days on which the volunteer **does not** attend. Round to the nearest whole day and explain your calculation.

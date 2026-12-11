@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Reflection and vertical compression"
+related:
+  - "Intersections of two vertically scaled curves"
+  - "Invariant characteristics under a vertical scale change"
 ---
 
 The graph of $y=f(x)$ crosses the $x$-axis at the three labelled points $A$, $B$, and $C$.

@@ -42,6 +42,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Odds against a coloured glass bead"
+  - "Odds against a prize draw"
+related:
+  - "Converting a probability to odds in favour"
+  - "Converting survey probability to odds"
 ---
 
 Eight numbered cards, labelled $1$ through $8$, are shuffled. Cards $1$, $4$, and $7$ have already been removed. A fourth card is drawn at random. Determine the odds **in favour** of drawing an even number, writing your answer as favourable : unfavourable.

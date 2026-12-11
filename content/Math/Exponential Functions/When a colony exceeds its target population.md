@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Predicting when a membership target is reached"
+prerequisites:
+  - "Modelling compound interest with annual growth"
+  - "Interpreting a decreasing exponential model"
 ---
 
 A monitored insect colony contains $1\,800$ individuals and grows by $7\%$ each year. Find the minimum **whole number of completed years** needed for its population to exceed $3\,100$. Set up and solve an exponential inequality, and check the adjacent years.

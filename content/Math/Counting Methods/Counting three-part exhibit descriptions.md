@@ -44,6 +44,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Counting alternative meal bundles"
+  - "Counting restricted access identifiers"
+prerequisites:
+  - "Counting constrained identification codes"
+  - "Fundamental Counting Principle with Restrictions 1"
 ---
 
 A wildlife exhibition creates three-part display headings. The first word comes from a list of seven descriptive words, **three of which begin with R**. The second word comes from a list of four habitat words, and the final word comes from a list of six photographic techniques.

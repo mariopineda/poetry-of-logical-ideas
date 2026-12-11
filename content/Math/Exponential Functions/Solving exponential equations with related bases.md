@@ -42,6 +42,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Matching exponential bases"
+  - "Solving an exponential equation with equivalent bases"
 ---
 
 Solve $5^{x-2}=25^{2x-1}$ algebraically, without using a graph. Verify your answer in the original equation.

@@ -44,6 +44,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Beginning a logarithmic solution"
+  - "Changing exponential form to logarithmic form"
+prerequisites:
+  - "Solving an exponential equation using common logarithms"
+  - "Converting an exponential relation to logarithmic form"
 ---
 
 Express $7=2^{3x-5}$ as an equivalent logarithmic equation. Then isolate $x$ exactly.

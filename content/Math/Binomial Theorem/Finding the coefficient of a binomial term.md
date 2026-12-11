@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Identifying the middle term of a binomial expansion"
+  - "Coefficient of a chosen binomial term"
+prerequisites:
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
 ---
 
 When $(x+\sqrt2)^8$ is expanded in descending powers of $x$, determine the numerical coefficient of its **fifth term**. Show the binomial-theorem expression.

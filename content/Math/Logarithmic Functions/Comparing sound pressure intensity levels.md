@@ -42,6 +42,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Comparing intensity on a logarithmic scale"
+  - "Comparing logarithmic event intensities"
 ---
 
 An industrial light sensor uses the base-10 scale

@@ -43,6 +43,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Simplifying products of algebraic powers"
 ---
 
 A designer wants the product

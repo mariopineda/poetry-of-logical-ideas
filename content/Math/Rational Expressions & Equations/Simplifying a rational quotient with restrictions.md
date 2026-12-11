@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Detecting a missed restriction during cancellation"
+  - "Finding all rational restrictions"
 ---
 
 Simplify the rational expression

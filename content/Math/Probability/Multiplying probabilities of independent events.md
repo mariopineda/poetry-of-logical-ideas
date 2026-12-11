@@ -42,6 +42,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Probability of repeated success with replacement"
+  - "Independent spinner outcomes without a picture"
 ---
 
 A transit agency categorizes delays by **time of day** and separately by **month**. The two summary tables are:

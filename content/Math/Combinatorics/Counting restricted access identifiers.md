@@ -43,6 +43,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Counting three-part exhibit descriptions"
+  - "Counting alternative meal bundles"
+prerequisites:
+  - "Counting constrained identification codes"
+  - "Fundamental Counting Principle with Restrictions 1"
 ---
 
 A museum uses three-character entry identifiers. The first character is one of the six letters $A$–$F$. The second character is $X$ or $Y$. The final character must satisfy these rules:

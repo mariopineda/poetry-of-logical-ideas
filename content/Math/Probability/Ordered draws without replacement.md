@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Sequential coloured tokens without replacement"
+  - "Two photographic prints drawn in sequence"
+prerequisites:
+  - "Probability of repeated success with replacement"
 ---
 
 A bag contains **3 striped**, **4 plain**, and **2 dotted** marbles. Two marbles are drawn one after the other **without replacement**.

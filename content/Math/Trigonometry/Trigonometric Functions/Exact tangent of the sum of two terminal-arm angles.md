@@ -40,6 +40,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Sum of angles using terminal-arm points"
+prerequisites:
+  - "Cotangent values from cosecant and quadrant"
+  - "Determining cosecant from secant and quadrant"
 ---
 
 A line from the origin through $(-3,-2)$ forms angle $\alpha$ in standard position. Another line through $(4,-1)$ forms angle $\beta$. Determine the exact value of $\tan(\alpha+\beta)$ and justify quadrant signs.

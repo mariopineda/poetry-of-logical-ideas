@@ -44,6 +44,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Images of a point under three reflections"
+  - "Combined algebraic reflections of a parabola"
 ---
 
 A profile is modelled by $y=f(x)$. A transformation produces a new function satisfying

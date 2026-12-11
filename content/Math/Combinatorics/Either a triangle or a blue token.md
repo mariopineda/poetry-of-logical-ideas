@@ -40,6 +40,12 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Using inclusion-exclusion for two overlapping attributes"
+  - "Probability of owning at least one device"
+prerequisites:
+  - "Probability of selecting one of two colours"
+  - "Identifying mutually exclusive event pairs"
 ---
 
 A bag contains $18$ equally likely tokens. Each token has exactly one of three shapes (triangle, hexagon, or star) and one of six colours. Every shape–colour combination is represented **exactly once**. Blue is one of the six colours.

@@ -42,6 +42,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Multiplying probabilities of independent events"
+  - "Probability of repeated success with replacement"
 ---
 
 Two spinners are divided into **equal-sized sectors** and are spun independently once each. The sectors are shown below.

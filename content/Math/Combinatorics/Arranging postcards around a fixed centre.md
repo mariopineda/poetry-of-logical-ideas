@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Arranging passengers with a fixed driver"
+  - "Two coordinators at opposite ends"
+prerequisites:
+  - "Permutations 1"
 ---
 
 A gallery has $10$ distinct postcards and space for exactly $6$ in one horizontal row. One particular postcard must occupy the **third position**. Determine the number of different displays and justify whether to use permutations or combinations.

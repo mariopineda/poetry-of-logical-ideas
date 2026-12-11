@@ -40,6 +40,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Locating a sensor on a rotating boom"
+  - "Arc length and central angle of a turntable"
 ---
 
 A small maintenance vehicle travels along the circular edge of a landscaped plaza of radius $18\,\mathrm{m}$. It travels $14\,\mathrm{m}$ along the arc, as shown in the schematic.

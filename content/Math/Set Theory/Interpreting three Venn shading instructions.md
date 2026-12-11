@@ -42,6 +42,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Complement of a subset within a fixed universe"
+  - "Illustrating disjoint sets with a Venn diagram"
 ---
 
 The three diagrams below use overlapping sets $H$ and $J$ within a universal set $U$. **Grey regions are shaded.**

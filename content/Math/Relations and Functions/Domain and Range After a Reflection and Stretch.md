@@ -43,6 +43,12 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Reflection and vertical compression"
+  - "Mapping points on an architectural elevation"
+related:
+  - "Domain and range after stretching and reflecting"
+  - "Domain and range after a combined transformation"
 ---
 
 A function $f$ is defined for $-3\leq x\leq5$ and has a range of $-2\leq y\leq7$. A new function is defined by

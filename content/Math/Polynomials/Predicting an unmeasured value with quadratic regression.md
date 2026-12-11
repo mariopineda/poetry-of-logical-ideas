@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Quadratic regression for studio rental pricing"
+  - "Predicting a quadratic regression value"
 ---
 
 A vibration sensor recorded the following experimental results. A **quadratic regression model** $y=ax^2+bx+c$ is appropriate.

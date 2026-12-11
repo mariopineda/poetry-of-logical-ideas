@@ -42,6 +42,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Mapping points on an architectural elevation"
+  - "Reflection and vertical compression"
+related:
+  - "A transformed sensor calibration point"
+  - "Mapping a point through multiple transformations"
 ---
 
 A sensor-response curve $y=f(x)$ is transformed to $g(x)=3f(b(x+2))$, where $b>0$. The point $(6,-2)$ on $f$ corresponds to $(-1,-6)$ on $g$. Determine $b$ and explain why the $y$-coordinate is consistent with the transformation.

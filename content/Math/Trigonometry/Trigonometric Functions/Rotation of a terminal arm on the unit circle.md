@@ -42,6 +42,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Rotating a terminal-arm point on the unit circle"
+prerequisites:
+  - "Approximating coordinates on the unit circle"
+  - "Coordinates of a point on the unit circle"
 ---
 
 The terminal arm of an angle $\theta$ passes through the unit-circle point

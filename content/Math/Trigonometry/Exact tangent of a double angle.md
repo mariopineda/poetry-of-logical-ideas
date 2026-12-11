@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Cotangent values from cosecant and quadrant"
+  - "Determining cosecant from secant and quadrant"
 ---
 
 An angle $\theta$ lies in Quadrant II and satisfies $\tan\theta=-3$. Determine the **exact** value of $\tan(2\theta)$ and show the relevant trigonometric identity.

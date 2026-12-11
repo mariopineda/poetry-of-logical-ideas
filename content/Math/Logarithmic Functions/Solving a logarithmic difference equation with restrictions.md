@@ -43,6 +43,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Condensing a logarithm sum"
+  - "Combining logarithms into a single expression"
+related:
+  - "Solving a difference of logarithms"
 ---
 
 Solve the equation below, giving the answer to the nearest hundredth. State the restrictions that must be satisfied before applying logarithm laws.

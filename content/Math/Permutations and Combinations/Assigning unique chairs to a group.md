@@ -42,6 +42,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Fundamental Counting Principle 9 - Archive Access Codes"
 ---
 
 Thirteen numbered lockers are available for eight different competitors. Each competitor receives exactly one locker, and no locker may be shared.

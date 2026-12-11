@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Simplifying a double-angle quotient"
+  - "Exclusions in a reciprocal trigonometric identity"
 ---
 
 Determine the non-permissible values of $\theta$ for the identity

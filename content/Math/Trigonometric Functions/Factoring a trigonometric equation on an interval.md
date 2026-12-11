@@ -41,6 +41,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "General solutions to a cosine equation"
+  - "Solving a restricted cosine equation"
+related:
+  - "Locating an incomplete trigonometric solution"
+  - "Solving a secant quadratic and general angle solutions"
 ---
 
 Solve $2\sin^2x=\sin x$ on the half-open interval $[-\pi,\pi)$. Show the algebraic factorization and list **all** solutions in the interval.

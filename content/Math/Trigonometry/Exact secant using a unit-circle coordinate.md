@@ -41,6 +41,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Approximating coordinates on the unit circle"
+  - "Coordinates of a point on the unit circle"
+related:
+  - "Coordinate scale factor for a unit-circle point"
+  - "Unknown coordinates on the unit circle"
 ---
 
 A point $P(k,\tfrac5{13})$ lies on the terminal arm of a standard-position angle $\theta$ on the **unit circle**, as shown.

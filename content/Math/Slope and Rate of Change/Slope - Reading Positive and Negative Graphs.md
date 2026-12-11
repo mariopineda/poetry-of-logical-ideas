@@ -17,7 +17,7 @@ curriculum_review_required: false
 calculator: not required
 estimated_minutes: 8
 prerequisites:
-- '[[Math/QOD Question Bank/Relations and Functions/Representing Relations 1.|Representing Relations 1]]'
+  - "Representing Relations 1"
 related:
 - '[[Slope - Plotting Two Line Segments]]'
 - '[[Slope - Four Coordinate Pairs]]'

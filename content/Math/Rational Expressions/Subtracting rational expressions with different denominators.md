@@ -45,6 +45,10 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Combining rational expressions"
+prerequisites:
+  - "Adding rational expressions with a common denominator"
 ---
 
 Simplify $\dfrac{x+4}{x-2}-\dfrac{x-1}{x+3}$ as one rational expression. State all non-permissible values.

@@ -40,6 +40,10 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Evaluating a composite function inside a sum"
+related:
+  - "Restrictions on the domain of a composition"
 ---
 
 Let $g(u)=\dfrac{-12}{u-5}+2$ and $f(x)=x^2-2x-3$. Determine all non-permissible input values for the composite function $(g\circ f)(x)$. Explain your reasoning.

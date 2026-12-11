@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Coordinates of a point on the unit circle"
+  - "Terminal-arm coordinates at an obtuse angle"
 ---
 
 The terminal arm of an angle of $35^\circ$ intersects the unit circle at $P(x,y)$. Determine the coordinates to the nearest hundredth, showing the sine and cosine relationship.

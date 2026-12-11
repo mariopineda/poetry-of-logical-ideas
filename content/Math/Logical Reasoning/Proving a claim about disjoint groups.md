@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Complement of a subset within a fixed universe"
+related:
+  - "Disjoint habitat survey sets"
+  - "Illustrating disjoint sets with a Venn diagram"
 ---
 
 Two nonempty sets $S$ and $T$ represent students registered for different workshops. Suppose $S$ and $T$ are disjoint. State the value of $S\cap T$ and justify why neither $S\subseteq T$ nor $T\subseteq S$ is possible.

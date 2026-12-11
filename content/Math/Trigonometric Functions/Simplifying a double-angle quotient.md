@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Exclusions in a reciprocal trigonometric identity"
+related:
+  - "Simplifying a trigonometric quotient"
+  - "Non-permissible values of a trigonometric identity"
 ---
 
 Simplify $\dfrac{1-\cos(2\theta)}{\sin(2\theta)}$ using double-angle identities. State all values of $\theta$ that are excluded from the domain of the **original** expression.

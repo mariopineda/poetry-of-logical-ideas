@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
+  - "Which counting situations are combinations"
 ---
 
 A designer places seven distinct anchor points around the rim of a circular sign, as shown below.

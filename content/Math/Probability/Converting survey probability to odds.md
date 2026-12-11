@@ -42,6 +42,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Odds against a coloured glass bead"
+  - "Odds against a prize draw"
+related:
+  - "Odds for a draw from remaining cards"
+  - "Converting a probability to odds in favour"
 ---
 
 Among **120** randomly surveyed residents, **36** have both a transit pass and a bicycle. A resident is selected at random.

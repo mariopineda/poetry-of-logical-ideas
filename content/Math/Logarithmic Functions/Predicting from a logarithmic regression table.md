@@ -43,6 +43,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Predicting size with logarithmic regression"
 ---
 
 A greenhouse technician records the average height of seedlings over their first six weeks.

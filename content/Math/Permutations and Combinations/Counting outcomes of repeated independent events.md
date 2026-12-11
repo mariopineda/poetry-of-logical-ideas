@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Counting identification codes with fixed prefixes"
+prerequisites:
+  - "Fundamental Counting Principle with Restrictions 1"
+  - "Counting constrained identification codes"
 ---
 
 A robotics team enters seven independent rounds. Each round may result in a win, loss, tie, or disqualification. How many different ordered sequences of results are possible? Explain the counting principle used.

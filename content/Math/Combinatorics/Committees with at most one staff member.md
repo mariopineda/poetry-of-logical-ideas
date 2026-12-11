@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Forming a field survey leadership team"
+prerequisites:
+  - "Choosing teams with composition restrictions"
+  - "Forming a mixed volunteer committee"
 ---
 
 A volunteer committee of four people will be selected from twelve students and five staff. How many different committees contain **at most one** staff member? Show the two cases separately.

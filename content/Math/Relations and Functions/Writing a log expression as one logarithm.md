@@ -41,6 +41,9 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Combining several logarithms into one"
+  - "Condensing multiple logarithms"
 ---
 
 For $x>0$, condense the expression

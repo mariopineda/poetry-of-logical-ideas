@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Counting PIN lengths without repetition"
+prerequisites:
+  - "Nonrepeating workshop serial suffixes"
+  - "Ordered four-symbol labels"
 ---
 
 A museum access key is assembled from a bank of **nine distinct symbols**. Each valid key contains **seven, eight, or nine symbols**, arranged in a row with **no repeated symbol**.

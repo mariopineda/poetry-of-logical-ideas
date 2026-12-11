@@ -44,6 +44,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Tracking quadrants through three changes"
+  - "Reflection and vertical compression"
 ---
 
 A marked point $P(-4,7)$ lies on a graph, as shown.

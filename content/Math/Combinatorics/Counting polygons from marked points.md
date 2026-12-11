@@ -43,6 +43,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Counting polygon designs from seven anchor points"
+prerequisites:
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
+  - "Which counting situations are combinations"
 ---
 
 Eight distinct points are marked on the circumference of a circle, with no three collinear. How many different triangles and quadrilaterals can be formed by joining the marked points? Show the combinations used.

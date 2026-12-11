@@ -43,6 +43,8 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Simplifying a rational quotient with restrictions"
 ---
 
 Simplify the rational expression and determine **all non-permissible values of the original expression**:

@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "A particular coefficient in a binomial expansion"
+  - "Finding the coefficient of a binomial term"
+prerequisites:
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
 ---
 
 Determine the complete **middle term** in the expansion of $(a^2+a^5)^8$, written in ascending powers of $a$. Justify its position and calculate its coefficient.

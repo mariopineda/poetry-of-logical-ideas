@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Subtracting unlike rational fractions"
+  - "Combining rational expressions"
+prerequisites:
+  - "Adding rational expressions with a common denominator"
 ---
 
 A learner simplifies $\dfrac{x-2}{x(x+4)}-\dfrac{x+1}{x}$ ($x\ne0,-4$) using these steps:

@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Two draws without replacement"
+  - "Ordered draws without replacement"
+prerequisites:
+  - "Probability of repeated success with replacement"
 ---
 
 A container has 5 blue, 4 green, and 3 yellow tokens. Two are selected in order without replacement. Determine the probability of selecting blue first and green second, giving an exact fraction.

@@ -41,6 +41,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Determining cosecant from secant and quadrant"
+  - "Two reciprocal trigonometric ratios with equal values"
+prerequisites:
+  - "Exact secant using a unit-circle coordinate"
+  - "Coordinate scale factor for a unit-circle point"
 ---
 
 Suppose $\csc\theta=\frac53$ and $0\le\theta<2\pi$.

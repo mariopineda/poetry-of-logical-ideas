@@ -40,6 +40,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Leading coefficient from roots and one intercept"
+  - "Determining a cubic from its zeros and intercept"
+prerequisites:
+  - "Determining the roots and behaviour of a cubic model"
 ---
 
 A quartic polynomial $P(x)=ax^4+bx^3+cx^2+dx+e$ has **integer coefficients**. The graph shows its integer $x$-intercepts, the point at which it touches rather than crosses the $x$-axis, and its $y$-intercept.

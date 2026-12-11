@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Permutations with identical objects"
+  - "Arrangements of a repeated-letter label"
 ---
 
 Determine the number of distinguishable arrangements of all eight letters in **BALLOONS**. Explain precisely which repeated letters affect the count.

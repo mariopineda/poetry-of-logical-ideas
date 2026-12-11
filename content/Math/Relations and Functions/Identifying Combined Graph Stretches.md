@@ -43,6 +43,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Recognizing a combined graph transformation"
+prerequisites:
+  - "Mapping points on an architectural elevation"
+  - "Reflection and vertical compression"
 ---
 
 The blue graph $y=f(x)$ is transformed into the orange graph $y=g(x)$, shown below.

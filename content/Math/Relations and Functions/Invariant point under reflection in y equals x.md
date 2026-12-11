@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Images of a point under three reflections"
+related:
+  - "Finding a point unchanged by inversion"
+  - "Fixed points when a curve is reflected across y equals x"
 ---
 
 The graph of a piecewise linear function $y=f(x)$ is shown, with line segments joining consecutive vertices.

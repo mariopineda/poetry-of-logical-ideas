@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Testing relationships among number sets"
+prerequisites:
+  - "Illustrating disjoint sets with a Venn diagram"
+  - "Complement of a subset within a fixed universe"
 ---
 
 A community centre surveyed $36$ members about whether they attend the ceramics club ($C$) and the photography club ($P$). The partially completed Venn diagram shows the numbers attending only ceramics, both clubs, and only photography.

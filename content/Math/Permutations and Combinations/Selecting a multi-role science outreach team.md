@@ -43,6 +43,10 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Choosing teams with composition restrictions"
+prerequisites:
+  - "Choosing authorized workshop signers"
 ---
 
 A conservation festival forms a volunteer team from **four distinct applicant groups**:

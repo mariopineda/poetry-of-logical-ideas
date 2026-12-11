@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Square-root transformation of a quadratic graph"
+  - "Domain and fixed points under a square-root transform"
 ---
 
 The graph shows a downward-opening parabola $y=f(x)$. Let $g(x)=\sqrt{f(x)}$. Without using graphing technology:

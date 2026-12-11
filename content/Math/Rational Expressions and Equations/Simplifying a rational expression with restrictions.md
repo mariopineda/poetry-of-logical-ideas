@@ -44,6 +44,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Reducing a factored rational quotient"
+  - "Detecting a missed restriction during cancellation"
 ---
 
 Simplify the rational expression

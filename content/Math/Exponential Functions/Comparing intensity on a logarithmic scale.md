@@ -41,6 +41,9 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Comparing logarithmic event intensities"
+  - "Comparing earthquake intensities logarithmically"
 ---
 
 An industrial vibration scale assigns a reading $M$ to intensity $I$ using

@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Condensing multiple logarithms"
+  - "Writing a log expression as one logarithm"
 ---
 
 For $b>1$, $p>0$, and $q>0$, write $\log_b p+3\log_b(bq)-2$ as a single logarithm. Show the intermediate product and quotient steps.

@@ -44,6 +44,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Predicting an unmeasured value with quadratic regression"
+  - "Quadratic regression for studio rental pricing"
 ---
 
 During a test run, a robotic arm's vertical position was recorded at six equally spaced times. Measurement error is present.

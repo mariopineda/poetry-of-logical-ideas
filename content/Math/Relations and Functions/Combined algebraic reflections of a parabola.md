@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Reflection and vertical compression"
+  - "Tracking quadrants through three changes"
 ---
 
 A landscape cross-section is modelled by

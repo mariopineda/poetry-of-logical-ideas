@@ -41,6 +41,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Finding a point unchanged by inversion"
+  - "Images of a point under three reflections"
+related:
+  - "Invariant point under reflection in y equals x"
+  - "Fixed points of a reflection in the line y equals x"
 ---
 
 The original graph of $y=f(x)$ is shown below. It will be reflected across the line $y=x$.

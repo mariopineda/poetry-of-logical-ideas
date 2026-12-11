@@ -43,6 +43,11 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Finding the first error in algebraic work"
+  - "Subtracting rational expressions with different denominators"
+prerequisites:
+  - "Adding rational expressions with a common denominator"
 ---
 
 Simplify the rational expression and state **all non-permissible values** of the original expression:

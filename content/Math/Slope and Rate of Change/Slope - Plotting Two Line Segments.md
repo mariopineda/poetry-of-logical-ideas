@@ -17,8 +17,8 @@ curriculum_review_required: false
 calculator: not required
 estimated_minutes: 8
 prerequisites:
-- '[[Math/QOD Question Bank/Relations and Functions/Representing Relations 1.|Representing Relations 1]]'
-- '[[Slope - Reading Positive and Negative Graphs]]'
+  - "Representing Relations 1"
+  - "[[Slope - Reading Positive and Negative Graphs]]"
 related:
 - '[[Slope - Four Coordinate Pairs]]'
 qod_id: "QOD-8CB11B960C55A30084B824FE"

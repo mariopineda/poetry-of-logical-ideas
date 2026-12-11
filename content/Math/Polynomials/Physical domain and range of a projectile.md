@@ -42,6 +42,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Comparing maximum heights and travel distances"
 ---
 
 A foam ball is **launched upward** from a platform $5$ m above ground level. Its height after $t$ seconds is modelled by

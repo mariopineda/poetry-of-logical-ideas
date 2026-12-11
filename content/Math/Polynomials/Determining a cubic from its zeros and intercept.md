@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Determining polynomial coefficients from a quartic graph"
+  - "Leading coefficient from roots and one intercept"
 ---
 
 A cubic function has three distinct zeros at $-2$, $1$, and $4$. Its $y$-intercept is $16$. Determine its fully factored equation and evaluate $P(3)$.

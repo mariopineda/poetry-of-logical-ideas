@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Converting a logarithmic statement into an exponential power"
+  - "Power form of a logarithmic relation"
 ---
 
 The logarithmic relationship

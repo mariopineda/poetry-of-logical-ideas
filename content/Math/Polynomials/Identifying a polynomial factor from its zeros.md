@@ -41,6 +41,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Identifying a linear factor by the remainder theorem"
 ---
 
 Factor $f(x)=x^3-5x^2+2x+8$ completely. Demonstrate a factor using substitution.

@@ -40,6 +40,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Identifying the middle term of a binomial expansion"
 ---
 
 Expand $(2x-1)^9$ conceptually using the binomial theorem. Determine the coefficient of the seventh term when the expansion is written in descending powers of $x$. Show how the term number determines the binomial index.

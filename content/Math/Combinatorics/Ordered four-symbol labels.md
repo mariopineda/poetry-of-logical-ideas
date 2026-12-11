@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Assigning three distinct committee offices"
+  - "Nonrepeating workshop serial suffixes"
+prerequisites:
+  - "Fundamental Counting Principle 9 - Archive Access Codes"
 ---
 
 A jewellery workshop makes four-letter product tags using distinct letters from the word **SILVER**. No letter may be repeated. How many different tags are possible? Explain why order matters.

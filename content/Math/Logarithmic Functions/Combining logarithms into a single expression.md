@@ -43,6 +43,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Combining logarithms of equal bases"
 ---
 
 For $b>1$, use logarithm laws to rewrite

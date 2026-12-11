@@ -40,6 +40,11 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Exactly one successful attempt"
+prerequisites:
+  - "Probability of repeated success with replacement"
+  - "Complementary outcomes in a three-result match"
 ---
 
 Two independent motion sensors monitor a wildlife corridor. Sensor A activates with probability $0.65$, and sensor B activates with probability $0.40$ during a particular interval.

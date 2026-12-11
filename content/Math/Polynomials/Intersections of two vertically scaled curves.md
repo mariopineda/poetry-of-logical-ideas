@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Reflection and vertical compression"
+related:
+  - "Invariant characteristics under a vertical scale change"
+  - "Invariant roots under vertical scaling"
 ---
 
 The graph below shows a polynomial function $y=f(x)$. A second function is defined by $g(x)=4f(x)$.

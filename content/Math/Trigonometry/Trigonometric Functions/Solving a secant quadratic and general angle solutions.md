@@ -41,6 +41,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "General solutions to a cosine equation"
+  - "Solving a restricted cosine equation"
+related:
+  - "Factoring a trigonometric equation on an interval"
+  - "Locating an incomplete trigonometric solution"
 ---
 
 **(a)** Solve the trigonometric equation

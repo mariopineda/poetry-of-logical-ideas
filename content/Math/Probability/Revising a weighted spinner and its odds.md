@@ -42,6 +42,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Odds against a coloured glass bead"
+  - "Odds against a prize draw"
 ---
 
 The **original** game spinner has six equal-area sectors, shown below: one gold, one black, and four white.

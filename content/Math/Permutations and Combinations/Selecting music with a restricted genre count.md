@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Selecting a multi-role science outreach team"
+  - "Selecting a team from two categories"
+prerequisites:
+  - "Choosing authorized workshop signers"
 ---
 
 A concert organizer selects an **unordered set of eight distinct songs** from 9 folk songs and 15 other songs. The selection must contain **exactly two or exactly three folk songs**.

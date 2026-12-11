@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Transforming a Point on an Exponential Graph"
+  - "Image of a point under an exponential translation"
 ---
 
 A point $P(2,9)$ lies on $y=b^x$, where $b>1$. A new curve is defined by $y-4=b^{x-2}$. Determine the coordinates of the corresponding point on the new curve. Explain the transformations.

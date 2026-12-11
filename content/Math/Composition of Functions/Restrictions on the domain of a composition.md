@@ -42,6 +42,10 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Evaluating a composite function inside a sum"
+related:
+  - "Restrictions on a composite rational function"
 ---
 
 A monitoring system uses $f(x)=x^2-x-6$ and $g(u)=\frac{5}{u-4}-2$. Define $h=g\circ f$. Determine all real values excluded from the domain of $h$, and give the domain in set notation.

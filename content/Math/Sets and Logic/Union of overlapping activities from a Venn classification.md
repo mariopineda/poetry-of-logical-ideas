@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Locating categories in a three-set diagram"
+  - "Counting members in two electives but not a third"
+prerequisites:
+  - "Interpreting three Venn shading instructions"
 ---
 
 The Venn diagram shows a community centre's participants. $W$ means using the workshop, $M$ means using the music room, and $F$ means using the fitness space. The numbers count people in each **mutually exclusive** region.

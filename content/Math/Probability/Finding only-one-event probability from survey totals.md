@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Probability of membership in exactly one club"
+prerequisites:
+  - "Using inclusion-exclusion for two overlapping attributes"
+  - "Probability of owning at least one device"
 ---
 
 A student survey yields

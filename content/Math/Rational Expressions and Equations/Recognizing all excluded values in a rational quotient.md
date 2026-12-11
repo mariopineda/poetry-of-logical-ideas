@@ -42,6 +42,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Finding all restrictions in a rational product"
+  - "Dividing and simplifying rational expressions"
+prerequisites:
+  - "Simplifying a rational expression with restrictions"
+  - "Finding all rational restrictions"
 ---
 
 Determine every non-permissible value of $x$ in $$\frac{x-4}{x(x+5)}\div\frac{x-4}{x-2}.$$ Explain why the divisor creates an additional restriction.

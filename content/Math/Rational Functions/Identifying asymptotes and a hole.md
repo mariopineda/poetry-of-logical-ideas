@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Removable discontinuity versus vertical asymptote"
+related:
+  - "Distinguishing a removable hole from a vertical asymptote"
+  - "Finding the removable discontinuity value"
 ---
 
 Analyze the rational function

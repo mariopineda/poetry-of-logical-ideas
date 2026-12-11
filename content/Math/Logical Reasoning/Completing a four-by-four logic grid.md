@@ -43,6 +43,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Completing a constrained four-by-four symbol grid"
 ---
 
 The diagram is a $4\times4$ logic grid. Each row and column must contain the digits $1,2,3,4$ exactly once. Each **irregular four-cell region** enclosed by thick borders must also contain those digits exactly once.

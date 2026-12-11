@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Counting restricted access identifiers"
+prerequisites:
+  - "Counting constrained identification codes"
+  - "Fundamental Counting Principle with Restrictions 1"
 ---
 
 A gallery café offers $5$ sandwich types and $3$ drinks. A regular combo contains a sandwich and drink. A deluxe combo includes one of $4$ desserts as well. If either type of combo may be ordered, how many distinct meal combos are possible? Justify why the cases are added.

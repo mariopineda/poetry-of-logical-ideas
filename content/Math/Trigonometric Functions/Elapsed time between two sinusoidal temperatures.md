@@ -41,6 +41,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Finding an earliest minimum from a sinusoidal model"
 ---
 
 During the warming portion of a seasonal temperature cycle, a city's monthly average can be modelled by

@@ -42,6 +42,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Elapsed time between two sinusoidal temperatures"
 ---
 
 A greenhouse's air temperature on a particular day is modelled by

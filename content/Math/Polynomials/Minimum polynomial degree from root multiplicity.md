@@ -42,6 +42,10 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Minimum degree and end behaviour from a triple root"
+prerequisites:
+  - "Determining the roots and behaviour of a cubic model"
 ---
 
 A polynomial function has a zero at $x=3$ with multiplicity $3$, has a negative leading coefficient, and has an **absolute maximum** over all real values of $x$. Determine the smallest possible degree. Construct one example that has these properties and justify your conclusion.

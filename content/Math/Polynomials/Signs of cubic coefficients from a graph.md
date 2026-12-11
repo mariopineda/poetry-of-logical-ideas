@@ -44,6 +44,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Reading the end behaviour of a negative cubic"
 ---
 
 The supplied graph represents a cubic function of the form

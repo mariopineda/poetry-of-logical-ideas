@@ -43,6 +43,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Forming a mixed volunteer committee"
+prerequisites:
+  - "Choosing authorized workshop signers"
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
 ---
 
 A robotics club has 8 senior members and 7 junior members. A committee of 5 must contain exactly 3 senior members. How many distinct committees are possible? Explain why combinations are appropriate.

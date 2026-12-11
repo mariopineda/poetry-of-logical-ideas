@@ -41,6 +41,10 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Sinusoidal Functions - Characteristics from an Equation 1"
+  - "Sinusoidal Functions - Equation from Characteristics 1"
+  - "Sinusoidal Function Transformations 2"
 ---
 
 The partial graph of $f(x)=a\sin[b(x-c)]+d$, where $a>0$ and $b>0$, is shown. The horizontal axis uses radians.

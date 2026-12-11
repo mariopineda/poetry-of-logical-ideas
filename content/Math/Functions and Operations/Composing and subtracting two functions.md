@@ -40,6 +40,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Evaluating a composite function inside a sum"
+  - "Range of the difference of two functions"
 ---
 
 The diagram shows two **quadratic functions**, $f$ and $g$, both defined for $-3\le x\le1$. Use information read from the graphs rather than assuming a formula.

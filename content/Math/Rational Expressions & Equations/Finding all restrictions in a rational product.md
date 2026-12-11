@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Simplifying a rational expression with restrictions"
+  - "Finding all rational restrictions"
 ---
 
 Determine all **non-permissible real values** in the rational expression

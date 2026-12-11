@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Simplifying a rational expression with restrictions"
+  - "Simplifying a rational quotient with restrictions"
 ---
 
 A student simplifies the rational expression

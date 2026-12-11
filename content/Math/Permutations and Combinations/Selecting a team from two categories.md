@@ -42,6 +42,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Selecting music with a restricted genre count"
+  - "Selecting a camera equipment bundle"
+prerequisites:
+  - "Choosing authorized workshop signers"
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
 ---
 
 A school has seven mathematics teachers and eight student mentors. A planning team must contain three teachers and two mentors. How many distinct teams can be selected?

@@ -42,6 +42,12 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Mapping points on an architectural elevation"
+  - "Reflection and vertical compression"
+related:
+  - "Mapping a point through multiple transformations"
+  - "A transformed sensor calibration point"
 ---
 
 A function $f$ contains the point $(-4,6)$. Let

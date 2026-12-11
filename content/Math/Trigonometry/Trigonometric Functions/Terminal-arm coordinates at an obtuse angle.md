@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Approximating coordinates on the unit circle"
+  - "Coordinates of a point on the unit circle"
 ---
 
 Find the point where the terminal arm of $155^\circ$ meets the unit circle. Round both coordinates to two decimal places and justify the signs.

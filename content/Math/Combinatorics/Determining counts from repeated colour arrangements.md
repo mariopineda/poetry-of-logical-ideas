@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Distinguishable arrangements of a repeated-letter word"
+  - "Permutations with identical objects"
 ---
 
 Eight tokens, each either copper-coloured or silver-coloured, are arranged in a row. Tokens of the same colour are indistinguishable. There are exactly $56$ distinguishable arrangements.

@@ -43,6 +43,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Arrangements with opposite end and centre constraints"
+  - "Arranging passengers with a fixed driver"
+prerequisites:
+  - "Permutations 1"
 ---
 
 Eleven athletes stand in a single row for a team photograph. The team captain must stand in the middle position, and the goalkeeper must stand at either end. All athletes are distinguishable. How many arrangements are possible? Explain the counting principle used.

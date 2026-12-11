@@ -44,6 +44,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Recognizing all excluded values in a rational quotient"
+  - "Finding all restrictions in a rational product"
+prerequisites:
+  - "Simplifying a rational expression with restrictions"
+  - "Finding all rational restrictions"
 ---
 
 A student tries to simplify

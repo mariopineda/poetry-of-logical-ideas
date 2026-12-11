@@ -41,6 +41,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Odds against a coloured glass bead"
+  - "Odds against a prize draw"
+related:
+  - "Converting survey probability to odds"
+  - "Odds for a draw from remaining cards"
 ---
 
 A transport survey recorded $100$ commuters, classified by whether they travel by bicycle ($B$) or walk to work ($W$). The Venn diagram shows how many commuters fall into each category.

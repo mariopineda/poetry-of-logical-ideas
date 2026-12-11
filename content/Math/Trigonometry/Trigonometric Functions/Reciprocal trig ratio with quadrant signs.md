@@ -42,6 +42,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Two reciprocal trigonometric ratios with equal values"
+prerequisites:
+  - "Exact secant using a unit-circle coordinate"
+  - "Coordinate scale factor for a unit-circle point"
 ---
 
 An angle $\theta$ lies in quadrant IV and $\sec\theta=\frac{17}{15}$. Find the exact value of $\csc\theta$. Explain how the quadrant determines its sign.

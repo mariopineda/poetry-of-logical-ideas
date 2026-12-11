@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Set Theory 3"
+prerequisites:
+  - "Complement of a subset within a fixed universe"
+  - "Illustrating disjoint sets with a Venn diagram"
 ---
 
 Consider four sets within the positive integers from 1 through 20:

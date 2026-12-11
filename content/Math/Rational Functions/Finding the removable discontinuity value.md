@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Identifying asymptotes and a hole"
+  - "Removable discontinuity versus vertical asymptote"
 ---
 
 For the rational function

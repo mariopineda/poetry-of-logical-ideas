@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Factoring a cubic when one zero is known"
+  - "Factoring a cubic with a known zero"
 ---
 
 A quartic polynomial is written as

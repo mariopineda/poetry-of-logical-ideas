@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Interpreting end behaviour and repeated zeros"
+  - "Classifying polynomial properties from factored form"
 ---
 
 An engineer is considering the cubic function $P(x)=(x-2)(x-5)(x+3)$.

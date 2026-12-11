@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Height model for a rotating observation platform"
+prerequisites:
+  - "Sinusoidal Function Transformations 3"
+  - "Sinusoidal Functions - Equation from Characteristics 1"
 ---
 
 Two observation wheels begin with their passenger pods at the lowest point, $2\,\mathrm{m}$ above the ground. The wheels have diameters $16\,\mathrm{m}$ and $30\,\mathrm{m}$ and each takes $50$ seconds to complete one revolution.

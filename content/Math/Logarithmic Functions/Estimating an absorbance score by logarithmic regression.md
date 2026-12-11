@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Predicting from a logarithmic regression table"
+  - "Predicting size with logarithmic regression"
 ---
 
 A light sensor is tested using several ratios $x$ of incident to transmitted light. The sensor's dimensionless attenuation reading $y$ is shown below.

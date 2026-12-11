@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Exponent in a general binomial term"
+  - "Term count and highest power in a binomial expansion"
 ---
 
 Determine the fifth term in the expansion of $\left(x^3+\frac{2}{x^2}\right)^7$, written in descending powers of $x$. Show the general-term substitution.

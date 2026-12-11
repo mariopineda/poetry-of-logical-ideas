@@ -42,6 +42,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Solving an exponential equation with a common base"
+  - "Solving an exponential equation with equivalent bases"
+related:
+  - "Finding the first exponent-rule mistake"
 ---
 
 A learner tries to solve $3^{2x+1}=9^{4-x}$ and records:

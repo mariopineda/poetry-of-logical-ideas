@@ -41,6 +41,11 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Converting an exponential equation to logarithmic form"
+prerequisites:
+  - "Solving an exponential equation using common logarithms"
+  - "Converting an exponential relation to logarithmic form"
 ---
 
 A signal reading is modelled by

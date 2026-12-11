@@ -43,6 +43,10 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Classifying polynomial properties from factored form"
+  - "Interpreting end behaviour and repeated zeros"
+  - "Signs of cubic coefficients from a graph"
 ---
 
 Without using graphing technology, determine the **end behaviour** and the sign of the $y$-intercept of the cubic function

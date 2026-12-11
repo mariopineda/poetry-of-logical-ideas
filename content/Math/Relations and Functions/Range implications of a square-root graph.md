@@ -41,6 +41,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Square-root transformation of a parabola"
+  - "Square-root transformation of a quadratic graph"
 ---
 
 The graph of $y=\sqrt{f(x)}$ is shown, where $f$ is a quadratic function.

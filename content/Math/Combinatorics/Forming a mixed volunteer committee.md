@@ -42,6 +42,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Selecting a camera equipment bundle"
+  - "Choosing teams with composition restrictions"
+prerequisites:
+  - "Choosing authorized workshop signers"
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
 ---
 
 An environmental society has $5$ coordinators and $8$ volunteers. A four-person outreach committee must have exactly $2$ coordinators and $2$ volunteers. Determine the number of distinct committees and explain the counting principle used.

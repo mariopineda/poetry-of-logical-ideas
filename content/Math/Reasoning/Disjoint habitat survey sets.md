@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Complement of a subset within a fixed universe"
+related:
+  - "Illustrating disjoint sets with a Venn diagram"
+  - "Proving a claim about disjoint groups"
 ---
 
 A nature reserve has the following sets of observations:

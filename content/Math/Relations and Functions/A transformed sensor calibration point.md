@@ -40,6 +40,12 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Mapping points on an architectural elevation"
+  - "Reflection and vertical compression"
+related:
+  - "Mapping a point after two transformations"
+  - "Finding the horizontal parameter from a mapped point"
 ---
 
 A sensor's calibration curve is represented by $y=f(x)$ and contains the point $(-2,5)$. A second calibration curve is defined by $g(x)=3f(2x-4)+1$. Determine the corresponding point on the graph of $g$, and explain each coordinate change.

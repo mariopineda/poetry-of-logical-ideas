@@ -41,6 +41,9 @@ source_mean_score: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Combining logarithms into a single expression"
+  - "Evaluating a logarithmic expression using laws"
 ---
 
 Let $b>1$. Express

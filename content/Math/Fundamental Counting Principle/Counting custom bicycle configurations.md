@@ -43,6 +43,9 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Fundamental Counting Principle 7 - Maker Fair Badges"
+  - "Fundamental Counting Principle 8 - Wildlife Survey Kits"
 ---
 
 A bicycle builder offers $5$ frame designs, $3$ handlebar styles, $2$ brake systems, and $4$ paint finishes. A customer chooses one of each. How many unique combinations are possible? Identify the counting principle and explain why you multiply.

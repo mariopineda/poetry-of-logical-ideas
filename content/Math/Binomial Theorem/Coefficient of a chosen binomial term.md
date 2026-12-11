@@ -42,6 +42,10 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Finding the coefficient of a binomial term"
+prerequisites:
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
 ---
 
 In the expansion of $(2x-1)^8$, with terms ordered by descending powers of $x$, determine the **coefficient of the sixth term**. Show how you identify that term without expanding the entire expression.

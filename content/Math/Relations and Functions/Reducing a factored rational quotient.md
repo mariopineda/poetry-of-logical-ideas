@@ -44,6 +44,8 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Restrictions after cancelling a factor"
 ---
 
 Simplify $\dfrac{x^2-7x}{x^2-49}$ fully and state every non-permissible value. Explain whether cancellation makes the excluded values permissible.

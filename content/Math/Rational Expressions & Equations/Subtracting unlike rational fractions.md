@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Subtracting rational expressions with different denominators"
+  - "Finding the first error in algebraic work"
+prerequisites:
+  - "Adding rational expressions with a common denominator"
 ---
 
 Subtract the two rational expressions and write the answer as a single simplified fraction:

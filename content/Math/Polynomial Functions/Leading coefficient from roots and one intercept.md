@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Determining a cubic from its zeros and intercept"
+  - "Determining polynomial coefficients from a quartic graph"
+prerequisites:
+  - "Determining the roots and behaviour of a cubic model"
 ---
 
 The graph shows a quartic function $f(x)$ with three distinct $x$-intercepts and the labelled $y$-intercept.

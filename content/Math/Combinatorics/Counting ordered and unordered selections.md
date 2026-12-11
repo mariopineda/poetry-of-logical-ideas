@@ -43,6 +43,11 @@ source_mean_score: null
 assessment_metadata_origin: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "When order matters and when it does not"
+prerequisites:
+  - "Which counting situations are combinations"
+  - "Combinations - Practice 1 - Evaluate Combination Notation"
 ---
 
 A science fair has $11$ projects. Two projects are selected to receive a gold award and a silver award. Determine the number of possible outcomes. Compare this with selecting **two finalists without ranking them**, and explain the difference.

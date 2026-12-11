@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Three-set survey with overlapping festival activities"
+prerequisites:
+  - "Finding only-one-event probability from survey totals"
+  - "Probability of membership in exactly one club"
 ---
 
 At a nature festival, 54 visitors reported participating in archery ($A$), climbing ($B$), or kayaking ($C$). Four took part in all three. In total, 10 participated in both $A$ and $B$, nine in both $A$ and $C$, and eight in both $B$ and $C$; these pairwise totals **include** people in all three activities. Twenty-three participated in $A$. Seven tried only $B$, eighteen tried only $C$, and two tried none.

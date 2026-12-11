@@ -41,6 +41,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Two overlapping gallery memberships"
+prerequisites:
+  - "Probability of membership in exactly one club"
+  - "Finding only-one-event probability from survey totals"
 ---
 
 A community makerspace has 41 members. Six attend neither the metalwork workshop nor the photography workshop, and seven attend both. The number attending **metalwork only** is four greater than the number attending **photography only**.

@@ -43,6 +43,11 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+prerequisites:
+  - "Subtracting unlike rational fractions"
+  - "Simplifying a rational expression with restrictions"
+  - "Comparing travel times using rational equations"
+  - "Inverting a depth-time rational model"
 ---
 
 A water-taxi travels $60$ km downstream and $60$ km upstream. Its speed in still water is $v$ km/h, and the river current flows at $4$ km/h. The total travel time is $5$ hours.
