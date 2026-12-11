@@ -43,6 +43,15 @@
       const date=document.createElement('span');date.className='osc-countdown-date';
       el.append(title,clock,message,date);
       // CHC-STUDENT-HOME-V1.4: Diploma preparation has its own permanent card.
+      // CHC-DIPLOMA-CLASSROOM-INVITATION-V2.2
+      if(kind==='home'||kind==='qod') {
+        const link=document.createElement('a');
+        link.className='osc-countdown-practice-cta';
+        link.href=base+'diploma-preparation/';
+        link.textContent='Make every day count — practise for your diploma →';
+        link.style.cssText='display:inline-flex;align-items:center;justify-content:center;max-width:100%;box-sizing:border-box;min-height:44px;padding:9px 16px;margin:4px 0 0;border-radius:8px;background:#175b67;color:#fff;text-decoration:none;font-size:.88rem;font-weight:700;line-height:1.4;text-align:center;white-space:normal;overflow-wrap:anywhere;';
+        el.append(link);
+      }
     }
     const updateText = (selector, value) => {
       const node = el.querySelector(selector);
