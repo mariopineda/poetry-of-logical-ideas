@@ -9,6 +9,7 @@ show_solution: true
 prerequisites:
   - "Permutations with Restrictions - Practice 9 - Five or Six Digit Numbers"
   - "Counting Odd Natural Numbers 1"
+  - "Counting restricted access codes"
 related:
   - "Counting Odd Natural Numbers 2"
 diploma_eligible: true

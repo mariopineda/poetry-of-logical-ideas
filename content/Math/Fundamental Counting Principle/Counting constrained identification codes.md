@@ -43,6 +43,10 @@ assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
 used_in: []
+related:
+  - "Permutations with Restrictions - Practice 7 - Regional Observatory IDs"
+prerequisites:
+  - "Fundamental Counting Principle with Restrictions 1"
 ---
 
 A research lab labels specimens with a fixed letter **K** followed by **five digits**. The first digit must be 1, 2, or 3. Each of the other four digits can be 0 through 9, and repetitions are permitted.
