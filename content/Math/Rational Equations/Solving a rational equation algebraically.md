@@ -60,7 +60,7 @@ Solve $\dfrac{x+2}{3x}=\dfrac54$ exactly. State the excluded value and verify th
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Rational Expressions and Equations/Solving a rational equation with restrictions|Solving a rational equation with restrictions]]
 
 ## Solution
 

@@ -2,10 +2,10 @@
 type: qod
 publish: true
 course:
-- Mathematics 30-2
-- Mathematics 20-1
+  - Mathematics 30-2
+  - Mathematics 20-1
 topic: Rational Expressions and Equations
-show_solution: false
+show_solution: true
 student_solution_hidden: true
 qod_id: DIP-30-2-2013-MC4
 diploma_eligible: true
@@ -14,35 +14,38 @@ review_status: certified-batch06
 question_format: written-response
 diploma_cognitive_level: Procedural
 diploma_performance_standard: Acceptable
-diploma_outcomes: '3'
+diploma_outcomes: "3"
 tags:
-- qod
-- diploma-preparation
-- written-response
+  - qod
+  - diploma-preparation
+  - written-response
 certified_batch: 6
 diploma_original_percent_correct: 71.2
 diploma_original_item_format: multiple-choice
-title: "Solving a rational equation with restrictions"
+title: Solving a rational equation with restrictions
 aliases: []
-domain: null
-learning_order: null
-estimated_minutes: null
-calculator: null
+domain:
+learning_order:
+estimated_minutes:
+calculator:
 curriculum_alignment: []
-cognitive_level: ["Procedural"]
-performance_standard: ["Acceptable"]
-source: null
-source_kind: null
-source_question: null
-source_topic: null
-source_format: "multiple-choice"
-source_equivalence: null
+cognitive_level:
+  - Procedural
+performance_standard:
+  - Acceptable
+source:
+source_kind:
+source_question:
+source_topic:
+source_format: multiple-choice
+source_equivalence:
 source_percent_correct: 71.2
-source_mean_score: null
-assessment_metadata_origin: null
-review_date: null
-curriculum_review_required: null
-used_in: []
+source_mean_score:
+assessment_metadata_origin:
+review_date:
+curriculum_review_required:
+used_in:
+  - 2026-12-14 | B4
 ---
 
 Solve the rational equation
@@ -50,19 +53,6 @@ Solve the rational equation
 $$\frac{2x+1}{x-3}-\frac4{x-3}=5.$$
 
 State the non-permissible value, solve algebraically, and check your answer in the **original** equation.
-
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
 
 ## Solution
 
@@ -76,3 +66,17 @@ State the non-permissible value, solve algebraically, and check your answer in t
 > $$2x-3=5(x-3)=5x-15,\qquad12=3x,\qquad\boxed{x=4}.$$
 >
 > Check in the original: $(2(4)+1)/(4-3)-4/(4-3)=9-4=5$. Thus the candidate is admissible and the equation has exactly one solution.
+
+> [!abstract] Review First
+> - [[Math/Rational Expressions and Equations/Adding rational expressions with a common denominator|Adding rational expressions with a common denominator]]
+> - [[Math/Rational Equations/Solving a rational equation algebraically|Solving a rational equation algebraically]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Relations and Functions/Solving a rational equation|Solving a rational equation]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Rational Expressions & Equations/Solving a rational equation and checking exclusions|Solving a rational equation and checking exclusions]]

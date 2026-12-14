@@ -69,6 +69,7 @@ Identify the original excluded values, then **derive the equivalent quadratic eq
 > [!abstract] Review First
 > - [[Math/Rational Expressions & Equations/Subtracting unlike rational fractions|Subtracting unlike rational fractions]]
 > - [[Math/Rational Expressions and Equations/Simplifying a rational expression with restrictions|Simplifying a rational expression with restrictions]]
+> - [[Math/Rational Expressions and Equations/Solving a rational equation with restrictions|Solving a rational equation with restrictions]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

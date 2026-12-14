@@ -80,3 +80,4 @@ Express your result as $\frac{Ax+B}{Cx}$, where $A$, $B$, and $C$ are **single-d
 > - [[Math/Rational Expressions/Subtracting rational expressions with different denominators|Subtracting rational expressions with different denominators]]
 > - [[Math/Relations and Functions/Combining rational expressions|Combining rational expressions]]
 > - [[Math/Relations and Functions/Finding the first error in algebraic work|Finding the first error in algebraic work]]
+> - [[Math/Rational Expressions and Equations/Solving a rational equation with restrictions|Solving a rational equation with restrictions]]
