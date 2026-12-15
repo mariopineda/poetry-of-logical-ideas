@@ -5,7 +5,7 @@ course:
   - Mathematics 30-2
   - Mathematics 30-1
 topic: Sinusoidal Functions
-show_solution: true
+show_solution: false
 student_solution_hidden: true
 qod_id: DIP-30-2-2016-MC27
 diploma_eligible: true
@@ -55,6 +55,20 @@ A rotating light installation is modelled by the following graph of the percenta
 
 Identify **which graphical feature** determines when the panel is completely dark. Estimate the first such time from the graph and explain what the corresponding point means in context. Verify your estimate using $I(t)=50+50\cos(\pi t/12)$.
 
+> [!abstract] Review First
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
+> - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Trigonometric Functions/Finding an earliest minimum from a sinusoidal model|Finding an earliest minimum from a sinusoidal model]]
+
 ## Solution
 
 > [!example]- Show solution
@@ -98,17 +112,3 @@ Identify **which graphical feature** determines when the panel is completely dar
 > **Answer:** The first time the panel is completely dark is **12 hours after the cycle begins**. The point $(12,0)$ is an **$x$-intercept**, and it is also a **minimum**.
 >
 > **Calculator tip:** Use `3:minimum` here rather than `2:zero`, because the graph **touches** the horizontal axis without crossing it. Some calculators may fail to find a zero when the curve does not change sign.
-
-> [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
-> - [[Math/Trigonometric Functions/Interpreting a sinusoidal initial value|Interpreting a sinusoidal initial value]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Trigonometric Functions/Finding an earliest minimum from a sinusoidal model|Finding an earliest minimum from a sinusoidal model]]

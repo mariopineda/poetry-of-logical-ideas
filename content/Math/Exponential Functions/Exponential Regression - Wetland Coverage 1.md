@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: Exponential Equations and Regression
 learning_order: 3407
-show_solution: true
+show_solution: false
 source: Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 4 Practice
 source_question: 7
 domain: Exponential Functions
@@ -52,6 +52,21 @@ B. Fit an exponential regression $C(t)=ab^t$ and graph the regression curve on t
 C. Estimate the weekly percentage growth to the nearest percent.
 
 D. Use the **unrounded** model to predict when the covered area reaches $60\%$, to the nearest tenth of a week. Explain a limitation of the model.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
+> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Data Analysis/Environmental Data Analysis - Seasonal Sea Ice Extent 1|Environmental Data Analysis - Seasonal Sea Ice Extent 1]]
+> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]
 
 ## Solution
 
@@ -109,18 +124,3 @@ D. Use the **unrounded** model to predict when the covered area reaches $60\%$, 
 > $$\boxed{t\approx12.6\text{ weeks}}$$
 >
 > **Limitation:** The model cannot remain valid indefinitely: coverage cannot exceed $100\%$. The 60% prediction is outside the observed 18–29% range, so it is an **extrapolation** and should be interpreted cautiously.
-
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
-> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Data Analysis/Environmental Data Analysis - Seasonal Sea Ice Extent 1|Environmental Data Analysis - Seasonal Sea Ice Extent 1]]
-> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]

@@ -5,7 +5,7 @@ course:
 - Mathematics 30-1
 - Mathematics 30-2
 topic: Logarithmic Functions
-show_solution: true
+show_solution: false
 qod_id: DIP-30-1-201901-NR2
 diploma_eligible: true
 diploma_ready: true
@@ -47,11 +47,6 @@ A calibration curve has the form $y=\log_b(x+c)$, where $b>1$. It passes through
 
 ![[diploma-2019-original-log-base.svg]]
 
-## Solution
-
-> [!example]- Show solution
-> Using $(0,0)$ gives $0=\log_b c$, hence $c=1$. Using $(5,1.5)$ gives $1.5=\log_b6$, so $b^{3/2}=6$ and $b=6^{2/3}\approx3.3019$. Therefore $\boxed{c=1,\ b\approx3.30}$.
-
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
 > - [[Math/Logarithmic Functions/Estimating mountain altitude from barometric pressure|Estimating mountain altitude from barometric pressure]]
@@ -66,3 +61,8 @@ A calibration curve has the form $y=\log_b(x+c)$, where $b>1$. It passes through
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> Using $(0,0)$ gives $0=\log_b c$, hence $c=1$. Using $(5,1.5)$ gives $1.5=\log_b6$, so $b^{3/2}=6$ and $b=6^{2/3}\approx3.3019$. Therefore $\boxed{c=1,\ b\approx3.30}$.

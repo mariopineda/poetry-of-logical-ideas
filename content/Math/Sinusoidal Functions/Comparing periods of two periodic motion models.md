@@ -4,7 +4,7 @@ publish: true
 course:
   - Mathematics 30-2
 topic: Sinusoidal Functions
-show_solution: true
+show_solution: false
 student_solution_hidden: true
 qod_id: DIP-30-2-2016-MC28
 diploma_eligible: true
@@ -54,15 +54,6 @@ Two experimental pendulums begin $10^\circ$ to the right of vertical. Their angu
 
 Estimate the period of each pendulum **from the graphs**, and explain which pendulum swings more slowly. Describe how the equal heights and differing horizontal spacing of peaks relate to amplitude and period.
 
-## Solution
-
-> [!example]- Show solution
-> A complete cycle runs from one positive peak to the next positive peak. From the graphs, Pendulum A repeats after approximately $\boxed{1.2\text{ s}}$; Pendulum B repeats after approximately $\boxed{1.6\text{ s}}$.
->
-> Both have amplitude $\boxed{10^\circ}$, since the curves reach $+10^\circ$ and $-10^\circ$ from the equilibrium at $0^\circ$.
->
-> **Pendulum B swings more slowly**, because each of its cycles takes longer. Equal amplitude does **not** imply equal period.
-
 > [!abstract] Review First
 > - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Characteristics from a Graph 1|Sinusoidal Functions - Characteristics from a Graph 1]]
 
@@ -76,3 +67,12 @@ Estimate the period of each pendulum **from the graphs**, and explain which pend
 
 > [!success] Build Toward
 > - [[Math/Trigonometry/Sinusoidal Functions/Comparing two rotating observation wheels|Comparing two rotating observation wheels]]
+
+## Solution
+
+> [!example]- Show solution
+> A complete cycle runs from one positive peak to the next positive peak. From the graphs, Pendulum A repeats after approximately $\boxed{1.2\text{ s}}$; Pendulum B repeats after approximately $\boxed{1.6\text{ s}}$.
+>
+> Both have amplitude $\boxed{10^\circ}$, since the curves reach $+10^\circ$ and $-10^\circ$ from the equilibrium at $0^\circ$.
+>
+> **Pendulum B swings more slowly**, because each of its cycles takes longer. Equal amplitude does **not** imply equal period.

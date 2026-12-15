@@ -4,7 +4,7 @@ publish: true
 course:
 - Mathematics 30-2
 topic: Probability
-show_solution: true
+show_solution: false
 qod_id: DIP-30-2-2021AUG-MC4
 diploma_eligible: true
 diploma_ready: true
@@ -50,11 +50,6 @@ related:
 
 A courier completed 67 of 200 attempted deliveries on the first visit. Based on these data, express the odds **against** a first-visit delivery as a ratio in simplest form.
 
-## Solution
-
-> [!example]- Show solution
-> The number of unsuccessful first visits is $200-67=133$. Odds against are failures to successes, so $\boxed{133:67}$.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -68,3 +63,8 @@ A courier completed 67 of 200 attempted deliveries on the first visit. Based on 
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> The number of unsuccessful first visits is $200-67=133$. Odds against are failures to successes, so $\boxed{133:67}$.

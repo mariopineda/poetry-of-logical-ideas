@@ -5,7 +5,7 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Polynomial Functions
-show_solution: true
+show_solution: false
 qod_id: DIP-30-2-201901-MC20
 diploma_eligible: true
 diploma_ready: true
@@ -55,15 +55,6 @@ $$f(x)=-2x^3+4x+5.$$
 
 Name the quadrants containing the far-left and far-right ends of the graph.
 
-## Solution
-
-> [!example]- Show solution
-> The leading term $-2x^3$ dominates for large $|x|$.
->
-> As $x\to-\infty$, $-2x^3\to+\infty$, so the graph extends into **Quadrant II**. As $x\to+\infty$, $-2x^3\to-\infty$, so the graph extends into **Quadrant IV**.
->
-> At $x=0$, $f(0)=5$, hence the $y$-intercept is $\boxed{(0,5)}$, which is positive.
-
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -78,3 +69,12 @@ Name the quadrants containing the far-left and far-right ends of the graph.
 
 > [!success] Build Toward
 > _No linked questions yet._
+
+## Solution
+
+> [!example]- Show solution
+> The leading term $-2x^3$ dominates for large $|x|$.
+>
+> As $x\to-\infty$, $-2x^3\to+\infty$, so the graph extends into **Quadrant II**. As $x\to+\infty$, $-2x^3\to-\infty$, so the graph extends into **Quadrant IV**.
+>
+> At $x=0$, $f(0)=5$, hence the $y$-intercept is $\boxed{(0,5)}$, which is positive.

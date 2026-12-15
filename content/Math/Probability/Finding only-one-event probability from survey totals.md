@@ -4,7 +4,7 @@ publish: true
 course:
 - Mathematics 30-2
 topic: Probability
-show_solution: true
+show_solution: false
 qod_id: DIP-30-2-2016-MC13
 diploma_eligible: true
 diploma_ready: true
@@ -55,17 +55,6 @@ $$P(A)=0.61,\quad P(A\cap B)=0.27,\quad P(A\cup B)=0.83.$$
 
 Calculate the probability that a student belongs to $B$ **but not** $A$. Then find the probabilities in all four regions of a two-set Venn partition and verify that they total 1.
 
-## Solution
-
-> [!example]- Show solution
-> The union is the disjoint combination of all of $A$ and the part of $B$ outside $A$. Therefore
->
-> $$P(B\cap A^c)=P(A\cup B)-P(A)=0.83-0.61=\boxed{0.22}.$$
->
-> The four regions are: $A$ only $=0.61-0.27=0.34$; both $=0.27$; $B$ only $=0.22$; neither $=1-0.83=0.17$.
->
-> Check: $0.34+0.27+0.22+0.17=1.00$. Every region is nonnegative, so these values form a possible joint distribution.
-
 > [!abstract] Review First
 > - [[Math/Combinatorics/Using inclusion-exclusion for two overlapping attributes|Using inclusion-exclusion for two overlapping attributes]]
 > - [[Math/Combinatorics/Probability of owning at least one device|Probability of owning at least one device]]
@@ -83,3 +72,14 @@ Calculate the probability that a student belongs to $B$ **but not** $A$. Then fi
 > - [[Math/Reasoning/Three-set survey with overlapping festival activities|Three-set survey with overlapping festival activities]]
 > - [[Math/Reasoning/Two overlapping gallery memberships|Two overlapping gallery memberships]]
 > - [[Math/Sets and Logic/Using a Venn diagram to solve for a missing category|Using a Venn diagram to solve for a missing category]]
+
+## Solution
+
+> [!example]- Show solution
+> The union is the disjoint combination of all of $A$ and the part of $B$ outside $A$. Therefore
+>
+> $$P(B\cap A^c)=P(A\cup B)-P(A)=0.83-0.61=\boxed{0.22}.$$
+>
+> The four regions are: $A$ only $=0.61-0.27=0.34$; both $=0.27$; $B$ only $=0.22$; neither $=1-0.83=0.17$.
+>
+> Check: $0.34+0.27+0.22+0.17=1.00$. Every region is nonnegative, so these values form a possible joint distribution.
