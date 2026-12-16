@@ -14,7 +14,7 @@ curriculum_alignment: 30-2 Relations and Functions SO6.4–6.6, exponential regr
 curriculum_review_required: false
 calculator: required
 diploma_eligible: true
-diploma_ready: false
+diploma_ready: true
 diploma_screening: strong-candidate-2026-11-22
 tags:
   - qod
@@ -37,6 +37,7 @@ review_status:
 review_date:
 used_in:
   - 2026-11-27|B1
+  - "2026-12-16|B1"
 ---
 
 During a summer field project, students monitor a small wetland pond where floating plants are spreading across the water surface. They estimate the percentage of the pond covered by plants at the same time each week. The table shows the number of weeks $t$ since the first observation and the percentage $C$ of the water surface covered. A model fitted to these early observations may be useful for short-term prediction, but coverage cannot exceed 100\%.
@@ -54,7 +55,9 @@ C. Estimate the weekly percentage growth to the nearest percent.
 D. Use the **unrounded** model to predict when the covered area reaches $60\%$, to the nearest tenth of a week. Explain a limitation of the model.
 
 > [!abstract] Review First
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Common Ratio 1|Common Ratio 1]]
+> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
 
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 

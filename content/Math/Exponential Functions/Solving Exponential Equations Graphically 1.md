@@ -73,7 +73,7 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 <!-- QOD-RELATIONSHIP-SEPARATOR -->
 
 > [!success] Build Toward
-> _No linked questions yet._
+> - [[Math/Exponential Functions/Exponential Regression - Wetland Coverage 1|Exponential Regression - Wetland Coverage 1]]
 
 ## Solution
 

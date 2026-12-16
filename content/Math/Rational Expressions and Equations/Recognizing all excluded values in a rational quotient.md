@@ -43,7 +43,8 @@ source_mean_score:
 assessment_metadata_origin:
 review_date:
 curriculum_review_required:
-used_in: []
+used_in:
+  - "2026-12-15|B2"
 related:
   - Finding all restrictions in a rational product
   - Dividing and simplifying rational expressions

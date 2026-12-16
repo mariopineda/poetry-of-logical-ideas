@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 465" role="img" aria-labelledby="title desc">
+  <title id="title">Two-event Venn diagram: survey probabilities</title>
+  <desc id="desc">A only 0.34, A and B 0.27, B only 0.22, neither 0.17. Total 1.</desc>
+  <rect width="800" height="465" fill="white"/>
+  <rect x="24" y="24" width="752" height="417" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2.5"/>
+  <text x="45" y="58" font-family="Arial,sans-serif" font-size="23" fill="#334155">U - Sample space</text>
+  <defs><clipPath id="a"><circle cx="300" cy="222" r="152"/></clipPath></defs>
+  <circle cx="300" cy="222" r="152" fill="#dbeafe"/>
+  <circle cx="500" cy="222" r="152" fill="#ffedd5"/>
+  <circle cx="500" cy="222" r="152" fill="#e9d5ff" clip-path="url(#a)"/>
+  <g fill="none" stroke-width="3"><circle cx="300" cy="222" r="152" stroke="#2563eb"/><circle cx="500" cy="222" r="152" stroke="#c2410c"/></g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#172033">
+    <text x="245" y="121" font-size="32" font-weight="bold">A</text><text x="555" y="121" font-size="32" font-weight="bold">B</text>
+    <g font-size="34" font-weight="bold"><text x="245" y="220">0.34</text><text x="400" y="220">0.27</text><text x="555" y="220">0.22</text></g>
+    <g font-size="19"><text x="245" y="250">A only</text><text x="400" y="250">Both</text><text x="555" y="250">B only</text></g>
+    <g font-size="21"><text x="245" y="279">A &#8745; B&#8242;</text><text x="400" y="279">A &#8745; B</text><text x="555" y="279">A&#8242; &#8745; B</text></g>
+    <text x="400" y="406" font-size="29" font-weight="bold">0.17</text><text x="400" y="430" font-size="18">Neither: A&#8242; &#8745; B&#8242;</text>
+  </g>
+</svg>

@@ -103,3 +103,4 @@ For every table, decide whether it is exponential, explain using successive rati
 > - [[Math/Exponential Functions/Predicting when a membership target is reached|Predicting when a membership target is reached]]
 > - [[Math/Patterns and Sequences/Summing a week of increasing craft payments|Summing a week of increasing craft payments]]
 > - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]
+> - [[Math/Exponential Functions/Exponential Regression - Wetland Coverage 1|Exponential Regression - Wetland Coverage 1]]

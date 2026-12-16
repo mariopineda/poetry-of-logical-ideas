@@ -41,7 +41,8 @@ source_mean_score: null
 assessment_metadata_origin: null
 review_date: null
 curriculum_review_required: null
-used_in: []
+used_in:
+  - "2026-12-16|B4"
 related:
   - "Probability of membership in exactly one club"
 prerequisites:
@@ -76,10 +77,22 @@ Calculate the probability that a student belongs to $B$ **but not** $A$. Then fi
 ## Solution
 
 > [!example]- Show solution
-> The union is the disjoint combination of all of $A$ and the part of $B$ outside $A$. Therefore
 >
-> $$P(B\cap A^c)=P(A\cup B)-P(A)=0.83-0.61=\boxed{0.22}.$$
+> The union consists of all of $A$ together with the part of $B$ outside $A$. Therefore,
 >
-> The four regions are: $A$ only $=0.61-0.27=0.34$; both $=0.27$; $B$ only $=0.22$; neither $=1-0.83=0.17$.
+> $$P(A^\prime\cap B)=P(A\cup B)-P(A)=0.83-0.61=\boxed{0.22}.$$
 >
-> Check: $0.34+0.27+0.22+0.17=1.00$. Every region is nonnegative, so these values form a possible joint distribution.
+> **The four disjoint regions:**
+>
+> - $A$ only: $P(A\cap B^\prime)=0.61-0.27=0.34$.
+> - Both: $P(A\cap B)=0.27$.
+> - $B$ only: $P(A^\prime\cap B)=0.22$.
+> - Neither: $P(A^\prime\cap B^\prime)=1-0.83=0.17$.
+>
+> ![[QOD-DIP-30-2-2016-MC13-venn-probabilities.svg]]
+>
+> Each student belongs to exactly one of the four regions. All four probabilities are nonnegative and their sum is
+>
+> $$0.34+0.27+0.22+0.17=1.00.$$
+>
+> The probabilities therefore form a valid partition of the sample space.
