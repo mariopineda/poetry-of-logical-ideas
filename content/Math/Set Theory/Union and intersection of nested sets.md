@@ -47,7 +47,7 @@ used_in: []
 
 The Venn diagram shows two sets $P$ and $Q$ within the universal set $U$.
 
-![[diploma-batch08-2016-mc4-nested-sets.svg]]
+![Venn diagram of sets P and Q within universal set U](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/31427a5439fe571358f8a151da1d56b6d5bb7cc1/content/Assets/diploma-batch08-2016-mc4-nested-sets.svg)
 
 Determine $P\cup Q$, $P\cap Q$, and whether $Q\subseteq P$. Justify each statement from the diagram rather than relying only on a symbolic rule.
 
