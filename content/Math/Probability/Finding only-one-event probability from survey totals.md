@@ -73,7 +73,7 @@ Calculate the probability that a student belongs to $B$ **but not** $A$. Then fi
 > - $B$ only: $P(A^\prime\cap B)=0.22$.
 > - Neither: $P(A^\prime\cap B^\prime)=1-0.83=0.17$.
 >
-> ![[QOD-DIP-30-2-2016-MC13-venn-probabilities.svg]]
+> ![Venn diagram showing the four probability regions](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/7a0281051b06aa8a5aecbbbe0a1fd41dfb047b8f/content/Assets/QOD-DIP-30-2-2016-MC13-venn-probabilities.svg)
 >
 > Each student belongs to exactly one of the four regions. All four probabilities are nonnegative and their sum is
 >
