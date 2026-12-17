@@ -65,4 +65,93 @@ A calibration curve has the form $y=\log_b(x+c)$, where $b>1$. It passes through
 ## Solution
 
 > [!example]- Show solution
-> Using $(0,0)$ gives $0=\log_b c$, hence $c=1$. Using $(5,1.5)$ gives $1.5=\log_b6$, so $b^{3/2}=6$ and $b=6^{2/3}\approx3.3019$. Therefore $\boxed{c=1,\ b\approx3.30}$.
+>
+> **Step 1: Determine the value of $c$**
+>
+> The equation of the function is
+>
+> $$y=\log_b(x+c)$$
+>
+> Since the graph passes through $(0,0)$, substitute $x=0$ and $y=0$:
+>
+> $$0=\log_b(0+c)$$
+>
+> $$0=\log_b c$$
+>
+> Rewrite in exponential form:
+>
+> $$b^0=c$$
+>
+> Since any positive number raised to the exponent zero equals 1,
+>
+> $$\boxed{c=1}$$
+>
+> **Step 2: Determine the value of $b$**
+>
+> Substitute $c=1$ into the original equation:
+>
+> $$y=\log_b(x+1)$$
+>
+> Since the graph passes through $(5,1.5)$, substitute $x=5$ and $y=1.5$:
+>
+> $$1.5=\log_b(5+1)$$
+>
+> $$1.5=\log_b6$$
+>
+> Rewrite in exponential form:
+>
+> $$b^{1.5}=6$$
+>
+> Express the decimal exponent as a fraction:
+>
+> $$b^{\frac32}=6$$
+>
+> We can solve this equation using either of the following methods.
+>
+> **Method 1 - Using radicals**
+>
+> Recall that the denominator determines the root and the numerator determines the power:
+>
+> $$a^{\frac mn}=\sqrt[n]{a^m}$$
+>
+> Therefore,
+>
+> $$\sqrt{b^3}=6$$
+>
+> Square both sides to eliminate the square root:
+>
+> $$(\sqrt{b^3})^2=6^2$$
+>
+> $$b^3=36$$
+>
+> Take the cube root of both sides:
+>
+> $$b=\sqrt[3]{36}$$
+>
+> $$\boxed{b\approx3.30}$$
+>
+> **Method 2 - Using the reciprocal exponent**
+>
+> Starting with
+>
+> $$b^{\frac32}=6$$
+>
+> Raise both sides to the reciprocal exponent $\frac23$, because
+>
+> $$\frac32\times\frac23=1$$
+>
+> Therefore,
+>
+> $$\left(b^{\frac32}\right)^{\frac23}=6^{\frac23}$$
+>
+> $$b^1=6^{\frac23}$$
+>
+> $$\boxed{b\approx3.30}$$
+>
+> **Step 3: State the final answer**
+>
+> $$\boxed{b\approx3.30,\qquad c=1}$$
+>
+> The resulting equation of the logarithmic function is approximately
+>
+> $$\boxed{y=\log_{3.30}(x+1)}$$
