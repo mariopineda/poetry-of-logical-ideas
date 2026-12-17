@@ -46,7 +46,7 @@ Using the **real numbers** $\mathbb R$ as the universal set, consider
 - $\mathbb Q$, rational numbers.
 
 ### A. Draw a nested Venn-style diagram for these sets inside $\mathbb R$.
-![[Counting - SS-10 - Question.png]]
+![Counting   SS 10   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SS-10%20-%20Question.png)
 ### B. State all successive subset relationships.
 ### C. Give one example lying in each successive region: $W\setminus N$, $Z\setminus W$, $Q\setminus Z$, and $R\setminus Q$.
 
@@ -56,7 +56,7 @@ Using the **real numbers** $\mathbb R$ as the universal set, consider
 >
 > ### A.
 >
-> ![[Counting - SS-10 - Solution.png]]
+> ![Counting   SS 10   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SS-10%20-%20Solution.png)
 >
 > ### B.
 >

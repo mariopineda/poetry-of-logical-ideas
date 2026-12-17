@@ -51,7 +51,7 @@ related:
 
 The graph of a piecewise linear function $y=f(x)$ is shown, with line segments joining consecutive vertices.
 
-![[diploma-batch04-2014-mc2-invariant-graph.svg]]
+![diploma batch04 2014 mc2 invariant graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2014-mc2-invariant-graph.svg)
 
 When the graph is reflected in the line $y=x$, how many points remain in their original positions? Determine their **exact coordinates** and justify using the line segments.
 

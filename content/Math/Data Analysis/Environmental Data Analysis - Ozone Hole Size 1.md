@@ -51,7 +51,7 @@ The ozone layer is a region of Earth's atmosphere that absorbs most of the Sun's
 >
 > ### A.
 >
-> ![[Images/Legacy/ozone-hole-size.png]]
+> ![ozone hole size](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/ozone-hole-size.png)
 > A suitable calculator window is X:$[0,39,1]$ and Y:$[0,30,5]$. The legacy graph is illustrative; use the corrected domain and axes when sketching.
 >
 > ### B.

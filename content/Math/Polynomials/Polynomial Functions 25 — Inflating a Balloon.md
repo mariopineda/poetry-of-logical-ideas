@@ -75,7 +75,7 @@ Use your graphing calculator.
 >
 > ### 2. Sketch
 >
-> ![[Polynomial Functions 25 Solution Graph.png]]
+> ![Polynomial Functions 25 Solution Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2025%20Solution%20Graph.png)
 >
 > ### 3. Volume at $t=2.5$ s
 >

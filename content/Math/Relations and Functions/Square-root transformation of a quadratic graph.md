@@ -48,7 +48,7 @@ related:
 
 A quadratic model is given by $f(x)=(x+4)(x-2)$. Its graph is shown below.
 
-![[diploma-batch02-square-root-source-graph.svg]]
+![diploma batch02 square root source graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch02-square-root-source-graph.svg)
 
 For the transformation $g(x)=\sqrt{f(x)}$, use the graph and algebra to **determine the real domain of $g$** and **find the number of invariant points** shared by $f$ and $g$. Give their exact coordinates and explain why there are no other invariant points.
 

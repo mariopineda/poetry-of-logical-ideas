@@ -48,7 +48,7 @@ At every intersection, the person may move only **one block right** or **one blo
 
 Using **permutations and factorial notation**, determine the number of distinct shortest pathways from Start to Finish that satisfy the condition.
 
-![[Pathway Map Grid 3.png]]
+![Pathway Map Grid 3](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pathway%20Map%20Grid%203.png)
 
 ## Solution
 

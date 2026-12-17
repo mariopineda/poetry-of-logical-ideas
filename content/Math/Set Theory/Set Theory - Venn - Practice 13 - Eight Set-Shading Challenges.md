@@ -51,7 +51,7 @@ Use a two-circle diagram for parts Aâ€“D and a three-circle diagram for parts Eâ
 ### G. $C\setminus(A\cap B)$
 ### H. $(A\cap B')\cup C'$
 
-![[Counting - SV-13 - Question.png]]
+![Counting   SV 13   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-13%20-%20Question.png)
 
 ## Solution
 
@@ -59,7 +59,7 @@ Use a two-circle diagram for parts Aâ€“D and a three-circle diagram for parts Eâ
 >
 > The eight solved diagrams shade **only** regions satisfying the expression; areas inside the universe but outside the shaded result are excluded.
 >
-> ![[Counting - SV-13 - Solution.png]]
+> ![Counting   SV 13   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-13%20-%20Solution.png)
 >
 > ### A.
 >

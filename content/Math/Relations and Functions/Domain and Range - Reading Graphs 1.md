@@ -38,7 +38,7 @@ used_in: []
 
 Determine the **domain and range** of each relation in both **set-builder notation** and **interval notation**.
 
-![[Domain and Range - Reading Graphs 1 Graph.png]]
+![Domain and Range   Reading Graphs 1 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Reading%20Graphs%201%20Graph.png)
 
 ## Solution
 

@@ -52,7 +52,7 @@ An engineer is considering the cubic function $P(x)=(x-2)(x-5)(x+3)$.
 
 The graph of $P$ is shown, without intercept labels:
 
-![[batch09-cubic-intercepts.svg]]
+![batch09 cubic intercepts](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch09-cubic-intercepts.svg)
 
 From the **graph**, estimate the $x$-intercepts and determine the left- and right-end behaviour. Then verify the intercepts using the equation. Explain why this graph has **two positive roots, one negative root, and a positive leading coefficient**.
 

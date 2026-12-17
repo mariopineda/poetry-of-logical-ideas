@@ -45,7 +45,7 @@ used_in: []
 
 The increasing logarithmic curve $y=\log_b x$ contains the plotted points $Q\left(2,\frac{1}{2}\right)$ and $P\left(k,\frac{3}{2}\right)$.
 
-![[diploma-batch04-2014-mc5-log-points.svg]]
+![diploma batch04 2014 mc5 log points](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2014-mc5-log-points.svg)
 
 Determine the base $b$ and the unknown $x$-coordinate $k$ **exactly**. Use the relationship between a logarithm and a fractional exponent, not an estimate from the graph.
 

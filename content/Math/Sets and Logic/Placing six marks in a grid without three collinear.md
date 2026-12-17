@@ -45,7 +45,7 @@ used_in: []
 
 On the $4\times4$ grid of points below, place **six X marks on six distinct points** such that no three marked points lie on a single straight line (horizontal, vertical, or diagonal). Number the rows from top to bottom and columns from left to right.
 
-![[diploma-batch07-2013-mc14-lattice-grid.svg]]
+![diploma batch07 2013 mc14 lattice grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch07-2013-mc14-lattice-grid.svg)
 
 List your six coordinates as $(\text{row},\text{column})$, and explain how you know the placement satisfies the rule.
 

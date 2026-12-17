@@ -36,7 +36,7 @@ used_in: []
 
 The diagram below is the **net of a 3D object**.
 
-![[Surface Area and Volume - From Net to Surface Area.svg]]
+![Surface Area and Volume   From Net to Surface Area](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Geometry/Surface%20Area%20and%20Volume%20-%20From%20Net%20to%20Surface%20Area.svg)
 
 1. Use a ruler to **measure the net to the nearest $0.1\text{ cm}$**.
 2. **Label the dimensions on the net.**
@@ -48,7 +48,7 @@ The diagram below is the **net of a 3D object**.
 > [!example]- Show solution
 > The net represents a **rectangular prism**.
 >
-> ![[Surface Area and Volume - From Net to Surface Area - Solution.svg]]
+> ![Surface Area and Volume   From Net to Surface Area   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Geometry/Surface%20Area%20and%20Volume%20-%20From%20Net%20to%20Surface%20Area%20-%20Solution.svg)
 >
 > The dimensions are:
 >

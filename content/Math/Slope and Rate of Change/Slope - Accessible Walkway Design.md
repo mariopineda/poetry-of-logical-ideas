@@ -49,7 +49,7 @@ $$A(-12,-0.9),\quad B(0,0),\quad C(3,0),\quad D(11,0.8)$$
 
 The designer specifies that neither inclined section may have a slope greater than $0.08$.
 
-![[Slope - Accessible Walkway Design - Diagram.png]]
+![Slope   Accessible Walkway Design   Diagram](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Accessible%20Walkway%20Design%20-%20Diagram.png)
 
 **a)** Calculate the slope of each section: $AB$, $BC$ and $CD$.
 

@@ -48,7 +48,7 @@ prerequisites:
 
 A designer places seven distinct anchor points around the rim of a circular sign, as shown below.
 
-![[diploma-2019-seven-circle-anchors.svg]]
+![diploma 2019 seven circle anchors](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2019-seven-circle-anchors.svg)
 
 How many different triangles or quadrilaterals can be made by joining selected anchors? Treat polygons with the same vertices as identical, regardless of drawing order.
 

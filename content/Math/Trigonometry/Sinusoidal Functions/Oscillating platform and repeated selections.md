@@ -50,7 +50,7 @@ A laboratory platform moves up and down periodically. Its marker begins at its l
 
 **(a)** On the blank axes below, **sketch and label** a smooth sinusoidal height graph from $t=0$ to $t=8$, including every maximum and minimum.
 
-![[batch12-blank-periodic-grid.svg]]
+![batch12 blank periodic grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch12-blank-periodic-grid.svg)
 
 **(b)** State the amplitude, period and median (midline), including units.
 
@@ -65,7 +65,7 @@ A laboratory platform moves up and down periodically. Its marker begins at its l
 >
 > $$h(t)=68-14\cos\!\left(\frac{\pi t}{2}\right),\qquad 0\le t\le8.$$
 >
-> ![[batch12-periodic-solution.svg]]
+> ![batch12 periodic solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch12-periodic-solution.svg)
 >
 > **(b)** The amplitude is half the vertical range: $\frac{82-54}{2}=\boxed{14\text{ cm}}$. The period is $\boxed{4\text{ s}}$ and the median is $\frac{82+54}{2}=\boxed{68\text{ cm}}$.
 >

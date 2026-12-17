@@ -37,7 +37,7 @@ used_in: []
 
 For each plotted exponential function, record the number of $x$-intercepts, $y$-intercept, end behaviour, domain and range.
 
-![[EF_T1_Q05.png]]
+![EF T1 Q05](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T1_Q05.png)
 
 > [!abstract] Review First
 > _No linked questions yet._

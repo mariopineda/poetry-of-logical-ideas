@@ -50,7 +50,7 @@ Use arrows to show where a relation continues indefinitely and open or closed en
 >
 > Answers will vary. The graphs below show one possible relation of each required shape.
 >
-> ![[Domain and Range - Sketching Relations 2 Graph.png]]
+> ![Domain and Range   Sketching Relations 2 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Sketching%20Relations%202%20Graph.png)
 >
 > 1. A ray beginning with an open endpoint at $(3,-1)$ and extending down and to the right has the required domain and range.
 > 2. An oval centred at $(-1,5)$ with horizontal radius $2$ and vertical radius $3$ has the required domain and range.

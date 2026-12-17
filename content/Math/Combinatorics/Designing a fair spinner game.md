@@ -49,7 +49,7 @@ prerequisites:
 
 Two independent fair spinners each have six equal-sized sectors. Spinner A is labelled $1,1,2,2,3,4$ and spinner B is labelled $1,2,2,3,3,4$.
 
-![[batch16-two-fair-spinners.svg]]
+![batch16 two fair spinners](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch16-two-fair-spinners.svg)
 
 The two numbers are added. Player A wins when the sum is **even**; Player B wins when it is **odd**.
 

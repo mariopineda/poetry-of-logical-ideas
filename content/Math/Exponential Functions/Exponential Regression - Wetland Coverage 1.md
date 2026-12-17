@@ -70,7 +70,7 @@ D. Use the **unrounded** model to predict when the covered area reaches $60\%$, 
 > 
 > **Fitted scatter plot and exponential regression curve:**
 > 
-> ![[EF_Reg_T4_Q07.png]]
+> ![EF Reg T4 Q07](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_Reg_T4_Q07.png)
 > 
 > **Interpreting the regression equation:** The calculator fits $y=ab^x$. For this data, using additional digits before rounding,
 > 
@@ -93,7 +93,7 @@ D. Use the **unrounded** model to predict when the covered area reaches $60\%$, 
 > 3. Set `WINDOW`: `Xmin=0`, `Xmax=18`, `Xscl=3`, `Ymin=0`, `Ymax=110`, `Yscl=20`.
 > 4. Press `GRAPH`. Then press `2nd` > `TRACE` > `5:intersect`. Select the regression curve and the horizontal line, then move the cursor near their intersection and press `ENTER` to confirm the guess.
 >
-> ![[EF_Reg_T4_Q07_Intersection.svg]]
+> ![EF Reg T4 Q07 Intersection](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_Reg_T4_Q07_Intersection.svg)
 >
 > The intersection is approximately $(12.5997,60)$. The horizontal coordinate represents time; the vertical coordinate represents the target coverage.
 >

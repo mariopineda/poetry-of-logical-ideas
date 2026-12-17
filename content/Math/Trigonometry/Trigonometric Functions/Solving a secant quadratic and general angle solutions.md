@@ -55,7 +55,7 @@ $$\sec^2\theta-3\sec\theta+2=0$$
 
 **(b)** The unit-circle figure shows the terminal arms of three solutions to a different trigonometric equation in $[0,2\pi)$. The marked points are $P(\tfrac12,\tfrac{\sqrt3}{2})$, $Q(-\tfrac12,-\tfrac{\sqrt3}{2})$, and $R(\tfrac12,-\tfrac{\sqrt3}{2})$. Determine the **complete general solution** represented by all three arms, using an integer parameter and correct periodicity.
 
-![[diploma-wr-trig-general-solutions-original.svg]]
+![diploma wr trig general solutions original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-wr-trig-general-solutions-original.svg)
 
 ## Solution
 

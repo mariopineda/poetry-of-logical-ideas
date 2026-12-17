@@ -66,7 +66,7 @@ Use your graphing calculator as needed.
 >
 > ### 1. Sketch
 >
-> ![[Polynomial Functions 18 Solution Graph.png]]
+> ![Polynomial Functions 18 Solution Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2018%20Solution%20Graph.png)
 >
 > Important points:
 >

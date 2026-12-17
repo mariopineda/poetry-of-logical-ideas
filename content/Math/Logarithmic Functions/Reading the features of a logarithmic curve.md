@@ -45,7 +45,7 @@ used_in: []
 
 The graph below represents $y=6\log x$. Use the graph to state its $x$-intercept, number of $y$-intercepts, end behaviour, domain and range. Explain the vertical boundary.
 
-![[QOD-LGF-T4-Q01-Curve.png]]
+![QOD LGF T4 Q01 Curve](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T4-Q01-Curve.png)
 
 ## Hint
 

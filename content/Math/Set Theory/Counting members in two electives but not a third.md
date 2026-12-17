@@ -51,7 +51,7 @@ prerequisites:
 
 A school records participation in pottery ($P$), dance ($D$), and robotics ($R$). The diagram shows the number of students in each **disjoint** region.
 
-![[diploma-batch08-2016-mc5-three-electives.svg]]
+![diploma batch08 2016 mc5 three electives](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch08-2016-mc5-three-electives.svg)
 
 How many students participate in **pottery or dance, but not robotics**? Name the qualifying regions and show that no student is counted twice.
 

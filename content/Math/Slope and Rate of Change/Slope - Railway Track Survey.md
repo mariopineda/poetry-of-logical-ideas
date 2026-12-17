@@ -49,7 +49,7 @@ $$A(-150,-4),\quad B(-50,-1),\quad C(100,-5)$$
 
 A technician rounds the slopes of $AB$ and $BC$ to the nearest hundredth and concludes that the two sections are equally steep.
 
-![[Slope - Railway Track Survey - Diagram.png]]
+![Slope   Railway Track Survey   Diagram](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Railway%20Track%20Survey%20-%20Diagram.png)
 
 **a)** Calculate the slope of each section to the nearest thousandth.
 

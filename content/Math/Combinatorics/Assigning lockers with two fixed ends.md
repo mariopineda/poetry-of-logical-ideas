@@ -45,7 +45,7 @@ used_in: []
 
 Ten musicians must be assigned ten numbered storage cubbies in a row. Two designated section leaders must occupy the two **end cubbies**, one at each end. Every musician must receive exactly one cubby.
 
-![[ten-cubbies.svg]]
+![ten cubbies](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/ten-cubbies.svg)
 
 Determine the number of distinct assignments. Explain how you count the placements of the two leaders and the remaining musicians.
 

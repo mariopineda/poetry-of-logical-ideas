@@ -52,7 +52,7 @@ related:
 
 The graph of $y=f(x)$ crosses the $x$-axis at the three labelled points $A$, $B$, and $C$.
 
-![[diploma-batch05-2016-mc2-invariants.svg]]
+![diploma batch05 2016 mc2 invariants](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc2-invariants.svg)
 
 Of the following transformations, determine which **always leaves all three labelled points fixed**, and explain why: a nonzero vertical scale $y=af(x)$, a horizontal scale $y=f(2x)$, an upward translation $y=f(x)+2$, or a rightward translation $y=f(x-2)$.
 

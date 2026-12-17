@@ -49,7 +49,7 @@ prerequisites:
 
 An outdoor installation is modelled by a function $f$ whose graph is shown. A digital display plots the transformed function $g(x)=-2f(x)+7$. Determine the **range** of $g$, using the smallest value of $f$ visible on the graph. Explain how the reflection and vertical scale factor affect the range.
 
-![[diploma-2017-new-ramp-profile.svg]]
+![diploma 2017 new ramp profile](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2017-new-ramp-profile.svg)
 
 ## Solution
 

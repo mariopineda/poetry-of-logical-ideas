@@ -49,7 +49,7 @@ related:
 
 The nine circles in the triangular number puzzle contain the digits $1$ through $9$, each **exactly once**. The four numbers on each side add to $21$. Complete the missing entries $A$, $B$, $C$ and $D$ and explain how the side sums and unused digits determine them.
 
-![[batch10-triangle-number-puzzle.svg]]
+![batch10 triangle number puzzle](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch10-triangle-number-puzzle.svg)
 
 ## Solution
 

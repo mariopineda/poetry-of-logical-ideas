@@ -42,9 +42,9 @@ The Trans Mountain Pipeline starts at the Edmonton Terminal located between Sher
 2. The storage tanks are cylindrical in shape, painted white and with the roof covered in gravel or unpainted metal sheeting. Determine the surface area of one storage tanks if its diamater is 50 m. Round your answer to the nearest metre.
 3. Determine the amount of paint required to paint all the storage tanks in the satellite picture. Assume all the tanks have the same surface area. Each tank needs to be painted with two coats of white colour. One litre of paint covers 100 m$^2$.
 
-![[Images/Legacy/storage-tank.jpg]]
+![storage tank](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/storage-tank.jpg)
 
-![[Images/Legacy/storage-tanks-2.png]]
+![storage tanks 2](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/storage-tanks-2.png)
 
 ## Solution
 

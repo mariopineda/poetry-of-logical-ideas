@@ -73,7 +73,7 @@ A community workshop experimented with different hourly rental prices and record
 >
 > The estimated revenue-maximizing hourly price is **$\boxed{7.99\text{ dollars}}$** and the predicted maximum daily revenue is **$\boxed{1188.00\text{ dollars}}$**. These are fitted predictions, not necessarily one of the observed data values.
 >
-> ![[batch13-quadratic-regression-solution.svg]]
+> ![batch13 quadratic regression solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch13-quadratic-regression-solution.svg)
 
 > [!abstract] Review First
 > _No linked questions yet._

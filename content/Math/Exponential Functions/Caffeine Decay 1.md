@@ -40,7 +40,7 @@ used_in: []
 
 Two volunteers take part in a supervised classroom study of how caffeine levels decline over time. The volunteers begin with different amounts of caffeine in their systems, and the graphs show the estimated amount remaining, in milligrams, during the eight hours after the initial measurement. Use the graphs to compare both the starting quantities and how rapidly they decrease.
 
-![[EF_T1_Q11.png]]
+![EF T1 Q11](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T1_Q11.png)
 
 A. Read the initial amount, contextual domain and range for each.
 

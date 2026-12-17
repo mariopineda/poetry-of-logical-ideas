@@ -92,7 +92,7 @@ Use a graphing calculator.
 >
 > The scatter plot with the linear regression line superimposed is shown below.
 >
-> ![[Polynomial Functions - Linear Regression 2 - Oil Sands Emissions Intensity Graph.png]]
+> ![Polynomial Functions   Linear Regression 2   Oil Sands Emissions Intensity Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%20-%20Linear%20Regression%202%20-%20Oil%20Sands%20Emissions%20Intensity%20Graph.png)
 >
 > ### b. Estimate the value in 2020
 >

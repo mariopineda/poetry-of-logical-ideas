@@ -45,7 +45,7 @@ used_in: []
 >
 > ### A.
 >
-> ![[Images/Legacy/trigonometry-1a.png]]
+> ![trigonometry 1a](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/trigonometry-1a.png)
 >
 > $$
 > \begin{array}{rcl}
@@ -57,7 +57,7 @@ used_in: []
 >
 > ### B.
 >
-> ![[Images/Legacy/trigonometry-1b.png]]
+> ![trigonometry 1b](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/trigonometry-1b.png)
 >
 > $$
 > \begin{array}{rcl}

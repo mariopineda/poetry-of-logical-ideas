@@ -49,7 +49,7 @@ prerequisites:
 
 The **original** game spinner has six equal-area sectors, shown below: one gold, one black, and four white.
 
-![[diploma-batch08-2016-mc12-spinner.svg]]
+![diploma batch08 2016 mc12 spinner](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch08-2016-mc12-spinner.svg)
 
 A redesigned spinner **removes the black sector**, **doubles the area of gold**, and **leaves the total white area unchanged**. Assuming each design has a uniform spinner pointer, determine the odds **in favour of gold on the redesigned spinner**. Justify using area ratios.
 

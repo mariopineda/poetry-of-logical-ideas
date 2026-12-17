@@ -45,7 +45,7 @@ At every intersection, the pedestrian may move only **one block right** or **one
 
 Using **permutations and factorial notation**, determine the number of distinct shortest pathways from the Bus Terminal to the Museum that **avoid the Road Closure**.
 
-![[Pathway Map Grid 2.png]]
+![Pathway Map Grid 2](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pathway%20Map%20Grid%202.png)
 
 ## Solution
 

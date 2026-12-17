@@ -42,7 +42,7 @@ $$
 
 where $s$ is measured in metres, $t$ is measured in seconds, East is positive, and West is negative.
 
-![[Images/Generated/acceleration-2-replacement.png]]
+![acceleration 2 replacement](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Generated/acceleration-2-replacement.png)
 
 Describe the motion of the object. Include:
 

@@ -94,7 +94,7 @@ For this model, the highest point of the wheel is **550 ft above the ground**, t
 > - height at $270^\circ$: **290 ft**
 > - the **centre** marked on the wheel
 >
-> ![[Sinusoidal Functions - Ferris Wheel 3 Solution Diagram.png]]
+> ![Sinusoidal Functions   Ferris Wheel 3 Solution Diagram](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Trigonometry/Sinusoidal%20Functions/Sinusoidal%20Functions%20-%20Ferris%20Wheel%203%20Solution%20Diagram.png)
 >
 > ### 2. Position at $540^\circ$
 >

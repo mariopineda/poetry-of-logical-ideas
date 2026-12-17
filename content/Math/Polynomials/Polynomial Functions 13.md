@@ -39,7 +39,7 @@ used_in:
 
 The graph below shows the height of a ball during its flight.
 
-![[Polynomial Functions 13 Graph.png]]
+![Polynomial Functions 13 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2013%20Graph.png)
 
 1. What is the **maximum height** of the ball, and when does it occur?
 2. After it is thrown, when does the ball **return to the ground**?

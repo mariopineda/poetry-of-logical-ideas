@@ -42,7 +42,7 @@ used_in:
 
 The graph below shows the height of a ball during its flight.
 
-![[Polynomial Functions 16 Graph.png]]
+![Polynomial Functions 16 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2016%20Graph.png)
 
 1. What is the **maximum height** of the ball, and when does it occur?
 2. During what time interval is the ball **at least 12 m above the ground**?

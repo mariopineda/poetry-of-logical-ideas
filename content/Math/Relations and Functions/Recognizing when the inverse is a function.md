@@ -48,7 +48,7 @@ related:
 
 Four functions with domain $\mathbb{R}$ are graphed below.
 
-![[diploma-batch05-2016-mc5-inverse-graphs.svg]]
+![diploma batch05 2016 mc5 inverse graphs](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc5-inverse-graphs.svg)
 
 Determine **which two graphs** have inverse relations that are functions on their full domains. Justify your choices using the horizontal-line test and explain why the other two fail.
 

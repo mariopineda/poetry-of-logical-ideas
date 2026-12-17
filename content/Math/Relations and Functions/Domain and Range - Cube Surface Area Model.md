@@ -52,7 +52,7 @@ where $s$ is the edge length in units and $A$ is the surface area in square unit
 
 > [!example]- Show solution
 >
-> ![[Domain and Range - Cube Surface Area Model Graph.png]]
+> ![Domain and Range   Cube Surface Area Model Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Cube%20Surface%20Area%20Model%20Graph.png)
 >
 > ### 1. Variables
 >

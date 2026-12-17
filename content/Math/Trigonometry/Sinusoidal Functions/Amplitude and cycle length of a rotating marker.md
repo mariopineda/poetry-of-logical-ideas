@@ -52,7 +52,7 @@ $$p(t)=12\sin\left(\frac{\pi}{4}t\right)+28,$$
 
 where $t$ is time in seconds.
 
-![[batch10-rotating-sensor.svg]]
+![batch10 rotating sensor](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch10-rotating-sensor.svg)
 
 Determine the **amplitude**, the **period**, the **minimum and maximum heights**, and the physical meaning of the midline.
 

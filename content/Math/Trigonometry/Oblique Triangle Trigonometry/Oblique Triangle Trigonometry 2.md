@@ -44,7 +44,7 @@ Solve $\triangle ABC$ where $AD \bot BC$, $\angle BAD = 20^{\circ}$, $\angle CAD
 >
 > Note that there is a mistake in the solution. Can you find it?
 >
-> ![[Images/Legacy/solving-oblique-triangles.png]]
+> ![solving oblique triangles](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/solving-oblique-triangles.png)
 >
 > One possible way of solving $\triangle ABC$.
 >

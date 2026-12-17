@@ -48,7 +48,7 @@ At a community centre, **120 people** are surveyed about a **ceramics workshop (
 - everyone likes **at least one** of the two.
 
 ### A. Complete a Venn diagram for the survey.
-![[Counting - SV-07 - Question.png]]
+![Counting   SV 07   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-07%20-%20Question.png)
 ### B. Find the number who like (i) photography only, (ii) photography in total, and (iii) ceramics only.
 
 ## Solution
@@ -59,7 +59,7 @@ At a community centre, **120 people** are surveyed about a **ceramics workshop (
 >
 > Ceramics only: $75-26=49$. Since nobody likes neither, photography only is $120-49-26=45$.
 >
-> ![[Counting - SV-07 - Solution.png]]
+> ![Counting   SV 07   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-07%20-%20Solution.png)
 >
 > ### B.
 >

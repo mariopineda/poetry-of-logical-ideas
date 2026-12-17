@@ -47,7 +47,7 @@ A student incorrectly writes **14** in the A-only region, **17** in the B-only r
 
 ### A. Find the correct counts for $A\cap B$, A-only, and B-only.
 ### B. Redraw the Venn diagram with the correct four region counts.
-![[Counting - SV-02 - Question.png]]
+![Counting   SV 02   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-02%20-%20Question.png)
 
 ## Solution
 
@@ -67,7 +67,7 @@ A student incorrectly writes **14** in the A-only region, **17** in the B-only r
 >
 > ### B.
 >
-> ![[Counting - SV-02 - Solution.png]]
+> ![Counting   SV 02   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-02%20-%20Solution.png)
 >
 > Check: $6+8+9+5=28$.
 

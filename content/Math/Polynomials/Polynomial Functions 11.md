@@ -126,7 +126,7 @@ Use your graphing calculator. Graph the function and use the graph to answer the
 > 0\le X\le12, \qquad -25\le Y\le20
 > $$
 >
-> ![[Polynomial Functions 11 Graph.png]]
+> ![Polynomial Functions 11 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2011%20Graph.png)
 >
 > On the graph, the horizontal coordinate represents hundreds of products sold and the vertical coordinate represents profit in thousands of dollars.
 >

@@ -49,7 +49,7 @@ prerequisites:
 
 The three original parabolic graphs are provided below. The transformed functions are $y=\sqrt{f(x)}$, $y=\sqrt{g(x)}$, and $y=\sqrt{h(x)}$ respectively.
 
-![[diploma-batch06-2016-nr6-invariant-source-graphs.svg]]
+![diploma batch06 2016 nr6 invariant source graphs](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch06-2016-nr6-invariant-source-graphs.svg)
 
 Their original rules are
 

@@ -52,7 +52,7 @@ The four numbered graphs show different functions. Determine **all graph numbers
 2. $f(-x)=-f(x)$ (symmetry about the origin)
 3. $f^{-1}(x)=f(x)$ (symmetry about the line $y=x$)
 
-![[diploma-batch04-2017-nr3-four-symmetries.svg]]
+![diploma batch04 2017 nr3 four symmetries](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2017-nr3-four-symmetries.svg)
 
 Explain how the relevant symmetries can be seen from the graphs. You may verify your conclusions algebraically if you infer an equation.
 

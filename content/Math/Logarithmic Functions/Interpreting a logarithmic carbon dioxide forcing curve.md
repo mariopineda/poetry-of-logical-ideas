@@ -49,7 +49,7 @@ $$F=12.3188\log r.$$
 
 Use the graph to identify any intercepts, the end behaviour, domain and range of the mathematical function, and whether it increases or decreases. Explain what makes this curve logarithmic and what the $x$-intercept means in context.
 
-![[QOD-LGF-T4-Q07-CO2-Forcing.png]]
+![QOD LGF T4 Q07 CO2 Forcing](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T4-Q07-CO2-Forcing.png)
 
 ## Hint
 

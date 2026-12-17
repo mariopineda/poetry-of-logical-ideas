@@ -53,13 +53,13 @@ $$h(t)=7+3\sin\left(\frac{\pi t}{6}\right).$$
 
 Two local conservation volunteers, **A** and **B**, separately request approval to join an overnight survey. Their approval outcomes are recorded in a partially completed Venn diagram. The rectangle represents all possible outcomes.
 
-![[diploma-2021-venn-partial-original.svg]]
+![diploma 2021 venn partial original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2021-venn-partial-original.svg)
 
 **(c)** Complete the missing overlap probability in the diagram. Determine the **odds in favour** of volunteer B being approved. Show how you used the Venn regions.
 
 **(d)** On the blank Venn diagram, shade the event $A\cup B$. Explain in words what this union means in the survey context and determine its probability.
 
-![[diploma-2021-venn-blank-original.svg]]
+![diploma 2021 venn blank original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2021-venn-blank-original.svg)
 
 ## Solution
 
@@ -75,11 +75,11 @@ Two local conservation volunteers, **A** and **B**, separately request approval 
 > Thus $P(B)=0.42+0.18=0.60$ and $P(B^c)=0.40$. The **odds in favour** of B's approval are
 > $$\boxed{P(B):P(B^c)=0.60:0.40=3:2}.$$
 >
-> ![[diploma-2021-venn-completed-original.svg]]
+> ![diploma 2021 venn completed original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2021-venn-completed-original.svg)
 >
 > **(d)** Shade every point inside circle A **or** circle B, including their intersection; leave the region outside both circles unshaded.
 >
-> ![[diploma-2021-venn-union-solution.svg]]
+> ![diploma 2021 venn union solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2021-venn-union-solution.svg)
 >
 > The event $A\cup B$ means **at least one of the two volunteers is approved** (possibly both). Its probability is
 > $$P(A\cup B)=0.28+0.42+0.18=\boxed{0.88}=1-0.12.$$

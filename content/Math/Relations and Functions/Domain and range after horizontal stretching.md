@@ -54,7 +54,7 @@ The original functions $f$ and $g$ are shown below, with rules
 
 $$f(x)=\sqrt{x+6},\qquad g(x)=|x-3|-5.$$
 
-![[diploma-batch06-2016-nr1-two-original-graphs.svg]]
+![diploma batch06 2016 nr1 two original graphs](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch06-2016-nr1-two-original-graphs.svg)
 
 Both graphs undergo a **horizontal stretch by a factor of $3$** about the $y$-axis, yielding $p(x)=f(x/3)$ and $q(x)=g(x/3)$.
 

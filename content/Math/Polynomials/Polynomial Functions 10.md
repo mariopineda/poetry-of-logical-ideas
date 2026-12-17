@@ -116,7 +116,7 @@ Use your graphing calculator. Graph the function and use the graph to answer the
 > 0\le X\le5, \qquad -10\le Y\le25
 > $$
 >
-> ![[Polynomial Functions 10 Graph.png]]
+> ![Polynomial Functions 10 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2010%20Graph.png)
 >
 > On the graph, the horizontal coordinate represents time and the vertical coordinate represents the height of the ball.
 >

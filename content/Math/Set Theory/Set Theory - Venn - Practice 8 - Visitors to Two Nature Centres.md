@@ -45,7 +45,7 @@ Seventy people are surveyed about visits to the **wetlands centre (W)** and **fo
 - 35 visited F.
 
 ### A. Draw a Venn diagram with all region counts.
-![[Counting - SV-08 - Question.png]]
+![Counting   SV 08   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-08%20-%20Question.png)
 ### B. Determine the numbers who visited (i) both, (ii) W only, and (iii) F only.
 
 ## Solution
@@ -58,7 +58,7 @@ Seventy people are surveyed about visits to the **wetlands centre (W)** and **fo
 >
 > ### A.
 >
-> ![[Counting - SV-08 - Solution.png]]
+> ![Counting   SV 08   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-08%20-%20Solution.png)
 >
 > ### B.
 >

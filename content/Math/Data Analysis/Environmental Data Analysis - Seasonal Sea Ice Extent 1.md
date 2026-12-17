@@ -50,7 +50,7 @@ The amount of sea ice in the arctic varies seasonally and for the year 2018 it c
 >
 > ### A.
 >
-> ![[Images/Legacy/seasonl-sea-ice-extent.png]]
+> ![seasonl sea ice extent](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/seasonl-sea-ice-extent.png)
 >
 > ### B.
 >

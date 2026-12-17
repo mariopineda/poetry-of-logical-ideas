@@ -48,7 +48,7 @@ related:
 
 Complete the partially filled $4\times4$ logic grid. Use each of the digits $1,2,3,4$ **exactly once in every row, every column, and every four-cell region outlined with **thick borders****.
 
-![[batch11-four-by-four-logic-grid.svg]]
+![batch11 four by four logic grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch11-four-by-four-logic-grid.svg)
 
 Determine the values of **A** and **B**, then show the complete grid. Explain how you checked the conditions.
 

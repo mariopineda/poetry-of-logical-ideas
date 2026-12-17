@@ -91,7 +91,7 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > - A suitable window is `Xmin=-2`, `Xmax=2`, `Ymin=0`, `Ymax=20`.
 > - The graphs intersect at about $(0.0, 8)$.
 >
-> ![[QOD-532433ADFEA3D4E6237B85B3-A.png]]
+> ![QOD 532433ADFEA3D4E6237B85B3 A](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Exponential%20Functions/QOD-532433ADFEA3D4E6237B85B3-A.png)
 >
 > So the solution is
 >
@@ -117,7 +117,7 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > - A suitable window is `Xmin=-3`, `Xmax=3`, `Ymin=0`, `Ymax=10`.
 > - The graphs intersect at about $(0.0, 1)$.
 >
-> ![[QOD-532433ADFEA3D4E6237B85B3-B.png]]
+> ![QOD 532433ADFEA3D4E6237B85B3 B](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Exponential%20Functions/QOD-532433ADFEA3D4E6237B85B3-B.png)
 >
 > So the solution is
 >
@@ -133,7 +133,7 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > - A suitable window is `Xmin=-3`, `Xmax=3`, `Ymin=0`, `Ymax=18`.
 > - There are **two intersections**, not one.
 >
-> ![[QOD-532433ADFEA3D4E6237B85B3-C.png]]
+> ![QOD 532433ADFEA3D4E6237B85B3 C](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Exponential%20Functions/QOD-532433ADFEA3D4E6237B85B3-C.png)
 >
 > The solutions are approximately
 >
@@ -147,7 +147,7 @@ D. $6^{x-1}=(1/3)^{x+2}$.
 > - A suitable window is `Xmin=-3`, `Xmax=2`, `Ymin=0`, `Ymax=3.5`.
 > - The graphs intersect once, at about $(-0.1, 0.13)$.
 >
-> ![[QOD-532433ADFEA3D4E6237B85B3-D.png]]
+> ![QOD 532433ADFEA3D4E6237B85B3 D](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Exponential%20Functions/QOD-532433ADFEA3D4E6237B85B3-D.png)
 >
 > So the solution is
 >

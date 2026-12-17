@@ -50,7 +50,7 @@ prerequisites:
 
 The graph shows a quartic function $f(x)$ with three distinct $x$-intercepts and the labelled $y$-intercept.
 
-![[diploma-batch05-2016-mc11-quartic.svg]]
+![diploma batch05 2016 mc11 quartic](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc11-quartic.svg)
 
 The graph crosses at the two negative zeros and touches at the positive zero. Determine the **leading coefficient** and write the rule in factored form. Explain the multiplicity of each factor.
 

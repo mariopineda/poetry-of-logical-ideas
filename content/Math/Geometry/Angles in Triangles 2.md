@@ -36,7 +36,7 @@ used_in: []
 
 Determine the degree measure of the angles marked by letters. Explain the reasoning behind the determined angle measures.
 
-![[Images/Legacy/angles-in-triangles.png]]
+![angles in triangles](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/angles-in-triangles.png)
 
 ## Solution
 

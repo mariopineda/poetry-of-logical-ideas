@@ -43,7 +43,7 @@ At every intersection, the cyclist may move only **one block right** or **one bl
 
 Using **Pascal's Triangle**, determine the number of distinct shortest pathways from Home to the Arena that pass through the Library.
 
-![[Pascal Pathway Map Grid 1.png]]
+![Pascal Pathway Map Grid 1](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pascal%20Pathway%20Map%20Grid%201.png)
 
 ## Solution
 
@@ -70,7 +70,7 @@ Using **Pascal's Triangle**, determine the number of distinct shortest pathways 
 > 
 > shortest pathways from the Library to the Arena.
 > 
-> ![[Pascal Pathway Solution Map 1.png]]
+> ![Pascal Pathway Solution Map 1](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pascal%20Pathway%20Solution%20Map%201.png)
 > 
 > Therefore, by the Fundamental Counting Principle,
 > 

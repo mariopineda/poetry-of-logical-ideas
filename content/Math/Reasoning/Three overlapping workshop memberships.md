@@ -58,7 +58,7 @@ Determine how many adults attended woodworking. Explain how you account for peop
 
 **Draw and label a three-set Venn diagram** to justify your result.
 
-![[batch15-workshops-venn-question.svg]]
+![batch15 workshops venn question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch15-workshops-venn-question.svg)
 
 ## Solution
 
@@ -75,7 +75,7 @@ Determine how many adults attended woodworking. Explain how you account for peop
 >
 > Completed Venn diagram:
 >
-> ![[batch15-workshops-venn-solution.svg]]
+> ![batch15 workshops venn solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch15-workshops-venn-solution.svg)
 >
 > Total woodworking is
 >

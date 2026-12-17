@@ -65,7 +65,7 @@ Create two possible logarithmic sketches with the following features. Label the 
 >
 > The following are possible sketches; other valid coefficients or bases are acceptable.
 >
-> ![[QOD-LGF-T4-Q04-Sketch-Solution.png]]
+> ![QOD LGF T4 Q04 Sketch Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T4-Q04-Sketch-Solution.png)
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Predicting logarithmic characteristics from equations|Predicting logarithmic characteristics from equations]]

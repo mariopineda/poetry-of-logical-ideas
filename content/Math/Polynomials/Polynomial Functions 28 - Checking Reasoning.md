@@ -92,7 +92,7 @@ C) Sketch your function from part **B**. Label the $y$-intercept and clearly sho
 >
 > ### C. Sketch of this example
 >
-> ![[Polynomial Functions 28 Solution Graph.png]]
+> ![Polynomial Functions 28 Solution Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2028%20Solution%20Graph.png)
 >
 > The curve passes through $(-1,-4)$, $(0,-3)$, and $(1,-2)$. It has no turning points; the horizontal flattening at $(0,-3)$ is not a turning point because the function continues increasing.
 >

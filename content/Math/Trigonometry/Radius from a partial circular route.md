@@ -48,7 +48,7 @@ related:
 
 An autonomous garden cart is tethered at the outside corner of a rectangular greenhouse. The greenhouse blocks one quadrant of its movement, so the cart traces **three-quarters of a circular path**. Its travelled arc measures $18\pi$ metres.
 
-![[diploma-2016-arc-route-original.svg]]
+![diploma 2016 arc route original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2016-arc-route-original.svg)
 
 Determine the **radius of the complete circle** (the tether length). Explain how the restricted arc changes the circumference calculation.
 

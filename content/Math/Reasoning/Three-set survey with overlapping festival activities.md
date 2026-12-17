@@ -51,7 +51,7 @@ prerequisites:
 
 A community festival surveys $50$ visitors about three activities: painting ($P$), music ($M$), and hiking ($H$). Exactly $4$ tried all three; $12$ tried both painting and music, $9$ both painting and hiking, and $11$ both music and hiking (each pair count includes the four who tried all three). Exactly $10$ tried only hiking, $23$ tried painting in total, and $2$ tried none. Determine the total number who tried music. Draw and label a three-set Venn diagram as part of your working.
 
-![[batch15-festival-venn-question.svg]]
+![batch15 festival venn question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch15-festival-venn-question.svg)
 
 ## Solution
 
@@ -66,7 +66,7 @@ A community festival surveys $50$ visitors about three activities: painting ($P$
 >
 > The completed Venn diagram is:
 >
-> ![[batch15-festival-venn-solution.svg]]
+> ![batch15 festival venn solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch15-festival-venn-solution.svg)
 >
 > Hence the number attending music is
 >

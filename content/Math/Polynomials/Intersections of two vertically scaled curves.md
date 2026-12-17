@@ -50,7 +50,7 @@ related:
 
 The graph below shows a polynomial function $y=f(x)$. A second function is defined by $g(x)=4f(x)$.
 
-![[diploma-batch04-2014-mc1-polynomial.svg]]
+![diploma batch04 2014 mc1 polynomial](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2014-mc1-polynomial.svg)
 
 Determine **every intersection point** of the graphs of $f$ and $g$ from the graph. Explain why there are no other intersections, without requiring a formula for $f$.
 

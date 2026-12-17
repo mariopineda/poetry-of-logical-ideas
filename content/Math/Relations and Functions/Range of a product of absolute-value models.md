@@ -50,7 +50,7 @@ The graphs of two downward-opening absolute-value functions $f$ and $g$ are show
 
 Justify the minimum and the end behaviour without graphing technology.
 
-![[diploma-batch03-2017-mc15-two-absolute-values.svg]]
+![diploma batch03 2017 mc15 two absolute values](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch03-2017-mc15-two-absolute-values.svg)
 
 ## Solution
 

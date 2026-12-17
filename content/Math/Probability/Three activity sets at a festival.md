@@ -54,7 +54,7 @@ At a nature festival, 54 visitors reported participating in archery ($A$), climb
 
 **Complete a three-set Venn diagram** showing each region's count, and use it to determine how many visitors participated in $B$ altogether. Show how the given survey total checks your answer.
 
-![[batch12-three-set-blank-venn.svg]]
+![batch12 three set blank venn](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch12-three-set-blank-venn.svg)
 
 ## Solution
 

@@ -70,7 +70,7 @@ Round non-integer coordinates to the nearest hundredth.
 > -4\le X\le4, \qquad -8\le Y\le10
 > $$
 >
-> ![[Polynomial Functions - Analyzing a Cubic Function 2 Graph.png]]
+> ![Polynomial Functions   Analyzing a Cubic Function 2 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%20-%20Analyzing%20a%20Cubic%20Function%202%20Graph.png)
 >
 > 1. The greatest exponent is $3$. Therefore, the function has **degree 3** and is a **cubic function**.
 >

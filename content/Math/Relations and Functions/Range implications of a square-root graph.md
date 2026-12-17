@@ -48,7 +48,7 @@ prerequisites:
 
 The graph of $y=\sqrt{f(x)}$ is shown, where $f$ is a quadratic function.
 
-![[diploma-batch05-2016-mc12-sqrt-graph.svg]]
+![diploma batch05 2016 mc12 sqrt graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc12-sqrt-graph.svg)
 
 Determine the maximum possible output of $f$. Decide, with justification, whether the point $(3,55)$ could lie on the graph of $y=f(x)$. As an additional check, derive a quadratic rule consistent with the three labelled points of the square-root graph.
 

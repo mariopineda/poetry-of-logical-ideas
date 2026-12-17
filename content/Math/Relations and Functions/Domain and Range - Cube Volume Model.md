@@ -51,7 +51,7 @@ State the contextual domain and range in both **set-builder notation** and **int
 
 > [!example]- Show solution
 >
-> ![[Domain and Range - Cube Volume Model Graph.png]]
+> ![Domain and Range   Cube Volume Model Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Cube%20Volume%20Model%20Graph.png)
 >
 > The edge length must satisfy
 >

@@ -56,7 +56,7 @@ How many diagonals are in a **17-sided polygon**?
 
 Use combinations to derive a formula for the number of diagonals in an arbitrary $n$-sided polygon.
 
-![[Counting - CO-07 - Question.png]]
+![Counting   CO 07   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20CO-07%20-%20Question.png)
 
 ## Solution
 

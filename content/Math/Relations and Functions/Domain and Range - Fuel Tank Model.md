@@ -55,7 +55,7 @@ $$
 >
 > Enter $Y_1=60.5-0.072X$ into the graphing calculator. Only the portion of the graph in the first quadrant represents the situation.
 >
-> ![[Domain and Range - Fuel Tank Model Graph.png]]
+> ![Domain and Range   Fuel Tank Model Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Fuel%20Tank%20Model%20Graph.png)
 >
 > ### 2. Fuel remaining after $165$ km
 >

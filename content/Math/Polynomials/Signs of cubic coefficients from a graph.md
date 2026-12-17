@@ -52,7 +52,7 @@ The supplied graph represents a cubic function of the form
 
 $$f(x)=ax^3+bx^2+cx+d.$$
 
-![[batch12-cubic-coefficient-signs.svg]]
+![batch12 cubic coefficient signs](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch12-cubic-coefficient-signs.svg)
 
 Using **only the graph**, determine whether $a$ is positive or negative and whether $d$ is positive or negative. Justify each conclusion using the end behaviour and the vertical intercept.
 

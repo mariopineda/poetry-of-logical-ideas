@@ -97,7 +97,7 @@ b. What is the y-coordinate?
 >
 > ### 3. Plot of the relation
 >
-> ![[representing-relations-1-solution-graph.png]]
+> ![representing relations 1 solution graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/representing-relations-1-solution-graph.png)
 >
 > The plotted points are:
 >

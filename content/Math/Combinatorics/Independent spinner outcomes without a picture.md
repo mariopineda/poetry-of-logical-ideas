@@ -49,7 +49,7 @@ related:
 
 Two spinners are divided into **equal-sized sectors** and are spun independently once each. The sectors are shown below.
 
-![[batch11-independent-spinners.svg]]
+![batch11 independent spinners](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch11-independent-spinners.svg)
 
 Find the probability that **Spinner A** lands on a letter from the word **RAIN** and **Spinner B** lands on a prime number. Show the favourable outcomes on each spinner and explain why the probabilities may be multiplied.
 

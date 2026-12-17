@@ -52,7 +52,7 @@ prerequisites:
 
 Eight volunteers, including two coordinators, are each assigned one position along a row of eight stations. The coordinators must occupy the two end positions. How many distinct arrangements are possible? Justify the counting method.
 
-![[batch13-eight-stations.svg]]
+![batch13 eight stations](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch13-eight-stations.svg)
 
 ## Solution
 

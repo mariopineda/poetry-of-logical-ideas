@@ -49,13 +49,13 @@ used_in: []
 >
 > The scuba diver's rate of change in depth (dependent variable) as a function of time (independent variable) is given by the slope of the linear relation, $m=\frac{\displaystyle 50-20}{\displaystyle 25-12} = \frac{\displaystyle 30}{\displaystyle 13} \approx 2.3$ metres/second.
 >
-> ![[Images/Legacy/rateofchange1.png]]
+> ![rateofchange1](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/rateofchange1.png)
 >
 > ### B.
 >
 > The rate of change of the temperature (dependent variable) as a function of time (independent variable) is given by the slope of the linear relation, $m=\frac{\mbox{rise}}{\mbox{run}} = \frac{\displaystyle 25}{\displaystyle 6} \approx 4.2 ^\circ$C/minute.
 >
-> ![[Images/Legacy/rateofchange2.png]]
+> ![rateofchange2](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/rateofchange2.png)
 >
 
 > [!abstract] Review First

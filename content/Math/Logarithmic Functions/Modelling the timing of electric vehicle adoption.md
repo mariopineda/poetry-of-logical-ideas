@@ -74,7 +74,7 @@ A municipality follows the growth of electric vehicle registrations after introd
 >
 > (a) Plot the eight ordered pairs $(n,t)$.
 >
-> ![[QOD-LGF-T5-Q04-Scatter-Solution.png]]
+> ![QOD LGF T5 Q04 Scatter Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T5-Q04-Scatter-Solution.png)
 >
 > (b) Regression gives $a\approx-3.529470$ and $b\approx9.944897$, so $\boxed{t=-3.529+9.945\ln n}$.
 >

@@ -49,7 +49,7 @@ E. $y=6(1.15)^x$
 
 F. $y=4^x$.
 
-![[EF_T1_Q09.png]]
+![EF T1 Q09](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T1_Q09.png)
 
 > [!abstract] Review First
 > _No linked questions yet._

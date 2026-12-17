@@ -45,7 +45,7 @@ A park maintenance supervisor uses a coordinate map to plan a route from $A$ to 
 
 $$A(-3,-2),\quad B(3,-2),\quad C(3,4),\quad D(-1,7)$$
 
-![[Slope - Mapping a Park Maintenance Route - Diagram.png]]
+![Slope   Mapping a Park Maintenance Route   Diagram](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Mapping%20a%20Park%20Maintenance%20Route%20-%20Diagram.png)
 
 **a)** Determine the slope of each route segment.
 

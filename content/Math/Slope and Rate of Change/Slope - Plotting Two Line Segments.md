@@ -48,11 +48,11 @@ used_in: []
 
 **A.** $A(-4,3)$ and $B(2,-1)$
 
-![[Slope - Plot Segment AB Grid.svg]]
+![Slope   Plot Segment AB Grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Plot%20Segment%20AB%20Grid.svg)
 
 **B.** $C(-3,-4)$ and $D(1,4)$
 
-![[Slope - Plot Segment CD Grid.svg]]
+![Slope   Plot Segment CD Grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Plot%20Segment%20CD%20Grid.svg)
 
 For **each** segment, determine its signed rise, run, and slope to the nearest tenth. State whether it rises or falls when moving from left to right.
 

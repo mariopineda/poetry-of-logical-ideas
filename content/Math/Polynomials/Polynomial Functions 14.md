@@ -42,7 +42,7 @@ used_in:
 
 The graph below shows the monthly profit of a small business.
 
-![[Polynomial Functions 14 Graph.png]]
+![Polynomial Functions 14 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2014%20Graph.png)
 
 Here, $x$ is the number of **hundreds of products sold** and $P(x)$ is the profit in **thousands of dollars**.
 

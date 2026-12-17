@@ -46,7 +46,7 @@ r(x)&=ax^4+bx^3+cx^2+dx+1,\quad a>0
 \end{aligned}
 $$
 
-![[Polynomial Functions - Matching Equations and Graphs 2 Graphs.png]]
+![Polynomial Functions   Matching Equations and Graphs 2 Graphs](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%20-%20Matching%20Equations%20and%20Graphs%202%20Graphs.png)
 
 1. Record the six matches.
 2. For each function, state its **degree** and whether its leading coefficient is **positive or negative**.

@@ -45,7 +45,7 @@ An automated warehouse uses horizontal conveyors, vertical lifts and inclined co
 
 $$A(-6,1),\quad B(0,1),\quad C(0,5),\quad D(8,7)$$
 
-![[Slope - Warehouse Package Transfer System - Diagram.png]]
+![Slope   Warehouse Package Transfer System   Diagram](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Warehouse%20Package%20Transfer%20System%20-%20Diagram.png)
 
 **a)** Determine the slope of each section of the package’s journey.
 

@@ -51,7 +51,7 @@ prerequisites:
 
 A community centre surveyed $36$ members about whether they attend the ceramics club ($C$) and the photography club ($P$). The partially completed Venn diagram shows the numbers attending only ceramics, both clubs, and only photography.
 
-![[batch10-two-club-venn.svg]]
+![batch10 two club venn](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch10-two-club-venn.svg)
 
 Determine **which statements are true**, and explain why the others are false:
 

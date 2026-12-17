@@ -47,7 +47,7 @@ related:
 
 A small maintenance vehicle travels along the circular edge of a landscaped plaza of radius $18\,\mathrm{m}$. It travels $14\,\mathrm{m}$ along the arc, as shown in the schematic.
 
-![[diploma-batch02-central-angle.svg]]
+![diploma batch02 central angle](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch02-central-angle.svg)
 
 Determine the **central angle** swept out (a) exactly in radians and (b) to the nearest degree. Explain the relationship used.
 

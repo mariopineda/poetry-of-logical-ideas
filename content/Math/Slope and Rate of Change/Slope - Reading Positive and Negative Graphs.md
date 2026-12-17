@@ -48,11 +48,11 @@ The four graphs below show line segments on a coordinate grid.
 
 | Graph A | Graph B |
 |:---:|:---:|
-| ![[Slope - Reading Graph A.svg]] | ![[Slope - Reading Graph B.svg]] |
+| ![Slope   Reading Graph A](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Reading%20Graph%20A.svg) | ![Slope   Reading Graph B](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Reading%20Graph%20B.svg) |
 
 | Graph C | Graph D |
 |:---:|:---:|
-| ![[Slope - Reading Graph C.svg]] | ![[Slope - Reading Graph D.svg]] |
+| ![Slope   Reading Graph C](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Reading%20Graph%20C.svg) | ![Slope   Reading Graph D](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Reading%20Graph%20D.svg) |
 
 For **each graph**:
 

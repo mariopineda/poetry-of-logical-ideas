@@ -42,7 +42,7 @@ Using only the Sine Law, solve $\triangle ABC$ where $\angle BAC = 70^{\circ}$, 
 
 > [!example]- Show solution
 >
-> ![[Images/Legacy/solving-oblique-triangles-using-the-sine-law.png]]
+> ![solving oblique triangles using the sine law](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/solving-oblique-triangles-using-the-sine-law.png)
 >
 > One possible way of solving $\triangle ABC$.
 >

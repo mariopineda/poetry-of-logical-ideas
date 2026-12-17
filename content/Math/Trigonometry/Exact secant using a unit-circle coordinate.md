@@ -51,7 +51,7 @@ related:
 
 A point $P(k,\tfrac5{13})$ lies on the terminal arm of a standard-position angle $\theta$ on the **unit circle**, as shown.
 
-![[diploma-batch05-2016-mc17-unit-circle.svg]]
+![diploma batch05 2016 mc17 unit circle](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc17-unit-circle.svg)
 
 Determine $k$ and the exact value of $\sec\theta$. Explain how the quadrant determines the sign.
 

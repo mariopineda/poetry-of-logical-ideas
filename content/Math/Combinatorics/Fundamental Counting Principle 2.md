@@ -40,7 +40,7 @@ used_in: []
 
 How many ways are there of getting from A to C, passing through each point at most once?
 
-![[Pathways.png]]
+![Pathways](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Pathways.png)
 
 ## Solution
 

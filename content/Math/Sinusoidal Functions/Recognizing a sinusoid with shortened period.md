@@ -47,7 +47,7 @@ used_in: []
 
 Two signals are modelled by $f(x)=\sin(x-\pi/3)+1$ and $g(x)=\sin(3(x-\pi/3))+1$. Use the accompanying graph to identify which parameter changes from $f$ to $g$. Determine both periods and state which properties remain unchanged.
 
-![[diploma-2017-new-sinusoid-frequency.svg]]
+![diploma 2017 new sinusoid frequency](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2017-new-sinusoid-frequency.svg)
 
 ## Solution
 

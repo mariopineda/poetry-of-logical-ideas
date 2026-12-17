@@ -45,7 +45,7 @@ At every intersection, the cyclist may move only **one block right** or **one bl
 
 Using **permutations and factorial notation**, determine the number of distinct shortest pathways from Home to the Arena that pass through the Library.
 
-![[Pathway Map Grid 1.png]]
+![Pathway Map Grid 1](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pathway%20Map%20Grid%201.png)
 
 ## Solution
 

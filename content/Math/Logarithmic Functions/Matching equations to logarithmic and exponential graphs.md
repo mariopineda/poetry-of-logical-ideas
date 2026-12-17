@@ -50,7 +50,7 @@ Without using technology, match each equation to one of the four graphs. Justify
 3. $y=4^x$
 4. $y=3(0.6)^x$
 
-![[QOD-LGF-T4-Q05-Matching.png]]
+![QOD LGF T4 Q05 Matching](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T4-Q05-Matching.png)
 
 ## Hint
 

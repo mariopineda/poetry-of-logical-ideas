@@ -49,7 +49,7 @@ related:
 
 The diagram is a $4\times4$ logic grid. Each row and column must contain the digits $1,2,3,4$ exactly once. Each **irregular four-cell region** enclosed by thick borders must also contain those digits exactly once.
 
-![[batch12-irregular-region-logic-grid.svg]]
+![batch12 irregular region logic grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch12-irregular-region-logic-grid.svg)
 
 Fill the entire grid, determine the values of **X** and **Y**, and show how the row, column, and irregular-region restrictions establish a unique solution.
 

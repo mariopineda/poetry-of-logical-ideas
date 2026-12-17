@@ -43,7 +43,7 @@ A smart-lock prototype has a **3-by-4 grid of 12 positions**. Each position may 
 
 How many different settings are possible? Explain what the exponent represents.
 
-![[Counting - MR-12 - Question.png]]
+![Counting   MR 12   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20MR-12%20-%20Question.png)
 
 ## Solution
 

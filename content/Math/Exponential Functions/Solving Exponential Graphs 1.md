@@ -40,7 +40,7 @@ used_in: []
 
 For each graph, estimate the $x$-value at $y=5$ and $y=12$. Show horizontal reading lines and report answers to one decimal place.
 
-![[EF_T3_Q01.png]]
+![EF T3 Q01](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T3_Q01.png)
 
 > [!abstract] Review First
 > _No linked questions yet._

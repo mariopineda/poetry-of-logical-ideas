@@ -49,7 +49,7 @@ prerequisites:
 
 An inspection robot travels at constant speed around a circular track of radius $120$ m. The lowest point of the track is $15$ m above a **horizontal reference line**. A sensor records the robot's **perpendicular distance above that line**. The robot completes five laps in $30$ minutes.
 
-![[diploma-batch06-2016-mc21-robot-track.svg]]
+![diploma batch06 2016 mc21 robot track](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch06-2016-mc21-robot-track.svg)
 
 The sensor measurement is modelled by $s(t)=a\cos[b(t-c)]+d$. Determine the positive angular frequency $b$ and the midline height $d$. Justify both values using the geometry and time information.
 

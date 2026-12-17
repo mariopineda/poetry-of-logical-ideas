@@ -72,7 +72,7 @@ Retreating mountain ice in Norway can expose archaeological material that was pr
 >
 > (a) The fit gives $a\approx38086.355023$, $b\approx-8269.946161$, so $\boxed{t=38086.36-8269.95\ln P}$.
 >
-> ![[QOD-LGF-T5-Q02-Scatter-Solution.png]]
+> ![QOD LGF T5 Q02 Scatter Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T5-Q02-Scatter-Solution.png)
 >
 > (b) $t=a+b\ln91.5\approx\boxed{736\text{ years}}$. This is extrapolation beyond the supplied reference percentages.
 >

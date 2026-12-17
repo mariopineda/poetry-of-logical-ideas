@@ -46,7 +46,7 @@ used_in: []
 
 Two points $Q(4,\frac23)$ and $P(k,\frac53)$ lie on the logarithmic curve $y=\log_b x$, where $b>1$. Determine the base $b$ and the coordinate $k$. Use the accompanying graph to verify that your answer is reasonable.
 
-![[batch14-log-coordinate-reference.svg]]
+![batch14 log coordinate reference](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch14-log-coordinate-reference.svg)
 
 ## Solution
 

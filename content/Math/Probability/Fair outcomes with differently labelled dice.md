@@ -52,7 +52,7 @@ prerequisites:
 
 Two fair six-sided dice have nonstandard labels. Die A has faces $1,1,2,2,3,4$ and Die B has faces $1,2,2,3,4,5$. The dice are rolled independently. The sum of their face values is used to determine the winner.
 
-![[batch12-two-dice-sum-grid.svg]]
+![batch12 two dice sum grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch12-two-dice-sum-grid.svg)
 
 An initial rule gives Player A the win when the sum is **at most 5**, and Player B the win otherwise.
 

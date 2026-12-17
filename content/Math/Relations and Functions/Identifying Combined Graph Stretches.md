@@ -52,7 +52,7 @@ prerequisites:
 
 The blue graph $y=f(x)$ is transformed into the orange graph $y=g(x)$, shown below.
 
-![[diploma-30-1-transformations-original.svg]]
+![diploma 30 1 transformations original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-30-1-transformations-original.svg)
 
 Determine an equation for $g(x)$ in terms of $f(x)$ and justify it using corresponding coordinates.
 

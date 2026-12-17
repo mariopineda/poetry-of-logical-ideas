@@ -93,7 +93,7 @@ Use a graphing calculator.
 >
 > The scatter plot with the linear regression line superimposed is shown below.
 >
-> ![[Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions Graph.png]]
+> ![Polynomial Functions   Linear Regression 1   Alberta GHG Emissions Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%20-%20Linear%20Regression%201%20-%20Alberta%20GHG%20Emissions%20Graph.png)
 >
 > ### b. Estimate the value in 2020
 >

@@ -47,7 +47,7 @@ related:
 
 The universal set is $U=\{1,2,3,4,5,6,7,8\}$. Choose two **nonempty disjoint subsets** $A$ and $B$ and draw a labelled Venn diagram of your choice in the rectangle below. Place every member of $U$ in its appropriate region.
 
-![[diploma-batch07-2013-mc13-blank-universe.svg]]
+![diploma batch07 2013 mc13 blank universe](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch07-2013-mc13-blank-universe.svg)
 
 Write $A\cap B$ and justify how your drawing represents the intersection.
 

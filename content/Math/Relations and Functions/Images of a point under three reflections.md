@@ -51,7 +51,7 @@ related:
 
 A marked point $P(-4,7)$ lies on a graph, as shown.
 
-![[diploma-batch06-2016-nr2-original-point.svg]]
+![diploma batch06 2016 nr2 original point](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch06-2016-nr2-original-point.svg)
 
 Determine the image of $P$ after each of these **separate, non-cumulative** transformations:
 

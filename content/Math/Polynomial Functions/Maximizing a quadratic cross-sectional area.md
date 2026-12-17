@@ -49,7 +49,7 @@ related:
 
 A metalworker folds up both long edges of a sheet of metal that is **36 cm wide** to make an open rectangular rain channel. Each upright side has height $x$ cm, leaving a horizontal bottom width of $36-2x$ cm.
 
-![[diploma-batch08-2013-nr12-gutter.svg]]
+![diploma batch08 2013 nr12 gutter](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch08-2013-nr12-gutter.svg)
 
 The channel's cross-sectional area is $A(x)=x(36-2x)$. Determine the side height that **maximizes** its area, and find that maximum area. State the physical domain.
 

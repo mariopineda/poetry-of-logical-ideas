@@ -51,7 +51,7 @@ related:
 
 A transport survey recorded $100$ commuters, classified by whether they travel by bicycle ($B$) or walk to work ($W$). The Venn diagram shows how many commuters fall into each category.
 
-![[diploma-batch07-2013-mc16-commuter-venn.svg]]
+![diploma batch07 2013 mc16 commuter venn](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch07-2013-mc16-commuter-venn.svg)
 
 Determine the **odds in favour** of selecting a bicycle commuter at random. Give the odds as a ratio of whole numbers in lowest terms, explaining how the Venn diagram supplies both parts of the ratio.
 

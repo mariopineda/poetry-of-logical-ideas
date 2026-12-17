@@ -50,7 +50,7 @@ prerequisites:
 
 On a rectangular board with **four columns and three rows**, a robot begins at the top-left corner and must reach the bottom-right corner. It may move only right or down, one grid edge at a time. Determine the number of possible routes and show the combinatorial method.
 
-![[diploma-apr2019-grid.svg]]
+![diploma apr2019 grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-apr2019-grid.svg)
 
 ## Solution
 

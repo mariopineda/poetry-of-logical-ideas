@@ -51,7 +51,7 @@ prerequisites:
 
 A survey of visitors records interest in **wildlife**, **landscape**, and **portrait** photography. The eight mutually exclusive Venn regions are numbered in the accompanying diagram.
 
-![[diploma-apr2019-venn.svg]]
+![diploma apr2019 venn](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-apr2019-venn.svg)
 
 Identify the numbered region representing each group:
 

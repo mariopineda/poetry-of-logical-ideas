@@ -52,7 +52,7 @@ $$P(x)=x^3-6x^2+32$$
 
 has $(x+2)$ as a factor. Its graph, shown below, crosses the $x$-axis at one negative zero and **touches** the axis at another positive zero.
 
-![[diploma-batch04-2017-nr5-repeated-zero.svg]]
+![diploma batch04 2017 nr5 repeated zero](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2017-nr5-repeated-zero.svg)
 
 Using both the factor information and the graph, factor $P(x)$ completely and determine the positive zero, explaining its multiplicity.
 

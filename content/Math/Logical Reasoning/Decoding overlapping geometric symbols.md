@@ -46,7 +46,7 @@ used_in: []
 
 An exhibition labels arrangements of shapes using three-letter codes. The five labelled examples are shown below.
 
-![[diploma-batch08-2016-mc2-shape-code-evidence.svg]]
+![diploma batch08 2016 mc2 shape code evidence](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch08-2016-mc2-shape-code-evidence.svg)
 
 Determine **which letter** means that the shapes **overlap**. Give a comparison that isolates this characteristic from the shape type and the number of shapes.
 

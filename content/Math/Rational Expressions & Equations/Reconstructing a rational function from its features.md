@@ -50,7 +50,7 @@ The graph of a rational function $R$ is shown below. Its dashed lines are asympt
 
 Explain how each visible feature determines a factor or restriction.
 
-![[diploma-batch03-2017-mc13-rational-hole.svg]]
+![diploma batch03 2017 mc13 rational hole](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch03-2017-mc13-rational-hole.svg)
 
 ## Solution
 

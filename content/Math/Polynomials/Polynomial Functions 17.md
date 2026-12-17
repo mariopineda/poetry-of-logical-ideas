@@ -41,7 +41,7 @@ used_in: []
 
 A farmer is building a rectangular pen using **40 m** of fencing. The graph below shows the area of the pen, $A(x)$, as a function of its width, $x$.
 
-![[Polynomial Functions 17 Graph.png]]
+![Polynomial Functions 17 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2017%20Graph.png)
 
 1. What width gives the **maximum area**, and what is that maximum area?
 2. For what widths is the area **at least $75\text{ m}^2$**?

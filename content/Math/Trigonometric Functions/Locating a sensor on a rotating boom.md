@@ -48,7 +48,7 @@ related:
 
 A rotating equipment boom is $80\text{ cm}$ long and sweeps through $120^\circ$. A sensor mounted partway along the boom traces an arc of length $100\text{ cm}$. Determine the distance from the sensor to the **tip** of the boom, to the nearest tenth of a centimetre. Use the accompanying diagram.
 
-![[diploma-2017-new-boom-sensor.svg]]
+![diploma 2017 new boom sensor](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2017-new-boom-sensor.svg)
 
 ## Solution
 

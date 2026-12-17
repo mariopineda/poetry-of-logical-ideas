@@ -50,7 +50,7 @@ prerequisites:
 
 The Venn diagram shows a community centre's participants. $W$ means using the workshop, $M$ means using the music room, and $F$ means using the fitness space. The numbers count people in each **mutually exclusive** region.
 
-![[diploma-batch07-2013-mc10-venn-regions.svg]]
+![diploma batch07 2013 mc10 venn regions](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch07-2013-mc10-venn-regions.svg)
 
 How many people use the workshop **or** the music room (or both)? Determine $n(W\cup M)$ and explain which diagram regions belong in the union.
 

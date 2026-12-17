@@ -45,7 +45,7 @@ used_in: []
 
 Six partial graphs are shown below. Identify the graphs that are consistent with a logarithmic function of the form $y=a\log_b x$, with $a\ne0$ and $b>1$. Explain how you distinguish them from exponential, quadratic and cubic curves.
 
-![[QOD-LGF-T4-Q02-Classification.png]]
+![QOD LGF T4 Q02 Classification](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T4-Q02-Classification.png)
 
 ## Hint
 

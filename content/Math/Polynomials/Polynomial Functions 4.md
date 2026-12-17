@@ -36,7 +36,7 @@ used_in: []
 
 Use the chart below to summarize how the sign pf the leading coefficient and degree can be used to determine the end behavior of a polynomial function.
 
-![[Polynomial Functions 4.png .png]]
+![Polynomial Functions 4.png ](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%204.png%20.png)
 
 ## Solution
 

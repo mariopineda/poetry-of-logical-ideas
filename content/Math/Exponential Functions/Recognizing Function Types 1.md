@@ -37,7 +37,7 @@ used_in: []
 
 The six graphs in the figure represent linear, quadratic, cubic, or exponential functions. Identify the function family of each graph and explain which features distinguish exponential functions from polynomial functions.
 
-![[EF_T1_Q01.png]]
+![EF T1 Q01](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T1_Q01.png)
 
 > [!abstract] Review First
 > _No linked questions yet._

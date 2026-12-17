@@ -47,7 +47,7 @@ used_in: []
 >
 > ### A.
 >
-> ![[Images/Legacy/solvingtriangles.png]]
+> ![solvingtriangles](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/solvingtriangles.png)
 >
 > ### B.
 >

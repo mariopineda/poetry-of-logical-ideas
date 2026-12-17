@@ -44,7 +44,7 @@ used_in: []
 
 Thirteen distinct points are marked on a circle. How many different straight **chords** can be drawn if every chord connects two distinct marked points? Explain why order does not matter.
 
-![[Counting - CO-11 - Question.png]]
+![Counting   CO 11   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20CO-11%20-%20Question.png)
 
 ## Solution
 

@@ -52,7 +52,7 @@ State the contextual domain and range in both **set notation** and **interval no
 
 > [!example]- Show solution
 >
-> ![[Domain and Range - Free-Fall Speed Model Graph.png]]
+> ![Domain and Range   Free Fall Speed Model Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Free-Fall%20Speed%20Model%20Graph.png)
 >
 > The object begins its fall when $h=0$ and can fall a maximum of $100$ m before reaching the ground. Therefore,
 >

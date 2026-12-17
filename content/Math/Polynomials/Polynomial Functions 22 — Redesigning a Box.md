@@ -74,7 +74,7 @@ Use your graphing calculator as needed.
 >
 > ### 2. Sketch
 >
-> ![[Polynomial Functions 22 Solution Graph.png]]
+> ![Polynomial Functions 22 Solution Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2022%20Solution%20Graph.png)
 >
 > Useful points include
 >

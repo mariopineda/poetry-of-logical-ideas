@@ -43,7 +43,7 @@ used_in: []
 
 **A. Roof pitch.** The roof shown is symmetrical. Its total horizontal width is $12\text{ m}$ and its vertical rise from the eaves to the ridge is $2.4\text{ m}$.
 
-![[Slope - Symmetrical Roof Profile.svg]]
+![Slope   Symmetrical Roof Profile](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Symmetrical%20Roof%20Profile.svg)
 
 Determine the slope of the **left side**, moving from eave to ridge, to the nearest tenth. Show how you determine the run.
 

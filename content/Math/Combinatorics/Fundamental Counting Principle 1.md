@@ -37,7 +37,7 @@ used_in: []
 
 Harry Potter is a series of seven fantasy novels published between 1997-2007 by British author J.K. Rowling. The books follow the adventures of young wizard Harry Potter and his best friends Ron Weasley and Hermione Granger. Each book corresponds to one year the trio attends Hogwarts School of Witchcraft and Wizardry.
 
-![[Harry Potter.jpg]]
+![Harry Potter](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Harry%20Potter.jpg)
 
 a) How many ways are there of arranging the Harry Potter books side by side on a shelf?
 

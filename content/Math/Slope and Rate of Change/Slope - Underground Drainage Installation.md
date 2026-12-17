@@ -49,7 +49,7 @@ $$A(-8,1.20),\quad B(12,0.70)$$
 
 The pipe must extend to point $C$, at a horizontal coordinate of $28$ m, while maintaining its existing slope. An apprentice proposes $C(28,0.35)$.
 
-![[Slope - Underground Drainage Installation - Diagram.png]]
+![Slope   Underground Drainage Installation   Diagram](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Underground%20Drainage%20Installation%20-%20Diagram.png)
 
 **a)** Calculate the slope of the existing pipe.
 

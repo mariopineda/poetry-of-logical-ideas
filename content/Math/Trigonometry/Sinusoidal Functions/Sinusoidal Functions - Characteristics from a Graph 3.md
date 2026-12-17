@@ -38,7 +38,7 @@ used_in:
 
 The graph below represents a sinusoidal function.
 
-![[Sinusoidal Functions - Characteristics from a Graph 3 Graph.png]]
+![Sinusoidal Functions   Characteristics from a Graph 3 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Trigonometry/Sinusoidal%20Functions/Sinusoidal%20Functions%20-%20Characteristics%20from%20a%20Graph%203%20Graph.png)
 
 Use the graph to determine:
 

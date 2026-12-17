@@ -47,7 +47,7 @@ prerequisites:
 
 The diagram shows two **quadratic functions**, $f$ and $g$, both defined for $-3\le x\le1$. Use information read from the graphs rather than assuming a formula.
 
-![[diploma-2019-wr1-two-quadratics-original.svg]]
+![diploma 2019 wr1 two quadratics original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2019-wr1-two-quadratics-original.svg)
 
 Define $j(x)=(f\circ g)(x)$, $k(x)=\dfrac{f(x)}{g(x)}$, and $h(x)=g(x)-f(x)$.
 
@@ -71,7 +71,7 @@ Define $j(x)=(f\circ g)(x)$, $k(x)=\dfrac{f(x)}{g(x)}$, and $h(x)=g(x)-f(x)$.
 >
 > The vertex of $h$ occurs at $x=-\frac6{2(2)}=-\frac32$, with value $h(-\frac32)=-\frac{11}{2}$. The $y$-intercept is $\boxed{(0,-1)}$ and the domain is $\boxed{[-3,1]}$. Show **closed endpoints** and the vertex on the sketch.
 >
-> ![[diploma-2019-wr1-difference-solution.svg]]
+> ![diploma 2019 wr1 difference solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2019-wr1-difference-solution.svg)
 
 > [!abstract] Review First
 > - [[Math/Relations and Functions/Evaluating a composite function inside a sum|Evaluating a composite function inside a sum]]

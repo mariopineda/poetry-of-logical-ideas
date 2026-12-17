@@ -46,7 +46,7 @@ A visitor walks from the **northwest corner** A of a rectangular street grid to 
 
 How many shortest routes are possible? Use factorial notation for repeated steps.
 
-![[Counting - MR-18 - Question.png]]
+![Counting   MR 18   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20MR-18%20-%20Question.png)
 
 ## Solution
 

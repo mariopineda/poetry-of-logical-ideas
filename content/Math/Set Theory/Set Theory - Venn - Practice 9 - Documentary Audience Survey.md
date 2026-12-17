@@ -48,7 +48,7 @@ Fifty people answer whether they like **wildlife documentaries (W)** and **histo
 - 9 like neither.
 
 ### A. Draw a Venn diagram.
-![[Counting - SV-09 - Question.png]]
+![Counting   SV 09   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-09%20-%20Question.png)
 ### B. Determine how many like (i) both genres, (ii) wildlife in total, and (iii) history in total.
 
 ## Solution
@@ -61,7 +61,7 @@ Fifty people answer whether they like **wildlife documentaries (W)** and **histo
 >
 > $$50-21-14-9=\boxed{6}.$$
 >
-> ![[Counting - SV-09 - Solution.png]]
+> ![Counting   SV 09   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-09%20-%20Solution.png)
 >
 > ### B.
 >

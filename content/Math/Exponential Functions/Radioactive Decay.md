@@ -120,7 +120,7 @@ Use unrounded values in subsequent calculations.
 > 3. Press `GRAPH`, then `2nd` → `TRACE` → `5:intersect`.
 > 4. Select the first curve and press `ENTER`; select the second curve and press `ENTER`. Move near the intersection and press `ENTER` again to confirm the guess.
 >
-> ![[Radioactive_Decay_Threshold_Intersection.svg]]
+> ![Radioactive Decay Threshold Intersection](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Radioactive_Decay_Threshold_Intersection.svg)
 >
 > The intersection is approximately $(107.5489,100)$. At this point the activity concentration is exactly 100 Bq/kg. To the right of the intersection the decay curve lies below the threshold, so $t>107.5489$ approximately.
 >

@@ -48,7 +48,7 @@ used_in: []
 
 An electronic accessibility display has **eight distinct dot locations**, shown below. A dot pattern is determined only by which locations are turned on; the order in which they are activated does not matter.
 
-![[diploma-batch08-2013-nr11-dot-template.svg]]
+![diploma batch08 2013 nr11 dot template](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch08-2013-nr11-dot-template.svg)
 
 How many different patterns have **exactly five** of the eight dots on? Justify why combinations, rather than permutations, are appropriate.
 

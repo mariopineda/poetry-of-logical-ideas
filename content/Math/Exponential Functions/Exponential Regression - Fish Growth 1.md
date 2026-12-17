@@ -83,7 +83,7 @@ D. Find length for $M=650$ g; explain how you read each estimate.
 > 
 > **Fitted scatter plot and exponential regression curve:**
 > 
-> ![[EF_Reg_T4_Q02.png]]
+> ![EF Reg T4 Q02](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_Reg_T4_Q02.png)
 > 
 > **Interpreting the regression equation:** The calculator fits $y=ab^x$. For this data, using additional digits before rounding,
 > 

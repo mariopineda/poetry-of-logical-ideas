@@ -47,7 +47,7 @@ used_in: []
 
 The functions $f$ and $g$ are defined by the **closed line segments** shown below.
 
-![[diploma-batch05-2016-mc15-line-segments.svg]]
+![diploma batch05 2016 mc15 line segments](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc15-line-segments.svg)
 
 For $h(x)=f(x)-g(x)$, determine the domain and range of $h$. Explain how the slopes and endpoint values can be found from the two graphs.
 

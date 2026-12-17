@@ -38,7 +38,7 @@ used_in:
 
 The graph below shows the volume of water in a tank over time.
 
-![[Polynomial Functions 12 Graph.png]]
+![Polynomial Functions 12 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2012%20Graph.png)
 
 1. How much water is in the tank after **5 minutes**?
 2. After how many minutes is the tank empty?

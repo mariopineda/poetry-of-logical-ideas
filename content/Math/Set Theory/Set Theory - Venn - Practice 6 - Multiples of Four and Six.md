@@ -45,7 +45,7 @@ $$A=\{\text{multiples of 4}\},\qquad B=\{\text{multiples of 6}\}.$$
 ### A. Determine the elements in $A\cap B$.
 ### B. Find the elements in A-only and B-only.
 ### C. Draw a Venn diagram with the **number of elements** in each region, including neither.
-![[Counting - SV-06 - Question.png]]
+![Counting   SV 06   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-06%20-%20Question.png)
 
 ## Solution
 
@@ -64,7 +64,7 @@ $$A=\{\text{multiples of 4}\},\qquad B=\{\text{multiples of 6}\}.$$
 >
 > ### C.
 >
-> ![[Counting - SV-06 - Solution.png]]
+> ![Counting   SV 06   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SV-06%20-%20Solution.png)
 >
 > A-only 6, both 3, B-only 3. The union contains 12 numbers, so **neither** contains $36-12=\boxed{24}$. The counts sum to 36.
 

@@ -65,7 +65,7 @@ Use your graphing calculator as needed.
 >
 > ### 1. Sketch
 >
-> ![[Polynomial Functions 20 Solution Graph.png]]
+> ![Polynomial Functions 20 Solution Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2020%20Solution%20Graph.png)
 >
 > Important points include
 >

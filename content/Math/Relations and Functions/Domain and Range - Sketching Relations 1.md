@@ -51,7 +51,7 @@ Use arrows to show where a relation continues indefinitely and open or closed en
 >
 > Answers will vary. The graphs below show one possible relation for each domain and range.
 >
-> ![[Domain and Range - Sketching Relations 1 Graph.png]]
+> ![Domain and Range   Sketching Relations 1 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Sketching%20Relations%201%20Graph.png)
 >
 > 1. The line $y=x$ has domain $(-\infty,\infty)$ and range $(-\infty,\infty)$.
 > 2. The ray $y=x$, restricted to $x\ge0$, has domain $[0,\infty)$ and range $[0,\infty)$.

@@ -54,7 +54,7 @@ The graph shows a downward-opening parabola $y=f(x)$. Let $g(x)=\sqrt{f(x)}$. Wi
 
 Use the given graph and explain why every conclusion follows.
 
-![[diploma-batch03-2017-mc12-parabola.svg]]
+![diploma batch03 2017 mc12 parabola](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch03-2017-mc12-parabola.svg)
 
 ## Solution
 

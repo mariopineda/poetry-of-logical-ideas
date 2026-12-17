@@ -54,7 +54,7 @@ A community centre surveys residents who speak Italian ($I$), Polish ($P$), or b
 
 Complete the three regions of the blank Venn diagram and find the total number surveyed.
 
-![[diploma-batch08-2016-mc6-blank-two-language-venn.svg]]
+![diploma batch08 2016 mc6 blank two language venn](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch08-2016-mc6-blank-two-language-venn.svg)
 
 Explain why placing 52 in the Polish-only region would be incorrect.
 

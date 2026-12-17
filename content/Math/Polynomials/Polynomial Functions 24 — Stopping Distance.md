@@ -75,7 +75,7 @@ Use your graphing calculator. Use the calculator's stored regression equation fo
 >
 > ### 2. Sketch
 >
-> ![[Polynomial Functions 24 Solution Graph.png]]
+> ![Polynomial Functions 24 Solution Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2024%20Solution%20Graph.png)
 >
 > ### 3. Stopping distance at 45 km/h
 >

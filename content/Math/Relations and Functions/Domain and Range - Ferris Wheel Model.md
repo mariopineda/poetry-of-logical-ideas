@@ -53,7 +53,7 @@ State the domain and range for **two complete rotations** in both **set-builder 
 > 2(3)=6\text{ minutes}.
 > $$
 >
-> ![[Domain and Range - Ferris Wheel Model Graph.png]]
+> ![Domain and Range   Ferris Wheel Model Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Ferris%20Wheel%20Model%20Graph.png)
 >
 > Time begins when the riders board at $t=0$ and ends after the second rotation at $t=6$.
 >

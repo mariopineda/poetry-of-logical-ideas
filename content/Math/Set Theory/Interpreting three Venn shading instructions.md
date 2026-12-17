@@ -49,7 +49,7 @@ prerequisites:
 
 The three diagrams below use overlapping sets $H$ and $J$ within a universal set $U$. **Grey regions are shaded.**
 
-![[batch09-venn-shading.svg]]
+![batch09 venn shading](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch09-venn-shading.svg)
 
 Write **a set expression** in $H$, $J$, union, intersection and complement for each diagram A, B and C. Justify your expressions by identifying the elementary Venn regions that are shaded. Do not select from an answer list.
 

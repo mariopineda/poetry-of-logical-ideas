@@ -46,7 +46,7 @@ used_in: []
 
 A trail follows the points $S$, $A$, $B$, $C$, and $D$ on the elevation profile below. Both axes are measured in units of **$100\text{ m}$**.
 
-![[Slope - Trail Elevation Profile.svg]]
+![Slope   Trail Elevation Profile](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Trail%20Elevation%20Profile.svg)
 
 1. Complete a rise/run/slope table for the four segments $SA$, $AB$, $BC$, and $CD$. Indicate **uphill** or **downhill** for each.
 2. Rank the **signed slopes** from **smallest** to **largest**.

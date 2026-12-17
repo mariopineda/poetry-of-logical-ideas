@@ -51,7 +51,7 @@ A metal fabricator is manufacturing a second handrail for an existing staircase.
 | Configuration 1 | $(-1.5,0.8)$ | $(1.5,2.45)$ |
 | Configuration 2 | $(-1.5,0.8)$ | $(2.5,2.45)$ |
 
-![[Slope - Fabricating a Staircase Handrail - Diagram.png]]
+![Slope   Fabricating a Staircase Handrail   Diagram](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Slope%20-%20Fabricating%20a%20Staircase%20Handrail%20-%20Diagram.png)
 
 **a)** Determine the slope of the existing handrail.
 

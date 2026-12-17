@@ -116,7 +116,7 @@ A company makes a rectangular container with interior dimensions $9$ cm by $7$ c
 >
 > Use the calculator's **intersection** command. The contextual intersection is $(3,600)$.
 >
-> ![[Polynomial Functions - Reviewing a Cubic Volume Model 3 Graph.png]]
+> ![Polynomial Functions   Reviewing a Cubic Volume Model 3 Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%20-%20Reviewing%20a%20Cubic%20Volume%20Model%203%20Graph.png)
 >
 > Therefore, each dimension should be increased by **$3$ cm**. Checking:
 >

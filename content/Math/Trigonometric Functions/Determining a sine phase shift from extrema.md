@@ -49,7 +49,7 @@ prerequisites:
 
 The partial graph of $f(x)=a\sin[b(x-c)]+d$, where $a>0$ and $b>0$, is shown. The horizontal axis uses radians.
 
-![[diploma-batch05-2016-mc20-sine.svg]]
+![diploma batch05 2016 mc20 sine](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc20-sine.svg)
 
 Determine $a$, $b$, $d$, and the **smallest positive phase-shift parameter $c$**. Give $c$ exactly and to the nearest hundredth of a radian. Explain your phase-shift reasoning.
 

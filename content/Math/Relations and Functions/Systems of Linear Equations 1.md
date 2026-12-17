@@ -72,7 +72,7 @@ Solve by graphing and check your answer algebraically
 > $$
 > Graph the two equations and visually determine the coordinates of the point of intersection.
 >
-> ![[Images/Legacy/solvingsystemsofeqsgraphically1.png]]
+> ![solvingsystemsofeqsgraphically1](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/solvingsystemsofeqsgraphically1.png)
 >
 > The solution to this system is $(2,3)$. Verify by substituting solution into the original system and evaluate LHS and RHS.
 > $$
@@ -99,7 +99,7 @@ Solve by graphing and check your answer algebraically
 > \end{array}
 > $$
 >
-> ![[Images/Legacy/solvingsystemsofeqsgraphically2.png]]
+> ![solvingsystemsofeqsgraphically2](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/solvingsystemsofeqsgraphically2.png)
 >
 > Solution: $(4,3)$. Verify by substituting solution into the original system and evaluate LHS and RHS.
 > $$

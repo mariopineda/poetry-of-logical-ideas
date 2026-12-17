@@ -123,7 +123,7 @@ C. Determine the minimum number of complete years required for the balance of th
 > 2. Set `WINDOW` to `Xmin=0`, `Xmax=6`, `Xscl=1`, `Ymin=0`, `Ymax=3500`, `Yscl=500`.
 > 3. Press `GRAPH`. Use `2nd` → `TRACE` → `5:intersect`. Select the first and second curves, then move near the intersection and press `ENTER` to confirm the guess.
 >
-> ![[Exponential_Models_Community_Funds_1_Intersection.svg]]
+> ![Exponential Models Community Funds 1 Intersection](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Exponential_Models_Community_Funds_1_Intersection.svg)
 >
 > The intersection of the continuous extensions is approximately $(3.6062,2220.91)$. The solid curves are the mathematical extensions of the annual models; the dots are the balances at completed years. The dashed red guide identifies the intersection's time coordinate.
 >

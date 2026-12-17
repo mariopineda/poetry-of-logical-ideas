@@ -102,7 +102,7 @@ in three ways:
 > x=-3
 > $$
 >
-> ![[SEETM2-graph.png]]
+> ![SEETM2 graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/SEETM2-graph.png)
 >
 > **3. Using logarithms (common logarithms)**
 >

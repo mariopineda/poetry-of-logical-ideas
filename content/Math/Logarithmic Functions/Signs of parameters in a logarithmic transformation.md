@@ -45,7 +45,7 @@ used_in: []
 
 The graph shown is $y=a\log_2(x-h)$, with $a\ne0$.
 
-![[diploma-batch05-2016-mc8-log-graph.svg]]
+![diploma batch05 2016 mc8 log graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2016-mc8-log-graph.svg)
 
 Determine the **signs** of $a$ and $h$. Use both the direction of the curve and the position of its vertical asymptote in your explanation.
 

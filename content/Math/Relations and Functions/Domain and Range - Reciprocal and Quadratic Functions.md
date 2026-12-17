@@ -53,7 +53,7 @@ $$
 
 > [!example]- Show solution
 >
-> ![[Domain and Range - Reciprocal and Quadratic Functions Graph.png]]
+> ![Domain and Range   Reciprocal and Quadratic Functions Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Relations%20and%20Functions/Domain%20and%20Range%20-%20Reciprocal%20and%20Quadratic%20Functions%20Graph.png)
 >
 > ### 1. $f(x)=\dfrac{1}{x}$
 >

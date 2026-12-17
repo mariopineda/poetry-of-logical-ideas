@@ -49,7 +49,7 @@ related:
 
 A profile $y=f(x)$ is shown on the coordinate grid. Its entire plotted graph has $-9\le x\le-6$ and $2\le y\le4$.
 
-![[diploma-batch04-2017-nr1-quadrants.svg]]
+![diploma batch04 2017 nr1 quadrants](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2017-nr1-quadrants.svg)
 
 For **each** of the following transformations, determine the quadrant containing the entire transformed graph. Justify your conclusions by tracking its $x$- and $y$-values.
 

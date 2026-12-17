@@ -52,7 +52,7 @@ prerequisites:
 
 A vehicle has six distinct seats, including the driver's seat. Four adults will travel, and one particular adult must drive. In how many ways can they be seated if some seats may remain vacant?
 
-![[batch13-six-seat-vehicle.svg]]
+![batch13 six seat vehicle](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch13-six-seat-vehicle.svg)
 
 > [!info]- Hint 1
 > Treat the driver’s seat as already occupied. Are all remaining seats required to be filled?

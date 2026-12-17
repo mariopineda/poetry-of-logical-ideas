@@ -50,7 +50,7 @@ prerequisites:
 
 Two piecewise-linear functions $f$ and $g$ are shown on the same coordinate plane. Their marked vertices and endpoints have exact integer coordinates.
 
-![[diploma-2019-original-graph-to-rule-adaptation.svg]]
+![diploma 2019 original graph to rule adaptation](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2019-original-graph-to-rule-adaptation.svg)
 
 The graph of $g$ is a transformation of the graph of $f$ of the form
 $$g(x)=a\,f(bx)+k,\qquad a>0,\ b>0.$$

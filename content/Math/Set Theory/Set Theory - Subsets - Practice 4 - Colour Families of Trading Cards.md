@@ -45,7 +45,7 @@ A collector has **40 distinct cards**: 10 red dragon, 10 red comet, 10 blue moon
 - $M$: moon cards; $S$: star cards.
 
 ### A. Draw a Venn diagram showing the disjoint colour groups and their subsets.
-![[Counting - SS-04 - Question.png]]
+![Counting   SS 04   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SS-04%20-%20Question.png)
 ### B. Which named sets are subsets of $R$?
 ### C. Which named sets are subsets of $B$?
 ### D. Are $D$ and $C$ disjoint?
@@ -57,7 +57,7 @@ A collector has **40 distinct cards**: 10 red dragon, 10 red comet, 10 blue moon
 >
 > ### A.
 >
-> ![[Counting - SS-04 - Solution.png]]
+> ![Counting   SS 04   Solution](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20SS-04%20-%20Solution.png)
 >
 > ### B.
 >

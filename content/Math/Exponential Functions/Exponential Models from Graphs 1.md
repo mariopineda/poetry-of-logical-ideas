@@ -37,7 +37,7 @@ used_in: []
 
 Each graph includes two marked points. Determine its exponential equation in the form $y=ab^x$. Show how you obtain both $a$ and $b$.
 
-![[EF_T4_Q08.png]]
+![EF T4 Q08](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T4_Q08.png)
 
 > [!abstract] Review First
 > - [[Math/Exponential Functions/Exponential Graph Characteristics 2|Exponential Graph Characteristics 2]]
@@ -76,4 +76,4 @@ Each graph includes two marked points. Determine its exponential equation in the
 > 
 > **Graphical verification:** The marked coordinates lie directly on the corresponding curves.
 > 
-> ![[EF_T4_Q08_Solution_Models.png]]
+> ![EF T4 Q08 Solution Models](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T4_Q08_Solution_Models.png)

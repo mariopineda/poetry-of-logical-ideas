@@ -48,7 +48,7 @@ prerequisites:
 
 A rotating laboratory arm sweeps an annular sector through an angle of $\frac{\pi}{3}$ radians. The inner edge is $8$ cm from the pivot and the outer edge is $18$ cm from it. The diagram shows the region swept, including its straight radial boundaries.
 
-![[diploma-batch04-2014-mc7-annulus.svg]]
+![diploma batch04 2014 mc7 annulus](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2014-mc7-annulus.svg)
 
 Calculate the **entire perimeter** of the swept region, including both curved edges, to the nearest centimetre. Explain each term of your formula.
 

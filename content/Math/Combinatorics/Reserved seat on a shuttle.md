@@ -45,7 +45,7 @@ used_in: []
 
 A shuttle has **eight distinct seats**, including one designated driver's seat. Five distinct volunteers are travelling, and **one specified volunteer must drive**. The other four volunteers may occupy any four passenger seats.
 
-![[shuttle-seats.svg]]
+![shuttle seats](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/shuttle-seats.svg)
 
 Determine the number of possible seating arrangements. Explain why the empty passenger seats affect the count.
 

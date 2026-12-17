@@ -39,7 +39,7 @@ The length of a cell in an onion skin is approximately $200\,\mu\text{m}$, or $0
 
 Determine the **linear scale factor** of the enlarged cell in the photograph.
 
-![[Images/Legacy/onion-cell.jpg]]
+![onion cell](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/onion-cell.jpg)
 
 ## Solution
 

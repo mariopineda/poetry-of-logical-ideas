@@ -43,7 +43,7 @@ At every intersection, the pedestrian may move only **one block right** or **one
 
 Using **Pascal's Triangle**, determine the number of distinct shortest pathways from the Bus Terminal to the Museum that **avoid the Road Closure**.
 
-![[Pascal Pathway Map Grid 2.png]]
+![Pascal Pathway Map Grid 2](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pascal%20Pathway%20Map%20Grid%202.png)
 
 ## Solution
 
@@ -60,7 +60,7 @@ Using **Pascal's Triangle**, determine the number of distinct shortest pathways 
 >
 > Count only the junctions that can contribute to a shortest pathway passing **above** the Road Closure. Start at the **Bus Terminal** with $1$, and use Pascal's Triangle counting: each relevant interior number is the sum of the relevant numbers from the junction directly to the **left** and directly **below**.
 >
-> ![[Pascal Pathway Solution Map 2 Upper.png]]
+> ![Pascal Pathway Solution Map 2 Upper](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pascal%20Pathway%20Solution%20Map%202%20Upper.png)
 >
 > The number at the **Museum** is $55$, so there are $55$ shortest pathways that go above the Road Closure.
 >
@@ -68,7 +68,7 @@ Using **Pascal's Triangle**, determine the number of distinct shortest pathways 
 >
 > Now count only the junctions that can contribute to a shortest pathway passing **below** the Road Closure.
 >
-> ![[Pascal Pathway Solution Map 2 Lower.png]]
+> ![Pascal Pathway Solution Map 2 Lower](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Pascal%20Pathway%20Solution%20Map%202%20Lower.png)
 >
 > The number at the **Museum** is again $55$, so there are $55$ shortest pathways that go below the Road Closure.
 >

@@ -49,7 +49,7 @@ related:
 
 Fill in the unknown digits in this addition-clue grid. Each row and column contains distinct digits from $1$ to $9$. The totals at the right and bottom are fixed. The diagonal from the upper-left to the lower-right also totals $16$.
 
-![[batch09-number-grid.svg]]
+![batch09 number grid](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch09-number-grid.svg)
 
 Determine $A$, $B$, $C$, and $D$ and verify each row, column, and the indicated diagonal. Explain the order in which you used the clues.
 

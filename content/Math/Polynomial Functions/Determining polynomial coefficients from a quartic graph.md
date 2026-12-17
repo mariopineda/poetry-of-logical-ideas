@@ -49,7 +49,7 @@ prerequisites:
 
 A quartic polynomial $P(x)=ax^4+bx^3+cx^2+dx+e$ has **integer coefficients**. The graph shows its integer $x$-intercepts, the point at which it touches rather than crosses the $x$-axis, and its $y$-intercept.
 
-![[diploma-2019-quartic-coefficients-original.svg]]
+![diploma 2019 quartic coefficients original](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2019-quartic-coefficients-original.svg)
 
 Use the graph to identify the roots and their multiplicities. Determine the exact values of the leading coefficient $a$ and constant coefficient $e$, showing how the graph supports each conclusion. You may first write a factored equation for $P(x)$.
 

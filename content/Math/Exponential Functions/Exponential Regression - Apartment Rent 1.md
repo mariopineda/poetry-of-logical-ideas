@@ -81,7 +81,7 @@ C. Forecast year 10 rent, nearest dollar.
 > 
 > **Fitted scatter plot and exponential regression curve:**
 > 
-> ![[EF_Reg_T4_Q01.png]]
+> ![EF Reg T4 Q01](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_Reg_T4_Q01.png)
 > 
 > **Interpreting the regression equation:** The calculator fits $y=ab^x$. For this data, using additional digits before rounding,
 > 

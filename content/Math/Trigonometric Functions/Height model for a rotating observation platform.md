@@ -51,7 +51,7 @@ prerequisites:
 
 A rotating observation platform has radius $24$ m. The lowest passenger seat is $3$ m above ground, one revolution takes $20$ min, and a passenger begins at that lowest position. The graph shows the passenger's height for one revolution.
 
-![[diploma-batch04-2014-mc10-wheel-profile.svg]]
+![diploma batch04 2014 mc10 wheel profile](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch04-2014-mc10-wheel-profile.svg)
 
 Construct a **sine** model of the form $h(t)=a\sin[b(t-c)]+d$ for height in metres at time $t$ minutes. Give the amplitude, period, midline and a valid horizontal shift; verify the height at $t=0$ and $t=10$.
 

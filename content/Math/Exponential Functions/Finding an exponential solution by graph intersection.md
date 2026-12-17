@@ -47,7 +47,7 @@ used_in: []
 
 A technician plots an exponential signal $y=3(2^x)$ and a horizontal threshold $y=4$ on the same coordinate plane.
 
-![[batch09-exponential-intersection.svg]]
+![batch09 exponential intersection](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch09-exponential-intersection.svg)
 
 Using the graph, **estimate** the $x$-coordinate where the signal reaches the threshold. Then calculate this coordinate to the nearest hundredth and explain how the intersection represents the solution to $4=3(2^x)$.
 

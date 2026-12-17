@@ -50,7 +50,7 @@ prerequisites:
 
 Two observation wheels begin with their passenger pods at the lowest point, $2\,\mathrm{m}$ above the ground. The wheels have diameters $16\,\mathrm{m}$ and $30\,\mathrm{m}$ and each takes $50$ seconds to complete one revolution.
 
-![[diploma-batch02-observation-wheels.svg]]
+![diploma batch02 observation wheels](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch02-observation-wheels.svg)
 
 Model each passenger's height with $h(t)=a\cos[b(t-c)]+d$, where $t$ is measured in seconds. Identify **which two parameters must differ** between the models and **which two may match**, explaining each choice.
 

@@ -49,7 +49,7 @@ prerequisites:
 
 A terminal arm in standard position intersects the unit circle at $T=\left(\frac35,\frac45\right)$. The angle changes by $-\frac{3\pi}{2}$ radians, as indicated in the schematic.
 
-![[diploma-batch02-unit-circle-initial.svg]]
+![diploma batch02 unit circle initial](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch02-unit-circle-initial.svg)
 
 Determine the exact coordinates of the new terminal-arm intersection. Explain the relationship between this negative rotation and a simpler coterminal rotation.
 

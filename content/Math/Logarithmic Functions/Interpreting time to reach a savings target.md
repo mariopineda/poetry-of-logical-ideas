@@ -49,7 +49,7 @@ $$t=\frac{\log(A/4200)}{\log1.045}.$$
 
 The contextual part of its graph appears below.
 
-![[QOD-LGF-T4-Q08-Savings.png]]
+![QOD LGF T4 Q08 Savings](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/QOD-LGF-T4-Q08-Savings.png)
 
 (a) State the intercepts, contextual domain and range, and whether the function increases or decreases.
 

@@ -45,7 +45,7 @@ used_in: []
 
 A calibration curve has the form $y=\log_b(x+c)$, where $b>1$. It passes through $(0,0)$ and $(5,1.5)$, as shown in the accompanying graph. Determine $b$ to the nearest hundredth and $c$ exactly.
 
-![[diploma-2019-original-log-base.svg]]
+![diploma 2019 original log base](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-2019-original-log-base.svg)
 
 > [!abstract] Review First
 > - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]

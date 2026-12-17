@@ -36,7 +36,7 @@ used_in: []
 
 Determine the degree measure of the angles marked by letters.
 
-![[Images/Legacy/angles_and_parallel_lines.png]]
+![angles and parallel lines](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/angles_and_parallel_lines.png)
 
 ## Solution
 

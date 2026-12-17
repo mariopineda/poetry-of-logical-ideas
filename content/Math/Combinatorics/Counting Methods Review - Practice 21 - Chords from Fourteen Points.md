@@ -46,7 +46,7 @@ Fourteen distinct points are positioned on the circumference of a circle. Each s
 
 How many different chords can be formed?
 
-![[Counting - MR-21 - Question.png]]
+![Counting   MR 21   Question](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/Counting%20-%20MR-21%20-%20Question.png)
 
 ## Solution
 

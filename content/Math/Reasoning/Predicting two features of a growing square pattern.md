@@ -48,7 +48,7 @@ related:
 
 A museum displays a four-panel number pattern. The four positions follow **independent rules** from one stage to the next, as shown in the diagram.
 
-![[batch13-four-sequence-pattern.svg]]
+![batch13 four sequence pattern](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/batch13-four-sequence-pattern.svg)
 
 Determine the four missing entries $A$, $B$, $C$, and $D$ at Stage 4. Explain the rule governing **each** position.
 

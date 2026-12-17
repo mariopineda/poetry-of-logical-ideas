@@ -66,7 +66,7 @@ No calculator is required.
 >
 > ### 1. Sketch
 >
-> ![[Polynomial Functions 27 Solution Graph.png]]
+> ![Polynomial Functions 27 Solution Graph](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Polynomials/Polynomial%20Functions%2027%20Solution%20Graph.png)
 >
 > The parabola opens downward, is symmetric about $x=1$, and passes through all four labelled points. Both ends continue downward.
 >

@@ -69,7 +69,7 @@ C. The technician repeats the experiment using a second culture with the **same 
 > 
 > **Fitted scatter plot and exponential regression curve:**
 >
-> ![[EF_Reg_T4_Q06_ZeroStart.svg]]
+> ![EF Reg T4 Q06 ZeroStart](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_Reg_T4_Q06_ZeroStart.svg)
 >
 > **A. Exponential regression equation.** Using `ExpReg` with the times 0 through 4 gives $a\approx4199.980247$ and $b\approx1.500007055$. Rounded to the nearest hundredth:
 >

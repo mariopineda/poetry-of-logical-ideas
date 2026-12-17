@@ -35,7 +35,7 @@ curriculum_review_required: null
 used_in: []
 ---
 
-![[Images/Legacy/multiplyingpolynomials.png]]
+![multiplyingpolynomials](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Math/Images/Legacy/multiplyingpolynomials.png)
 
 1. Determine a simplified expression for the area of the shaded region.
 2. Determine a simplified expression for the perimeter of the shaded region.

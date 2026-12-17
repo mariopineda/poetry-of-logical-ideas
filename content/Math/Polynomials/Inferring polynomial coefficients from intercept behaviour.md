@@ -47,7 +47,7 @@ prerequisites:
 
 A polynomial function has the graph shown below. The left branch rises and the right branch falls.
 
-![[diploma-batch05-2014-nr2-polynomial.svg]]
+![diploma batch05 2014 nr2 polynomial](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch05-2014-nr2-polynomial.svg)
 
 A proposed factored rule has the form
 

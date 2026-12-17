@@ -51,7 +51,7 @@ related:
 
 The original graph of $y=f(x)$ is shown below. It will be reflected across the line $y=x$.
 
-![[diploma-batch02-invariant-unmarked.svg]]
+![diploma batch02 invariant unmarked](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/diploma-batch02-invariant-unmarked.svg)
 
 **How many points remain unchanged by the reflection?** Draw or imagine the line $y=x$, explain your reasoning, and estimate the coordinates of all invariant points to the nearest integer.
 
