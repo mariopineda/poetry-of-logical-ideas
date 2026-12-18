@@ -137,7 +137,109 @@ a{color:#175c7f}a:hover{text-decoration-thickness:2px}.shell{max-width:1130px;ma
     </section></aside></div>
     <section class="panel section hidden" id="completion-summary" aria-labelledby="completion-heading"><div class="section-head"><h2 id="completion-heading" tabindex="-1">Session summary</h2><span id="summary-course" class="small"></span></div><p id="completion-text"></p><div id="summary-list" class="summary-list"></div><p class="small">Attempted does not mean correct. Revisit questions you have marked, or return to questions not yet attempted.</p><div class="button-cluster"><button type="button" id="review-session" class="primary" disabled>Review marked questions</button><button type="button" id="continue-session" class="secondary">Continue this session</button><button type="button" id="restart" class="secondary">Set up a new session</button></div></section>
   </section>
-  <dialog id="issue-dialog" aria-labelledby="issue-heading"><form method="dialog"><div class="section-head"><h2 id="issue-heading">Report a question issue</h2></div><p>Copy the question reference and describe the issue to your teacher using your usual school communication channel. Nothing is sent automatically.</p><label for="issue-note">What seems wrong? (optional)</label><textarea id="issue-note" rows="3" placeholder="For example, the graph labels appear inconsistent."></textarea><p class="small">Do not include your name, student number or other personal information in this report.</p><label for="issue-copy-text">Report text</label><textarea id="issue-copy-text" rows="6" readonly></textarea><div class="button-cluster"><button type="button" class="primary" id="copy-report">Copy report</button><button class="secondary" value="cancel">Close</button></div><p class="small" id="copy-status" role="status"></p></form></dialog>
+  <dialog id="issue-dialog" aria-labelledby="issue-heading"><form method="dialog"><div class="section-head"><h2 id="issue-heading">Report a question issue</h2></div><div id="issue-report-instructions">
+<p>If you believe there is an error in a question, diagram or worked solution, please report it to your teacher.</p>
+<strong>How to report an issue:</strong>
+<ol>
+<li>Describe the suspected error below.</li>
+<li>Click <strong>Copy report</strong>.</li>
+<li>Open your school email, paste the report into a new message to your teacher, and send it.</li>
+</ol>
+<p class="small"><strong>Important:</strong> Reports are not submitted automatically.</p>
+</div><label for="issue-note">What seems wrong?</label><textarea id="issue-note" rows="3" placeholder="For example, I think the denominator in the worked solution is incorrect."></textarea><p class="small">Be as specific as possible. Do not include your name, student number or other personal information.</p><label for="issue-copy-text">Automatically generated report (read-only)</label><p class="small">The question reference, course and URL are included automatically and cannot be edited.</p><textarea id="issue-copy-text" rows="6" readonly></textarea><div class="button-cluster"><button type="button" class="primary" id="copy-report">Copy report</button><button class="secondary" value="cancel">Close</button></div><p class="small" id="copy-status" role="status"></p></form></dialog><!-- BEGIN OSC-ISSUE-REPORT-UX -->
+<style>
+#issue-report-instructions ol {
+    padding-left: 24px;
+    line-height: 1.65;
+}
+#issue-copy-text {
+    background: #f1f5f9;
+    color: #475569;
+    cursor: text;
+    font-size: 13px;
+    resize: none;
+}
+#issue-dialog #copy-report:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+#issue-dialog #copy-status {
+    line-height: 1.5;
+    font-weight: 500;
+}
+#issue-dialog {
+    max-height: 90vh;
+    overflow-y: auto;
+}
+</style>
+<script>
+(function () {
+    function initIssueReport() {
+        const dialog = document.getElementById('issue-dialog');
+        const note = document.getElementById('issue-note');
+        const report = document.getElementById('issue-copy-text');
+        const copy = document.getElementById('copy-report');
+        const status = document.getElementById('copy-status');
+
+        if (!dialog || !note || !report || !copy || !status) return;
+        if (dialog.dataset.issueUxReady) return;
+        dialog.dataset.issueUxReady = 'true';
+
+        report.readOnly = true;
+        report.setAttribute('aria-readonly', 'true');
+        note.required = true;
+        status.setAttribute('role', 'status');
+        status.setAttribute('aria-live', 'polite');
+
+        const confirmation =
+            'Report copied successfully. Open your school email, ' +
+            'paste the report into a message to your teacher, and send it. ' +
+            'Your report has not been submitted yet.';
+
+        function validate() {
+            copy.disabled = !note.value.trim();
+        }
+
+        note.addEventListener('input', validate);
+        note.addEventListener('change', validate);
+
+        copy.addEventListener('click', function (event) {
+            if (!note.value.trim()) {
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                note.focus();
+            }
+        }, true);
+
+        new MutationObserver(function () {
+            validate();
+        }).observe(dialog, {
+            attributes: true,
+            attributeFilter: ['open']
+        });
+
+        new MutationObserver(function () {
+            const message = status.textContent.trim();
+            if (/^copied\b/i.test(message)) {
+                status.textContent = confirmation;
+            }
+        }).observe(status, {
+            childList: true,
+            characterData: true,
+            subtree: true
+        });
+
+        validate();
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initIssueReport);
+    } else {
+        initIssueReport();
+    }
+})();
+</script>
+<!-- END OSC-ISSUE-REPORT-UX -->
   <p class="footer-note">These are not questions from actual diploma examinations. This independent practice centre is not an official Alberta examination platform, a full mock exam or a predictor of your diploma mark.</p>
 </main>
 <script>
