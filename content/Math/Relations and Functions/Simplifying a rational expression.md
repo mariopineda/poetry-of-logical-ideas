@@ -7,8 +7,8 @@ course:
 - Mathematics 30-2
 - Mathematics 31
 topic: Rational Expressions
-show_solution: false
-student_solution_hidden: true
+show_solution: true
+student_solution_hidden: false
 qod_id: DIP-30-2-V014
 diploma_eligible: true
 diploma_ready: true
@@ -54,19 +54,6 @@ $$
 
 Explain why the excluded value remains excluded after simplification.
 
-> [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 1|Simplifying Rational Expressions 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 2|Simplifying Rational Expressions 2]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
-
 ## Solution
 
 > [!example]- Show solution
@@ -83,3 +70,16 @@ Explain why the excluded value remains excluded after simplification.
 > $$
 >
 > The original denominator $5x$ vanishes at $x=0$, so this value remains excluded even though the simplified expression $2x-3$ is defined there.
+
+> [!abstract] Review First
+> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 1|Simplifying Rational Expressions 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Rational Expressions & Equations/Simplifying Rational Expressions 2|Simplifying Rational Expressions 2]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

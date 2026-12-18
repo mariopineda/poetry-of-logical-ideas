@@ -10,7 +10,7 @@ domain: Algebra
 topic: Slope and Rate of Change
 tags: []
 publish: true
-show_solution: false
+show_solution: true
 learning_order: 8
 estimated_minutes: 6
 calculator: allowed
@@ -56,20 +56,6 @@ $$A(-6,1),\quad B(0,1),\quad C(0,5),\quad D(8,7)$$
 > [!info]- Hint 1
 > Distinguish no change in elevation from no change in horizontal position.
 
-> [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
-> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Slope and Rate of Change/Slope - Accessible Walkway Design|Slope - Accessible Walkway Design]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Slope and Rate of Change/Slope - Mapping a Park Maintenance Route|Slope - Mapping a Park Maintenance Route]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -84,3 +70,17 @@ $$A(-6,1),\quad B(0,1),\quad C(0,5),\quad D(8,7)$$
 > **(b)** $BC$ is the vertical lift. The horizontal coordinate remains $0$ m while the package rises $4$ m.
 >
 > **(c)** The technician has confused zero rise with zero run. $AB$ has zero rise and nonzero run, giving zero slope. $BC$ has nonzero rise but zero run. Division by zero is undefined; a vertical line does not have slope zero.
+
+> [!abstract] Review First
+> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
+> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Slope and Rate of Change/Slope - Accessible Walkway Design|Slope - Accessible Walkway Design]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Slope and Rate of Change/Slope - Mapping a Park Maintenance Route|Slope - Mapping a Park Maintenance Route]]

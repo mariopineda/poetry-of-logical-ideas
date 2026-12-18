@@ -7,7 +7,7 @@ course:
 topic: Evaluating Logarithmic Expressions
 domain: Logarithmic Functions
 learning_order: 3613
-show_solution: false
+show_solution: true
 source: Original contextual logarithmic-scale exercise; model supported by scientific
   references in note
 source_kind: original
@@ -69,22 +69,6 @@ Use unrounded values in subsequent calculations.
 > https://doi.org/10.1590/S1806-11173812105  
 > The article explains the standard equal-temperament frequency and pitch relationships used in this question.
 
-> [!abstract] Review First
-> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
-> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Logarithmic Functions/Earthquake magnitude from seismograph amplitude|Earthquake magnitude from seismograph amplitude]]
-> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
-> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
-
 ## Solution
 
 > [!example]- Show solution
@@ -105,3 +89,19 @@ Use unrounded values in subsequent calculations.
 > $$\frac{f_2}{f_1}=\frac{440(2^{7/12})}{370}\approx1.78177\approx\boxed{1.78}.$$
 >
 > The second note vibrates about 1.78 times as frequently as the first. This is a frequency ratio, not a ratio of loudness.
+
+> [!abstract] Review First
+> - [[Math/Logarithmic Functions/Calculator evaluation of logarithms with varied bases|Calculator evaluation of logarithms with varied bases]]
+> - [[Math/Logarithmic Functions/Rewriting logarithmic statements as powers|Rewriting logarithmic statements as powers]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Logarithmic Functions/Earthquake magnitude from seismograph amplitude|Earthquake magnitude from seismograph amplitude]]
+> - [[Math/Logarithmic Functions/Apparent magnitude and stellar brightness|Apparent magnitude and stellar brightness]]
+> - [[Math/Logarithmic Functions/Calculating noise levels near a wildlife refuge|Calculating noise levels near a wildlife refuge]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

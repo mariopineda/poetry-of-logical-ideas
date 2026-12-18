@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Exponential Equations and Regression"
 learning_order: 3405
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 4 Practice"
 source_question: 5
 domain: "Exponential Functions"
@@ -50,29 +50,6 @@ B. Find when the amount falls below 4 mg, nearest hour.
 
 C. Calculate the half-life, nearest tenth of an hour.
 
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
-> - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
-> - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
-> - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
-> - [[Math/Exponential Functions/Half-Life - Caffeine and Sleep 1|Half-Life - Caffeine and Sleep 1]]
-> - [[Math/Exponential Functions/Half-Life - Cannabis Metabolite 1|Half-Life - Cannabis Metabolite 1]]
-> - [[Math/Exponential Functions/Half-Life - Emergency Contraception 1|Half-Life - Emergency Contraception 1]]
-> - [[Math/Exponential Functions/Half-Life - Melatonin and Sleep 1|Half-Life - Melatonin and Sleep 1]]
-> - [[Math/Exponential Functions/Half-Life - Nicotine and Vaping 1|Half-Life - Nicotine and Vaping 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Regression - Wildlife Population 1|Exponential Regression - Wildlife Population 1]]
-> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Data Analysis/Environmental Data Analysis - Ozone Hole Size 1|Environmental Data Analysis - Ozone Hole Size 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -110,3 +87,26 @@ C. Calculate the half-life, nearest tenth of an hour.
 > $$t_{1/2}=\frac{\ln0.5}{\ln b}\approx\boxed{2.8\text{ hours}}.$$
 > 
 > **Graph check:** add the horizontal line `Y2=4`; the intersection indicates the threshold time. This is a mathematical data-modelling exercise, not a medical dosing recommendation.
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Radioactive Decay|Radioactive Decay]]
+> - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
+> - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
+> - [[Math/Exponential Functions/Half-Life - Carbon Dating 1|Half-Life - Carbon Dating 1]]
+> - [[Math/Exponential Functions/Half-Life - Caffeine and Sleep 1|Half-Life - Caffeine and Sleep 1]]
+> - [[Math/Exponential Functions/Half-Life - Cannabis Metabolite 1|Half-Life - Cannabis Metabolite 1]]
+> - [[Math/Exponential Functions/Half-Life - Emergency Contraception 1|Half-Life - Emergency Contraception 1]]
+> - [[Math/Exponential Functions/Half-Life - Melatonin and Sleep 1|Half-Life - Melatonin and Sleep 1]]
+> - [[Math/Exponential Functions/Half-Life - Nicotine and Vaping 1|Half-Life - Nicotine and Vaping 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Regression - Wildlife Population 1|Exponential Regression - Wildlife Population 1]]
+> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Data Analysis/Environmental Data Analysis - Ozone Hole Size 1|Environmental Data Analysis - Ozone Hole Size 1]]

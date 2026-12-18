@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Solving Exponential Equations"
 learning_order: 3305
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 3 Practice"
 source_question: 5
 domain: "Exponential Functions"
@@ -44,20 +44,6 @@ A. Calculate shelf life at $T=6$ to the nearest tenth of an hour.
 
 B. Determine $T$ for a shelf life of 5 days (120 hours), to the nearest tenth of a degree.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
-> - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Regression - Substance Decay 1|Exponential Regression - Substance Decay 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -77,3 +63,17 @@ B. Determine $T$ for a shelf life of 5 days (120 hours), to the nearest tenth of
 > $$\ln0.8=\frac{T}{40}\ln0.5\implies T=40\frac{\ln0.8}{\ln0.5}\approx\boxed{12.9^\circ\mathrm C}.$$
 > 
 > **Check:** Since $120<150$, a positive temperature is reasonable for this particular model. It is an idealized mathematical example, not a food-safety recommendation.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Doubling Time - Bacteria 2|Doubling Time - Bacteria 2]]
+> - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Regression - Substance Decay 1|Exponential Regression - Substance Decay 1]]

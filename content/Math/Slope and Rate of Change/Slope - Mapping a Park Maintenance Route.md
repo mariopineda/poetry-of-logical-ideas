@@ -10,7 +10,7 @@ domain: Algebra
 topic: Slope and Rate of Change
 tags: []
 publish: true
-show_solution: false
+show_solution: true
 learning_order: 11
 estimated_minutes: 7
 calculator: allowed
@@ -56,21 +56,6 @@ $$A(-3,-2),\quad B(3,-2),\quad C(3,4),\quad D(-1,7)$$
 > [!info]- Hint 1
 > What does each axis measure? Does either one measure elevation?
 
-> [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
-> - [[Math/Slope and Rate of Change/Slope - Warehouse Package Transfer System|Slope - Warehouse Package Transfer System]]
-> - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Slope and Rate of Change/Slope - Railway Track Survey|Slope - Railway Track Survey]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
-
 ## Solution
 
 > [!example]- Show solution
@@ -87,3 +72,18 @@ $$A(-3,-2),\quad B(3,-2),\quad C(3,4),\quad D(-1,7)$$
 > **(b)** $BC$ travels directly north: the eastward coordinate stays at $3$ while the northward coordinate increases from $-2$ to $4$.
 >
 > **(c)** The conclusion is not justified. Neither axis measures elevation. A negative slope on this map describes the orientation of the route, not whether the terrain rises or falls.
+
+> [!abstract] Review First
+> - [[Math/Slope and Rate of Change/Slope - Plotting Two Line Segments|Slope - Plotting Two Line Segments]]
+> - [[Math/Slope and Rate of Change/Slope - Warehouse Package Transfer System|Slope - Warehouse Package Transfer System]]
+> - [[Math/Slope and Rate of Change/Slope - Reading Positive and Negative Graphs|Slope - Reading Positive and Negative Graphs]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Slope and Rate of Change/Slope - Railway Track Survey|Slope - Railway Track Survey]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

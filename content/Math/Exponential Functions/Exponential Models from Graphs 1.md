@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Exponential Equations and Regression"
 learning_order: 3408
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 4 Practice"
 source_question: 8
 domain: "Exponential Functions"
@@ -39,23 +39,6 @@ Each graph includes two marked points. Determine its exponential equation in the
 
 ![EF T4 Q08](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T4_Q08.png)
 
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 2|Exponential Graph Characteristics 2]]
-> - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
-> - [[Math/Exponential Functions/Matching Exponential Graphs 1|Matching Exponential Graphs 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Regression - Wetland Coverage 1|Exponential Regression - Wetland Coverage 1]]
-> - [[Math/Exponential Functions/Exponential Regression - Used Camera Prices 1|Exponential Regression - Used Camera Prices 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -77,3 +60,20 @@ Each graph includes two marked points. Determine its exponential equation in the
 > **Graphical verification:** The marked coordinates lie directly on the corresponding curves.
 > 
 > ![EF T4 Q08 Solution Models](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T4_Q08_Solution_Models.png)
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Exponential Graph Characteristics 2|Exponential Graph Characteristics 2]]
+> - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
+> - [[Math/Exponential Functions/Matching Exponential Graphs 1|Matching Exponential Graphs 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Regression - Wetland Coverage 1|Exponential Regression - Wetland Coverage 1]]
+> - [[Math/Exponential Functions/Exponential Regression - Used Camera Prices 1|Exponential Regression - Used Camera Prices 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]

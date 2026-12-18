@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Exponential Equations and Regression"
 learning_order: 3403
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 4 Practice"
 source_question: 3
 domain: "Exponential Functions"
@@ -52,21 +52,6 @@ C. Estimate height on day 30 and comment on interpolation.
 
 D. Predict day it reaches 60 cm.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Regression - Fish Growth 1|Exponential Regression - Fish Growth 1]]
-> - [[Math/Exponential Functions/Exponential Regression - Wildlife Population 1|Exponential Regression - Wildlife Population 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Linear Regression 2 - Oil Sands Emissions Intensity|Polynomial Functions - Linear Regression 2 - Oil Sands Emissions Intensity]]
-> - [[Math/Data Analysis/Environmental Data Analysis - Seasonal Sea Ice Extent 1|Environmental Data Analysis - Seasonal Sea Ice Extent 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -108,3 +93,18 @@ D. Predict day it reaches 60 cm.
 > $$t=\frac{\ln(60/a)}{\ln b}\approx\boxed{25.4\text{ days}}.$$
 > 
 > On the graph, this is the $x$-coordinate where the fitted curve intersects `Y2=60`.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Regression - Fish Growth 1|Exponential Regression - Fish Growth 1]]
+> - [[Math/Exponential Functions/Exponential Regression - Wildlife Population 1|Exponential Regression - Wildlife Population 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Polynomials/Polynomial Functions - Linear Regression 2 - Oil Sands Emissions Intensity|Polynomial Functions - Linear Regression 2 - Oil Sands Emissions Intensity]]
+> - [[Math/Data Analysis/Environmental Data Analysis - Seasonal Sea Ice Extent 1|Environmental Data Analysis - Seasonal Sea Ice Extent 1]]

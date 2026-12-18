@@ -11,7 +11,7 @@ domain: Algebra
 topic: Slope and Rate of Change
 tags: []
 publish: true
-show_solution: false
+show_solution: true
 learning_order: 13
 estimated_minutes: 8
 calculator: allowed
@@ -60,6 +60,19 @@ A technician rounds the slopes of $AB$ and $BC$ to the nearest hundredth and con
 > [!info]- Hint 1
 > For steepness, consider the size of each slope regardless of its sign. Keep extra decimal places until the comparison is complete.
 
+## Solution
+
+> [!example]- Show solution
+> **(a)** Calculate each slope before rounding.
+>
+> $$m_{AB}=\frac{-1-(-4)}{-50-(-150)}=\frac{3}{100}=0.030$$
+>
+> $$m_{BC}=\frac{-5-(-1)}{100-(-50)}=\frac{-4}{150}=-0.026666\ldots\approx -0.027$$
+>
+> **(b)** The sign indicates whether the track rises or falls from left to right. To compare steepness, compare the magnitudes (the slopes without their signs). The magnitude $0.030$ is greater than $0.026666\ldots$, so **section $AB$ is steeper**.
+>
+> **(c)** Rounded to the nearest hundredth, the slopes become $0.03$ and $-0.03$. Their rounded magnitudes are identical, hiding the actual difference. Retain exact fractions or additional decimal places until the comparison is complete.
+
 > [!abstract] Review First
 > - [[Math/Slope and Rate of Change/Slope - Trail Elevation Profile|Slope - Trail Elevation Profile]]
 > - [[Math/Slope and Rate of Change/Slope - Fabricating a Staircase Handrail|Slope - Fabricating a Staircase Handrail]]
@@ -74,16 +87,3 @@ A technician rounds the slopes of $AB$ and $BC$ to the nearest hundredth and con
 
 > [!success] Build Toward
 > _No linked questions yet._
-
-## Solution
-
-> [!example]- Show solution
-> **(a)** Calculate each slope before rounding.
->
-> $$m_{AB}=\frac{-1-(-4)}{-50-(-150)}=\frac{3}{100}=0.030$$
->
-> $$m_{BC}=\frac{-5-(-1)}{100-(-50)}=\frac{-4}{150}=-0.026666\ldots\approx -0.027$$
->
-> **(b)** The sign indicates whether the track rises or falls from left to right. To compare steepness, compare the magnitudes (the slopes without their signs). The magnitude $0.030$ is greater than $0.026666\ldots$, so **section $AB$ is steeper**.
->
-> **(c)** Rounded to the nearest hundredth, the slopes become $0.03$ and $-0.03$. Their rounded magnitudes are identical, hiding the actual difference. Retain exact fractions or additional decimal places until the comparison is complete.

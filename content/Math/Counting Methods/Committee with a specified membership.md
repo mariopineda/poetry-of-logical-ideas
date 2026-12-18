@@ -5,8 +5,8 @@ course:
 - Mathematics 30-2
 - Mathematics 30-1
 topic: Counting Methods
-show_solution: false
-student_solution_hidden: true
+show_solution: true
+student_solution_hidden: false
 qod_id: DIP-30-2-2021AUG-MC12
 diploma_eligible: true
 diploma_ready: true
@@ -49,6 +49,11 @@ used_in: []
 
 A five-person planning committee is chosen from 10 students and 8 staff members. If exactly 3 members must be students, how many different committees are possible?
 
+## Solution
+
+> [!example]- Show solution
+> The 3 students can be selected in $\binom{10}{3}=120$ ways and the 2 staff in $\binom82=28$ ways. The choices are independent, giving $120\cdot28=\boxed{3360}$ committees.
+
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -61,8 +66,3 @@ A five-person planning committee is chosen from 10 students and 8 staff members.
 
 > [!success] Build Toward
 > _No linked questions yet._
-
-## Solution
-
-> [!example]- Show solution
-> The 3 students can be selected in $\binom{10}{3}=120$ ways and the 2 staff in $\binom82=28$ ways. The choices are independent, giving $120\cdot28=\boxed{3360}$ committees.

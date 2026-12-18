@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Graphs and Equations of Exponential Functions"
 learning_order: 3112
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 1 Practice"
 source_question: 12
 domain: "Exponential Functions"
@@ -46,21 +46,6 @@ B. Explain whether the data are exponential.
 
 C. Graph the model and predict the number newly informed in hour $8$.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Growth - Comparing Investments 1|Exponential Growth - Comparing Investments 1]]
-> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
-> - [[Math/Sequences and Series/Infinite Geometric Sequences 2|Infinite Geometric Sequences 2]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -82,3 +67,18 @@ C. Graph the model and predict the number newly informed in hour $8$.
 > $$N(8)=4(3)^8=4(6561)=\boxed{26\,244\text{ new people}}.$$
 > 
 > **Important:** The question asks for new people reached in a particular hour. Adding all previous hours would calculate a **cumulative** total, which is a different question. Real information networks eventually overlap, so this idealized pattern cannot continue forever.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Caffeine Decay 1|Caffeine Decay 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Growth - Comparing Investments 1|Exponential Growth - Comparing Investments 1]]
+> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
+> - [[Math/Sequences and Series/Infinite Geometric Sequences 2|Infinite Geometric Sequences 2]]

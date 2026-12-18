@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Graphs and Equations of Exponential Functions"
 learning_order: 3111
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 1 Practice"
 source_question: 11
 domain: "Exponential Functions"
@@ -52,6 +52,20 @@ D. Estimate both amounts after four hours.
 
 E. Interpret the intercepts in context.
 
+## Solution
+
+> [!example]- Show solution
+>
+> **Step 1 — Identify what the axes represent.** Time $t$ is measured in hours on the horizontal axis; the amount of caffeine remaining, $C$, is measured in milligrams on the vertical axis.
+> 
+> **Step 2 — Read the intercepts and trends.** Volunteer A starts at $96$ mg, whereas volunteer B starts at $120$ mg. The graph falls because caffeine is being removed from the body over time. Volunteer B starts with more and has the faster **proportional** decline (its curve falls more sharply relative to its starting value).
+> 
+> **Step 3 — Read the four-hour values.** At $t=4$, move vertically from the $x$-axis to each curve, then across to the $y$-axis: A is about $32.0$ mg and B about $16.6$ mg.
+> 
+> **Step 4 — State the domain and range carefully.** For the **eight-hour graph shown**, $0\le t\le8$. Over that displayed interval, A has approximately $10.7\le C\le96$ mg; B approximately $2.3\le C\le120$ mg. A longer-term model instead has $t\ge0$ and $0<C\le C(0)$.
+> 
+> **Interpretation:** The $y$-intercept represents the initial quantity of caffeine, not the amount absorbed or removed later. The intercepts differ because the volunteers started with different quantities.
+
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -68,17 +82,3 @@ E. Interpret the intercepts in context.
 > - [[Math/Exponential Functions/Exponential Regression - Substance Decay 1|Exponential Regression - Substance Decay 1]]
 > - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
 > - [[Math/Logarithmic Functions/Light penetration and submerged aquatic habitat|Light penetration and submerged aquatic habitat]]
-
-## Solution
-
-> [!example]- Show solution
->
-> **Step 1 — Identify what the axes represent.** Time $t$ is measured in hours on the horizontal axis; the amount of caffeine remaining, $C$, is measured in milligrams on the vertical axis.
-> 
-> **Step 2 — Read the intercepts and trends.** Volunteer A starts at $96$ mg, whereas volunteer B starts at $120$ mg. The graph falls because caffeine is being removed from the body over time. Volunteer B starts with more and has the faster **proportional** decline (its curve falls more sharply relative to its starting value).
-> 
-> **Step 3 — Read the four-hour values.** At $t=4$, move vertically from the $x$-axis to each curve, then across to the $y$-axis: A is about $32.0$ mg and B about $16.6$ mg.
-> 
-> **Step 4 — State the domain and range carefully.** For the **eight-hour graph shown**, $0\le t\le8$. Over that displayed interval, A has approximately $10.7\le C\le96$ mg; B approximately $2.3\le C\le120$ mg. A longer-term model instead has $t\ge0$ and $0<C\le C(0)$.
-> 
-> **Interpretation:** The $y$-intercept represents the initial quantity of caffeine, not the amount absorbed or removed later. The intercepts differ because the volunteers started with different quantities.

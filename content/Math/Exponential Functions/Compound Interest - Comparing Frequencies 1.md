@@ -7,7 +7,7 @@ course:
   - Mathematics 20-3
 topic: "Applications of Exponential Functions"
 learning_order: 3207
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 2 Practice"
 source_question: 7
 domain: "Exponential Functions"
@@ -41,24 +41,6 @@ used_in: []
 
 A student receives a \$1600 achievement award and plans to leave it untouched for two years. Two savings products are available: Plan A offers $6.5\%$ annual interest compounded once per year, while Plan B offers $6.2\%$ annual interest compounded monthly. The student wants to compare the actual balances at the end of two years, not just the advertised rates. Which option produces more money, and by how much?
 
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Models - Community Funds 1|Exponential Models - Community Funds 1]]
-> - [[Math/Exponential Functions/Compound Interest - Annual Savings 1|Compound Interest - Annual Savings 1]]
-> - [[Math/Exponential Functions/Exponential Growth - Comparing Investments 1|Exponential Growth - Comparing Investments 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
-> - [[Math/Exponential Functions/Depreciation and Loan Repayment 1|Depreciation and Loan Repayment 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
-> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
-> - [[Math/Logarithmic Functions/How quickly unpaid revolving debt doubles|How quickly unpaid revolving debt doubles]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -80,3 +62,21 @@ A student receives a \$1600 achievement award and plans to leave it untouched fo
 > $$A_A-A_B=1814.76-1810.65=\boxed{4.11\text{ dollars}}.$$
 > 
 > **Conclusion:** Plan A gives approximately $4.11\text{ dollars}$ more. Monthly compounding is more frequent, but Plan B has a sufficiently lower quoted annual interest rate to make its final balance smaller.
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Exponential Models - Community Funds 1|Exponential Models - Community Funds 1]]
+> - [[Math/Exponential Functions/Compound Interest - Annual Savings 1|Compound Interest - Annual Savings 1]]
+> - [[Math/Exponential Functions/Exponential Growth - Comparing Investments 1|Exponential Growth - Comparing Investments 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> - [[Math/Exponential Functions/Depreciation and Loan Repayment 1|Depreciation and Loan Repayment 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
+> - [[Math/Logarithmic Functions/Logarithm Laws 1|Logarithm Laws 1]]
+> - [[Math/Logarithmic Functions/How quickly unpaid revolving debt doubles|How quickly unpaid revolving debt doubles]]

@@ -4,8 +4,8 @@ publish: true
 course:
 - Mathematics 30-2
 topic: Set Theory
-show_solution: false
-student_solution_hidden: true
+show_solution: true
+student_solution_hidden: false
 qod_id: DIP-30-2-2016-MC6
 diploma_eligible: true
 diploma_ready: true
@@ -58,19 +58,6 @@ Complete the three regions of the blank Venn diagram and find the total number s
 
 Explain why placing 52 in the Polish-only region would be incorrect.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Set Theory/Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges|Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
-
 ## Solution
 
 > [!example]- Show solution
@@ -83,3 +70,16 @@ Explain why placing 52 in the Polish-only region would be incorrect.
 > $$n(I\cup P)=18+11+41=\boxed{70\text{ residents}}.$$
 >
 > Placing 52 in the Polish-only region would count the 11 bilingual residents twice when computing the total.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Set Theory/Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges|Set Theory - Venn - Practice 13 - Eight Set-Shading Challenges]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

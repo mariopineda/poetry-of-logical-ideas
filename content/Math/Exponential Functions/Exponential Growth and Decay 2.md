@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Graphs and Equations of Exponential Functions"
 learning_order: 3108
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 1 Practice"
 source_question: 8
 domain: "Exponential Functions"
@@ -49,21 +49,6 @@ E. $y=11(7/4)^x$
 
 F. $y=16(1/8)^x$.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
-> - [[Math/Exponential Functions/Matching Exponential Graphs 1|Matching Exponential Graphs 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
-> - [[Math/Sequences and Series/Infinite Geometric Sequences 2|Infinite Geometric Sequences 2]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -80,3 +65,18 @@ F. $y=16(1/8)^x$.
 > | F | $\frac18=0.125$ | Decreasing | Only one-eighth remains after each step. |
 > 
 > **Why the coefficient is not the deciding factor:** The coefficient $a$ changes the starting height. Since every $a$ here is positive, growth or decay is controlled by the base $b$.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
+> - [[Math/Exponential Functions/Matching Exponential Graphs 1|Matching Exponential Graphs 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> - [[Math/Sequences and Series/Infinite Geometric Sequences 2|Infinite Geometric Sequences 2]]

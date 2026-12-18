@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Exponential Equations and Regression"
 learning_order: 3402
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 4 Practice"
 source_question: 2
 domain: "Exponential Functions"
@@ -52,21 +52,6 @@ C. Predict mass at $L=400$ mm.
 
 D. Find length for $M=650$ g; explain how you read each estimate.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Regression - Apartment Rent 1|Exponential Regression - Apartment Rent 1]]
-> - [[Math/Exponential Functions/Exponential Regression - Plant Growth 1|Exponential Regression - Plant Growth 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]
-> - [[Math/Data Analysis/Environmental Data Analysis - Sea Level Trend 1|Environmental Data Analysis - Sea Level Trend 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -106,3 +91,18 @@ D. Find length for $M=650$ g; explain how you read each estimate.
 > $$650=a\,b^L\implies L=\frac{\ln(650/a)}{\ln b}\approx\boxed{432\text{ mm}}.$$
 > 
 > Graphically, plot the horizontal line `Y2=650` and use `intersect`. Since 650 g is higher than the observed maximum of 548 g, this is **extrapolation**; treat it with greater caution than the 400-mm prediction.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Regression - Apartment Rent 1|Exponential Regression - Apartment Rent 1]]
+> - [[Math/Exponential Functions/Exponential Regression - Plant Growth 1|Exponential Regression - Plant Growth 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]
+> - [[Math/Data Analysis/Environmental Data Analysis - Sea Level Trend 1|Environmental Data Analysis - Sea Level Trend 1]]

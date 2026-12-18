@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Graphs and Equations of Exponential Functions"
 learning_order: 3101
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 1 Practice"
 source_question: 1
 domain: "Exponential Functions"
@@ -39,19 +39,6 @@ The six graphs in the figure represent linear, quadratic, cubic, or exponential 
 
 ![EF T1 Q01](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T1_Q01.png)
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 1|Polynomial Functions - Matching Equations and Graphs 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -70,3 +57,16 @@ The six graphs in the figure represent linear, quadratic, cubic, or exponential 
 > | F | Quadratic | It is another parabola, with a different orientation or position. |
 > 
 > **How to check:** Look for the horizontal asymptote $y=0$ in b and e. Merely being curved is not sufficient to classify a function as exponential.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Polynomials/Polynomial Functions - Matching Equations and Graphs 1|Polynomial Functions - Matching Equations and Graphs 1]]

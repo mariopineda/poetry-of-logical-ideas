@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Graphs and Equations of Exponential Functions"
 learning_order: 3109
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 1 Practice"
 source_question: 9
 domain: "Exponential Functions"
@@ -51,22 +51,6 @@ F. $y=4^x$.
 
 ![EF T1 Q09](https://raw.githubusercontent.com/mariopineda/poetry-of-logical-ideas/v5/content/Assets/EF_T1_Q09.png)
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Growth and Decay 2|Exponential Growth and Decay 2]]
-> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
-> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -85,3 +69,19 @@ F. $y=4^x$.
 > | F. $4^x$ | $1$ | Very fast growth | 5 |
 > 
 > **Check:** A point at $x=1$ has height $ab$. For example, equation D has $y(1)=4(1.7)=6.8$. Use this second point if two graphs look similar.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Growth and Decay 2|Exponential Growth and Decay 2]]
+> - [[Math/Exponential Functions/Exponential Growth and Decay 3|Exponential Growth and Decay 3]]
+> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
+> - [[Math/Relations and Functions/Function Transformations 1|Function Transformations 1]]

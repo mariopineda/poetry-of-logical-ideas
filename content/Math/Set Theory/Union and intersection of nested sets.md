@@ -5,7 +5,7 @@ course:
   - Mathematics 30-2
 topic: Set Theory
 show_solution: true
-student_solution_hidden: true
+student_solution_hidden: false
 qod_id: DIP-30-2-2016-MC4
 diploma_eligible: true
 diploma_ready: true

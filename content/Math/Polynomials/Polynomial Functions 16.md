@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: Polynomial Functions
 show_solution: true
-student_solution_hidden: true
+student_solution_hidden: false
 diploma_eligible: true
 diploma_ready: false
 diploma_screening: strong-candidate-2026-11-22

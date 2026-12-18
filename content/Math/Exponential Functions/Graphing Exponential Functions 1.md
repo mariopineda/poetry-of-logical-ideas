@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Graphs and Equations of Exponential Functions"
 learning_order: 3103
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 1 Practice"
 source_question: 3
 domain: "Exponential Functions"
@@ -61,23 +61,6 @@ $$
 y=7\left(\frac12\right)^x
 $$
 
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
-> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
-> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-> - [[Math/Logarithmic Functions/Matching equations to logarithmic and exponential graphs|Matching equations to logarithmic and exponential graphs]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -96,3 +79,20 @@ $$
 > **Step 3 — State the remaining characteristics.** All four have zero $x$-intercepts, domain $x\in\mathbb R$, range $y>0$, and horizontal asymptote $y=0$. For a and b, $y\to0^+$ as $x\to-\infty$ and $y\to\infty$ as $x\to\infty$. For c and d, these directions are reversed.
 > 
 > **Why this works:** The coefficient $a$ determines the intercept because $b^0=1$. The base $b$ determines whether the function rises ($b>1$) or falls ($0<b<1$).
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Graph Characteristics 1|Exponential Graph Characteristics 1]]
+> - [[Math/Exponential Functions/Exponential Patterns in Tables 1|Exponential Patterns in Tables 1]]
+> - [[Math/Exponential Functions/Exponential Functions 2|Exponential Functions 2]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Matching equations to logarithmic and exponential graphs|Matching equations to logarithmic and exponential graphs]]

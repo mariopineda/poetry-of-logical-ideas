@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Applications of Exponential Functions"
 learning_order: 3203
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 2 Practice"
 source_question: 3
 domain: "Exponential Functions"
@@ -52,21 +52,6 @@ C. Write the debt model.
 
 D. If the balance is paid in full at the end of year 5, calculate total interest paid.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Depreciation - Laptop Value 1|Depreciation - Laptop Value 1]]
-> - [[Math/Exponential Functions/Compound Interest - Savings Table 1|Compound Interest - Savings Table 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -88,3 +73,18 @@ D. If the balance is paid in full at the end of year 5, calculate total interest
 > $$I=A(5)-P=2938.66-2000=\boxed{938.66\text{ dollars}}.$$
 > 
 > **Reasoning:** Each year's interest is added to the amount already owed, which is why the increase gets larger each year.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Depreciation - Laptop Value 1|Depreciation - Laptop Value 1]]
+> - [[Math/Exponential Functions/Compound Interest - Savings Table 1|Compound Interest - Savings Table 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
+> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]

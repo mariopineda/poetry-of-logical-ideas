@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Graphs and Equations of Exponential Functions"
 learning_order: 3102
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 1 Practice"
 source_question: 2
 domain: "Exponential Functions"
@@ -37,24 +37,6 @@ used_in: []
 
 Use only the exponential graphs from [[Recognizing Function Types 1]]. For each, identify the number of $x$-intercepts, $y$-intercept, end behaviour, domain, and range.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Recognizing Function Types 1|Recognizing Function Types 1]]
-> - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
-> - [[Math/Exponential Functions/Intercept of an inverse exponential model|Intercept of an inverse exponential model]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-> - [[Math/Logarithmic Functions/Distinguishing logarithmic curves from other functions|Distinguishing logarithmic curves from other functions]]
-> - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -73,3 +55,21 @@ Use only the exponential graphs from [[Recognizing Function Types 1]]. For each,
 > | As $x\to\infty$ | $y\to\infty$ | $y\to0^+$ |
 > 
 > **Why:** Both graphs stay above the $x$-axis for all real $x$, which explains their ranges and the absence of $x$-intercepts. The horizontal asymptote $y=0$ is approached but never reached.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Recognizing Function Types 1|Recognizing Function Types 1]]
+> - [[Math/Exponential Functions/Graphing Exponential Functions 1|Graphing Exponential Functions 1]]
+> - [[Math/Exponential Functions/Intercept of an inverse exponential model|Intercept of an inverse exponential model]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Graph Characteristics 3|Exponential Graph Characteristics 3]]
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Logarithmic Functions/Distinguishing logarithmic curves from other functions|Distinguishing logarithmic curves from other functions]]
+> - [[Math/Exponential Functions/Time to reach a doubling-population goal|Time to reach a doubling-population goal]]

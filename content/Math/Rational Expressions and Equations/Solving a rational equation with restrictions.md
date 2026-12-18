@@ -6,7 +6,7 @@ course:
   - Mathematics 20-1
 topic: Rational Expressions and Equations
 show_solution: true
-student_solution_hidden: true
+student_solution_hidden: false
 qod_id: DIP-30-2-2013-MC4
 diploma_eligible: true
 diploma_ready: true

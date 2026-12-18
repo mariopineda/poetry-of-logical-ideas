@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Solving Exponential Equations"
 learning_order: 3307
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 3 Practice"
 source_question: 7
 domain: "Exponential Functions"
@@ -46,23 +46,6 @@ B. Express in years, nearest whole year.
 
 C. Estimate total interest with the model time.
 
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
-> - [[Math/Exponential Functions/Compound Interest - Loan Table 1|Compound Interest - Loan Table 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
-> - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
-> - [[Math/Logarithmic Functions/Time to reach a home energy retrofit savings goal|Time to reach a home energy retrofit savings goal]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Regression - Apartment Rent 1|Exponential Regression - Apartment Rent 1]]
-> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -83,3 +66,20 @@ C. Estimate total interest with the model time.
 > $$I\approx(1000\text{ dollars})(260.0)-165000\text{ dollars}\approx\boxed{95000\text{ dollars}}.$$
 > 
 > **Why subtract the principal?** Payments cover both the original borrowed amount and interest; subtracting the original amount isolates the interest. This is an estimate because the equation and repayment duration are rounded and a real loan may have a different final payment.
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
+> - [[Math/Exponential Functions/Compound Interest - Loan Table 1|Compound Interest - Loan Table 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
+> - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
+> - [[Math/Logarithmic Functions/Time to reach a home energy retrofit savings goal|Time to reach a home energy retrofit savings goal]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Regression - Apartment Rent 1|Exponential Regression - Apartment Rent 1]]
+> - [[Math/Logarithmic Functions/Logarithm Laws 2|Logarithm Laws 2]]

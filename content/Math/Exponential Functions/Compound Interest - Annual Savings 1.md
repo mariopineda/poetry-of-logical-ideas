@@ -7,7 +7,7 @@ course:
   - Mathematics 20-3
 topic: "Applications of Exponential Functions"
 learning_order: 3205
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 2 Practice"
 source_question: 5
 domain: "Exponential Functions"
@@ -45,23 +45,6 @@ A. Write the future-value function.
 
 B. How much interest accumulates after two years?
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
-> - [[Math/Logarithmic Functions/Time to reach a home energy retrofit savings goal|Time to reach a home energy retrofit savings goal]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
-> - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
-> - [[Math/Logarithmic Functions/Interpreting time to reach a savings target|Interpreting time to reach a savings target]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -79,3 +62,20 @@ B. How much interest accumulates after two years?
 > $$I=466.78-425=\boxed{41.78\text{ dollars}}.$$
 > 
 > **Check by year:** The first year's interest is $425(0.048)=20.40\text{ dollars}$. In the second year interest is earned on $445.40\text{ dollars}$, so the second year's interest is slightly greater.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> - [[Math/Logarithmic Functions/Time to reach a home energy retrofit savings goal|Time to reach a home energy retrofit savings goal]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Compound Interest - Comparing Frequencies 1|Compound Interest - Comparing Frequencies 1]]
+> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
+> - [[Math/Logarithmic Functions/Finding an error in a community savings calculation|Finding an error in a community savings calculation]]
+> - [[Math/Logarithmic Functions/Interpreting time to reach a savings target|Interpreting time to reach a savings target]]

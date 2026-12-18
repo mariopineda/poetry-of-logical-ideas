@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Solving Exponential Equations"
 learning_order: 3304
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 3 Practice"
 source_question: 4
 domain: "Exponential Functions"
@@ -40,23 +40,6 @@ used_in: []
 
 A research technician is monitoring a slowly growing bacterial culture. At the start of an experiment there are 240 organisms, and the measured population is modelled as doubling every $10$ hours. The technician wants to know when the population could reach 245,760 organisms if the same conditions persist. Solve algebraically for the elapsed time and confirm the result on a graph.
 
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
-> - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
-> - [[Math/Logarithmic Functions/Doubling time of a conservation reserve|Doubling time of a conservation reserve]]
-> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -74,3 +57,20 @@ A research technician is monitoring a slowly growing bacterial culture. At the s
 > $$2^{10}=2^{t/10}\implies10=\frac{t}{10}\implies\boxed{t=100\text{ hours}}.$$
 > 
 > **Graphing verification:** Enter `Y1=240*2^(X/10)` and `Y2=245760`, then use the intersection command. The intersection occurs at $(100,245760)$. The horizontal axis is hours, not doubling periods.
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Exponential Equations 3|Exponential Equations 3]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Solving Exponential Equations Graphically 1|Solving Exponential Equations Graphically 1]]
+> - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
+> - [[Math/Logarithmic Functions/Doubling time of a conservation reserve|Doubling time of a conservation reserve]]
+> - [[Math/Exponential Functions/Exponential Equations 6|Exponential Equations 6]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Regression - Culture Growth 1|Exponential Regression - Culture Growth 1]]
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]

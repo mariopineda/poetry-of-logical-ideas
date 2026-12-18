@@ -11,7 +11,7 @@ domain: Algebra
 topic: Slope and Rate of Change
 tags: []
 publish: true
-show_solution: false
+show_solution: true
 learning_order: 12
 estimated_minutes: 8
 calculator: allowed
@@ -60,22 +60,6 @@ The pipe must extend to point $C$, at a horizontal coordinate of $28$ m, while m
 > [!info]- Hint 1
 > For part (c), think about the vertical change required over the additional horizontal distance.
 
-> [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
-> - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
-> - [[Math/Slope and Rate of Change/Slope - Accessible Walkway Design|Slope - Accessible Walkway Design]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Slope and Rate of Change/Slope - Fabricating a Staircase Handrail|Slope - Fabricating a Staircase Handrail]]
-> - [[Math/Slope and Rate of Change/Slope - Railway Track Survey|Slope - Railway Track Survey]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> _No linked questions yet._
-
 ## Solution
 
 > [!example]- Show solution
@@ -94,3 +78,19 @@ The pipe must extend to point $C$, at a horizontal coordinate of $28$ m, while m
 > $$\text{rise}=m\times\text{run}=(-0.025)(16)=-0.40\text{ m}$$
 >
 > Starting at $B$, the required elevation is $0.70-0.40=0.30$ m. Thus the correct point is $\boxed{C(28,0.30)}$.
+
+> [!abstract] Review First
+> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
+> - [[Math/Slope and Rate of Change/Slope - Ski Trail and Downhill Path|Slope - Ski Trail and Downhill Path]]
+> - [[Math/Slope and Rate of Change/Slope - Accessible Walkway Design|Slope - Accessible Walkway Design]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Slope and Rate of Change/Slope - Fabricating a Staircase Handrail|Slope - Fabricating a Staircase Handrail]]
+> - [[Math/Slope and Rate of Change/Slope - Railway Track Survey|Slope - Railway Track Survey]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> _No linked questions yet._

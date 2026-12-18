@@ -6,8 +6,8 @@ course:
 - Mathematics 30-1
 - Mathematics 30-2
 topic: Rational Equations
-show_solution: false
-student_solution_hidden: true
+show_solution: true
+student_solution_hidden: false
 qod_id: DIP-30-2-V017
 diploma_eligible: true
 diploma_ready: true
@@ -53,20 +53,6 @@ $$
 
 State the original non-permissible value and **verify** the solution by substitution.
 
-> [!abstract] Review First
-> - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
-> - [[Math/Rational Expressions & Equations/Solving Rational Equations 2|Solving Rational Equations 2]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Rational Expressions & Equations/Rational Expressions - Error Analysis 1|Rational Expressions - Error Analysis 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -88,3 +74,17 @@ State the original non-permissible value and **verify** the solution by substitu
 > $$
 >
 > The substitution agrees with the right side, completing the verification.
+
+> [!abstract] Review First
+> - [[Math/Rational Expressions & Equations/Solving Rational Equations 1|Solving Rational Equations 1]]
+> - [[Math/Rational Expressions & Equations/Solving Rational Equations 2|Solving Rational Equations 2]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Rational Expressions & Equations/Rational Expressions - Error Analysis 1|Rational Expressions - Error Analysis 1]]

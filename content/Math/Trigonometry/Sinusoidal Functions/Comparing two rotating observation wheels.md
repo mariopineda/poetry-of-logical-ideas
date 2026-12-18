@@ -5,8 +5,8 @@ course:
 - Mathematics 30-1
 - Mathematics 30-2
 topic: Sinusoidal Functions
-show_solution: false
-student_solution_hidden: true
+show_solution: true
+student_solution_hidden: false
 qod_id: DIP-30-1-NEW054
 diploma_eligible: true
 diploma_ready: true
@@ -67,20 +67,6 @@ Because the passengers begin at the lowest point, use $c=-\frac{\pi}{2}$ for bot
 1. Determine the values of $a$, $b$, and $d$ for each wheel.
 2. Write a sinusoidal equation for the height of a passenger on each wheel.
 3. **Compare the two equations.** Which parameters are the same, and which are different? Explain why.
-
-> [!abstract] Review First
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Ferris Wheel 1|Sinusoidal Functions - Ferris Wheel 1]]
-> - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Trigonometric Functions/Amplitude and midline for a rotating wheel marker|Amplitude and midline for a rotating wheel marker]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Ferris Wheel 2|Sinusoidal Functions - Ferris Wheel 2]]
 
 ## Solution
 
@@ -182,3 +168,17 @@ Because the passengers begin at the lowest point, use $c=-\frac{\pi}{2}$ for bot
 > $$
 >
 > Both models correctly describe the starting height.
+
+> [!abstract] Review First
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Ferris Wheel 1|Sinusoidal Functions - Ferris Wheel 1]]
+> - [[Math/Sinusoidal Functions/Comparing periods of two periodic motion models|Comparing periods of two periodic motion models]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Trigonometric Functions/Amplitude and midline for a rotating wheel marker|Amplitude and midline for a rotating wheel marker]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Trigonometry/Sinusoidal Functions/Sinusoidal Functions - Ferris Wheel 2|Sinusoidal Functions - Ferris Wheel 2]]

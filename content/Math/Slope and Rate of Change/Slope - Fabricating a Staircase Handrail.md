@@ -11,7 +11,7 @@ domain: Algebra
 topic: Slope and Rate of Change
 tags: []
 publish: true
-show_solution: false
+show_solution: true
 learning_order: 10
 estimated_minutes: 7
 calculator: allowed
@@ -62,21 +62,6 @@ A metal fabricator is manufacturing a second handrail for an existing staircase.
 > [!info]- Hint 1
 > The two proposals have the same rise. Examine the horizontal distances before comparing them.
 
-> [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Roof Pitch and Comparing Hills|Slope - Roof Pitch and Comparing Hills]]
-> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Slope and Rate of Change/Slope - Accessible Walkway Design|Slope - Accessible Walkway Design]]
-> - [[Math/Slope and Rate of Change/Slope - Underground Drainage Installation|Slope - Underground Drainage Installation]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Slope and Rate of Change/Slope - Railway Track Survey|Slope - Railway Track Survey]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -93,3 +78,18 @@ A metal fabricator is manufacturing a second handrail for an existing staircase.
 > Configuration 1 has the correct inclination because its slope equals the original slope of $0.55$.
 >
 > **(c)** Both configurations rise $1.65$ m. Configuration 1 has a run of $3$ m; configuration 2 has a run of $4$ m. The same rise over a longer run produces a smaller positive slope.
+
+> [!abstract] Review First
+> - [[Math/Slope and Rate of Change/Slope - Roof Pitch and Comparing Hills|Slope - Roof Pitch and Comparing Hills]]
+> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Slope and Rate of Change/Slope - Accessible Walkway Design|Slope - Accessible Walkway Design]]
+> - [[Math/Slope and Rate of Change/Slope - Underground Drainage Installation|Slope - Underground Drainage Installation]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Slope and Rate of Change/Slope - Railway Track Survey|Slope - Railway Track Survey]]

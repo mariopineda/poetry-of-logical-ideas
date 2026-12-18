@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Solving Exponential Equations"
 learning_order: 3306
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 3 Practice"
 source_question: 6
 domain: "Exponential Functions"
@@ -46,22 +46,6 @@ B. Determine when it is worth $1800$, to the nearest hundredth of a year.
 
 C. Identify the calendar year.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
-> - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
-> - [[Math/Logarithmic Functions/Light penetration and submerged aquatic habitat|Light penetration and submerged aquatic habitat]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Exponential Regression - Used Camera Prices 1|Exponential Regression - Used Camera Prices 1]]
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -79,3 +63,19 @@ C. Identify the calendar year.
 > **C. Convert elapsed time to a calendar year.** The purchase was in January 2016. Adding about $5.42$ years places the half-value point in **2021** (roughly early June 2021).
 > 
 > **Check:** Because the camera loses $12\%$ each year rather than a fixed dollar amount, each year's dollar decline is smaller than the previous year's.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Decay - Food Storage 1|Exponential Decay - Food Storage 1]]
+> - [[Math/Exponential Functions/Compound Interest - Loan Duration 1|Compound Interest - Loan Duration 1]]
+> - [[Math/Logarithmic Functions/Light penetration and submerged aquatic habitat|Light penetration and submerged aquatic habitat]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Exponential Regression - Used Camera Prices 1|Exponential Regression - Used Camera Prices 1]]
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]

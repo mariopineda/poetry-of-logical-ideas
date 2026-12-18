@@ -11,7 +11,7 @@ domain: Algebra
 topic: Slope and Rate of Change
 tags: []
 publish: true
-show_solution: false
+show_solution: true
 learning_order: 9
 estimated_minutes: 7
 calculator: allowed
@@ -60,21 +60,6 @@ The designer specifies that neither inclined section may have a slope greater th
 > [!info]- Hint 1
 > Compare the two inclined sections individually, not the average slope of the entire walkway.
 
-> [!abstract] Review First
-> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
-> - [[Math/Slope and Rate of Change/Slope - Ramp Run and Road Grade|Slope - Ramp Run and Road Grade]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Slope and Rate of Change/Slope - Fabricating a Staircase Handrail|Slope - Fabricating a Staircase Handrail]]
-> - [[Math/Slope and Rate of Change/Slope - Warehouse Package Transfer System|Slope - Warehouse Package Transfer System]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Slope and Rate of Change/Slope - Underground Drainage Installation|Slope - Underground Drainage Installation]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -89,3 +74,18 @@ The designer specifies that neither inclined section may have a slope greater th
 > **(b)** $AB$ meets the design requirement because $0.075$ is less than the maximum of $0.08$. $CD$ does not meet it because $0.10$ is greater than $0.08$. Compare each inclined section individually; the overall slope could conceal an overly steep section.
 >
 > **(c)** $BC$ has no change in elevation over a horizontal run of $3$ m. This is a level landing where users can rest between the inclined sections.
+
+> [!abstract] Review First
+> - [[Math/Slope and Rate of Change/Slope - Four Coordinate Pairs|Slope - Four Coordinate Pairs]]
+> - [[Math/Slope and Rate of Change/Slope - Ramp Run and Road Grade|Slope - Ramp Run and Road Grade]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Slope and Rate of Change/Slope - Fabricating a Staircase Handrail|Slope - Fabricating a Staircase Handrail]]
+> - [[Math/Slope and Rate of Change/Slope - Warehouse Package Transfer System|Slope - Warehouse Package Transfer System]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Slope and Rate of Change/Slope - Underground Drainage Installation|Slope - Underground Drainage Installation]]

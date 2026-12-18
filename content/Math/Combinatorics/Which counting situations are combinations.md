@@ -5,7 +5,7 @@ course:
 - Mathematics 30-1
 - Mathematics 30-2
 topic: Counting Methods
-show_solution: false
+show_solution: true
 qod_id: DIP-30-2-NEW061
 diploma_eligible: true
 diploma_ready: true
@@ -53,6 +53,20 @@ For each situation, determine whether a **combination** or a **permutation** is 
 3. Choosing two volunteers from eight for **identical duties**.
 4. Arranging five different books in a row on a shelf.
 
+## Solution
+
+> [!example]- Show solution
+> 1. **Combination.** The selected group matters, but its internal order does not: $\binom{10}{3}$.
+> 2. **Permutation.** First, second, and third prizes are different roles: ${}_{10}P_3$.
+> 3. **Combination.** Both volunteers have the same duty, so exchanging them does not change the selection: $\binom82$.
+> 4. **Permutation.** Each different ordering of the five distinct books is a different shelf arrangement: $5!$.
+>
+> Thus,
+>
+> $$
+> \boxed{\text{Combinations: 1 and 3; permutations: 2 and 4.}}
+> $$
+
 > [!abstract] Review First
 > _No linked questions yet._
 
@@ -72,17 +86,3 @@ For each situation, determine whether a **combination** or a **permutation** is 
 > - [[Math/Combinatorics/Counting polygons from marked points|Counting polygons from marked points]]
 > - [[Math/Combinatorics/Scheduling matches within four separate divisions|Scheduling matches within four separate divisions]]
 > - [[Math/Permutations and Combinations/Counting polygon designs from seven anchor points|Counting polygon designs from seven anchor points]]
-
-## Solution
-
-> [!example]- Show solution
-> 1. **Combination.** The selected group matters, but its internal order does not: $\binom{10}{3}$.
-> 2. **Permutation.** First, second, and third prizes are different roles: ${}_{10}P_3$.
-> 3. **Combination.** Both volunteers have the same duty, so exchanging them does not change the selection: $\binom82$.
-> 4. **Permutation.** Each different ordering of the five distinct books is a different shelf arrangement: $5!$.
->
-> Thus,
->
-> $$
-> \boxed{\text{Combinations: 1 and 3; permutations: 2 and 4.}}
-> $$

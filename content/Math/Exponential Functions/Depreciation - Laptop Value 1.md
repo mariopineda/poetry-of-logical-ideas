@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: "Applications of Exponential Functions"
 learning_order: 3202
-show_solution: false
+show_solution: true
 source: "Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 2 Practice"
 source_question: 2
 domain: "Exponential Functions"
@@ -44,21 +44,6 @@ A. Write $V(t)$ for its value after $t$ years.
 
 B. Find when it reaches half its purchase value, to the nearest tenth of a year.
 
-> [!abstract] Review First
-> _No linked questions yet._
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Growth - Comparing Investments 1|Exponential Growth - Comparing Investments 1]]
-> - [[Math/Exponential Functions/Compound Interest - Loan Table 1|Compound Interest - Loan Table 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Exponential Functions/Depreciation and Loan Repayment 1|Depreciation and Loan Repayment 1]]
-> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -76,3 +61,18 @@ B. Find when it reaches half its purchase value, to the nearest tenth of a year.
 > $$t=\frac{\ln(0.5)}{\ln(0.84)}\approx\boxed{4.0\text{ years}}.$$
 > 
 > **Check:** $3200(0.84)^4\approx1593\text{ dollars}$, approximately half the original value. The model approaches zero but never predicts a negative laptop value.
+
+> [!abstract] Review First
+> _No linked questions yet._
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Growth - Comparing Investments 1|Exponential Growth - Comparing Investments 1]]
+> - [[Math/Exponential Functions/Compound Interest - Loan Table 1|Compound Interest - Loan Table 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Exponential Functions/Depreciation and Loan Repayment 1|Depreciation and Loan Repayment 1]]
+> - [[Math/Logarithmic Functions/Evaluating Logarithms 1|Evaluating Logarithms 1]]
