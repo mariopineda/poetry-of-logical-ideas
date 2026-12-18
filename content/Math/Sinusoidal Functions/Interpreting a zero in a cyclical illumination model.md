@@ -47,6 +47,7 @@ review_date:
 curriculum_review_required:
 used_in:
   - 2026-12-10|B4
+  - 2026-12-18|B4
 ---
 
 A rotating light installation is modelled by the following graph of the percentage of its panel that is illuminated over a 24-hour cycle.

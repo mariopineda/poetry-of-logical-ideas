@@ -44,7 +44,8 @@ source_mean_score:
 assessment_metadata_origin:
 review_date:
 curriculum_review_required:
-used_in: []
+used_in:
+  - 2026-12-18|B1
 related:
   - Odds against a coloured glass bead
   - Odds against an accurate forecast

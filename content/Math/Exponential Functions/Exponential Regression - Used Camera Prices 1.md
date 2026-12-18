@@ -37,6 +37,7 @@ review_status:
 review_date:
 used_in:
   - 2026-11-27|B2
+  - 2026-12-18|B2
 ---
 
 A photography student is researching the resale market before buying a used camera body. The student gathers asking prices for similar models in comparable condition, grouping them by age. In the table, $x$ is the age of the camera in years and $y$ is its typical listed price, in Canadian dollars. The goal is to model the overall depreciation trend, not to predict the exact price of an individual camera.
