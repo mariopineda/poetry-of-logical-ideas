@@ -6,7 +6,7 @@ course:
   - Mathematics 30-1
 topic: Exponential Equations and Regression
 learning_order: 3409
-show_solution: false
+show_solution: true
 source: Original equivalent of CHC Mathematics 30-2 Exponential Functions, Topic 4 Practice
 source_question: 9
 domain: Exponential Functions
@@ -51,23 +51,6 @@ B. Estimate initial selling price to nearest dollar.
 
 C. Determine percentage loss per year, to nearest whole percent.
 
-> [!abstract] Review First
-> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
-> - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
-> - [[Math/Exponential Functions/Depreciation and Loan Repayment 1|Depreciation and Loan Repayment 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!info] Explore Also
-> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
-> - [[Math/Exponential Functions/Exponential Regression - Production Decline 1|Exponential Regression - Production Decline 1]]
-
-<!-- QOD-RELATIONSHIP-SEPARATOR -->
-
-> [!success] Build Toward
-> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
-> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]
-
 ## Solution
 
 > [!example]- Show solution
@@ -103,3 +86,20 @@ C. Determine percentage loss per year, to nearest whole percent.
 > $$d=(1-b)\times100\%\approx13.94\%\approx\boxed{14\%}.$$
 > 
 > **Interpretation:** The observations cover ages 2–6 years. Estimating the price at age 0 is **backward extrapolation**, not a recorded retail price. Condition, model changes, and market fluctuations could affect actual prices.
+
+> [!abstract] Review First
+> - [[Math/Exponential Functions/Appreciation and Depreciation 1|Appreciation and Depreciation 1]]
+> - [[Math/Exponential Functions/Depreciation - Camera Value 1|Depreciation - Camera Value 1]]
+> - [[Math/Exponential Functions/Depreciation and Loan Repayment 1|Depreciation and Loan Repayment 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!info] Explore Also
+> - [[Math/Exponential Functions/Exponential Models from Graphs 1|Exponential Models from Graphs 1]]
+> - [[Math/Exponential Functions/Exponential Regression - Production Decline 1|Exponential Regression - Production Decline 1]]
+
+<!-- QOD-RELATIONSHIP-SEPARATOR -->
+
+> [!success] Build Toward
+> - [[Math/Logarithmic Functions/Logarithmic Functions 1|Logarithmic Functions 1]]
+> - [[Math/Polynomials/Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions|Polynomial Functions - Linear Regression 1 - Alberta GHG Emissions]]
